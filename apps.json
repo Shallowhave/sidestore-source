@@ -1171,6 +1171,1197 @@
       "minOSVersion": "17.0",
       "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa",
       "versionDate": "2026-10-19T14:07:18Z"
+    },
+    {
+      "name": "Account Atlas",
+      "bundleIdentifier": "dev.huichen.atlas",
+      "developerName": "Ckxkx",
+      "subtitle": "记清每个邮箱、手机号注册/绑定了哪些网站和 App · 网页 + iOS + 安卓三端，原生 SwiftUI / Jetpack Compose，加密同步互通",
+      "category": "utilities",
+      "localizedDescription": "记清每个邮箱、手机号注册/绑定了哪些网站和 App · 网页 + iOS + 安卓三端，原生 SwiftUI / Jetpack Compose，加密同步互通",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/dev.huichen.atlas.png",
+      "website": "https://github.com/Ckxkx/account-atlas",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.6/Atlas.ipa",
+          "size": 4720976,
+          "date": "2026-11-29T04:50:31Z",
+          "version": "2.6",
+          "buildVersion": "1134",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "用于解锁账号星图和查看完整账号"
+        }
+      },
+      "version": "2.6",
+      "buildVersion": "1134",
+      "size": 4720976,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.6/Atlas.ipa",
+      "versionDate": "2026-11-29T04:50:31Z"
+    },
+    {
+      "name": "AniBaka",
+      "bundleIdentifier": "ani.baka",
+      "developerName": "AniBakaBaka",
+      "subtitle": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
+      "category": "utilities",
+      "localizedDescription": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/ani.baka.png",
+      "website": "https://github.com/AniBakaBaka/AniBaka",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.5%2B261113/baka-5.2.5%2B261113-ios-unsigned.ipa",
+          "size": 23563780,
+          "date": "2026-11-18T12:04:44Z",
+          "version": "5.2.5",
+          "buildVersion": "261113",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描 AniBaka 一起看和 TV 登录二维码。",
+          "NSMicrophoneUsageDescription": "...",
+          "NSPhotoLibraryAddUsageDescription": "We need access to your photo library to save images.",
+          "NSPhotoLibraryUsageDescription": "We need access to your photo library to save images."
+        }
+      },
+      "version": "5.2.5",
+      "buildVersion": "261113",
+      "size": 23563780,
+      "minOSVersion": "13.0",
+      "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.5%2B261113/baka-5.2.5%2B261113-ios-unsigned.ipa",
+      "versionDate": "2026-11-18T12:04:44Z"
+    },
+    {
+      "name": "AnimeFlow",
+      "bundleIdentifier": "com.ligg.animeflow",
+      "developerName": "openAnimeFlow",
+      "subtitle": "跨平台看番 、追番软件,对接Bangumi服务同步用户收藏数据,对接弹弹Play提供弹幕体验，为您提供流畅的观影体验",
+      "category": "utilities",
+      "localizedDescription": "跨平台看番 、追番软件,对接Bangumi服务同步用户收藏数据,对接弹弹Play提供弹幕体验，为您提供流畅的观影体验",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.ligg.animeflow.png",
+      "website": "https://github.com/openAnimeFlow/AnimeFlow",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
+          "size": 29762308,
+          "date": "2026-11-29T12:08:42Z",
+          "version": "2.7.1",
+          "buildVersion": "2.7.1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "需要使用相机",
+          "NSPhotoLibraryAddUsageDescription": "需要访问相册",
+          "NSPhotoLibraryUsageDescription": "需要访问相册"
+        }
+      },
+      "version": "2.7.1",
+      "buildVersion": "2.7.1",
+      "size": 29762308,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
+      "versionDate": "2026-11-29T12:08:42Z"
+    },
+    {
+      "name": "ARMSX2",
+      "bundleIdentifier": "com.armsx2.ios",
+      "developerName": "ARMSX2",
+      "subtitle": "ARMSX2 - The Playstation 2 Emulator for ARM64 Platforms。运行游戏可能需要 JIT，需自行准备游戏。",
+      "category": "games",
+      "localizedDescription": "ARMSX2 - The Playstation 2 Emulator for ARM64 Platforms。运行游戏可能需要 JIT，需自行准备游戏。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.armsx2.ios.png",
+      "website": "https://github.com/ARMSX2/ARMSX2",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
+          "size": 41420239,
+          "date": "2026-11-25T19:03:43Z",
+          "version": "2.6.1",
+          "buildVersion": "261",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "ARMSX2 uses local network access for PS2 online play through DEV9 sockets.",
+          "NSMotionUsageDescription": "ARMSX2 uses device motion to control the emulated right analog stick when Gyroscope Camera is enabled."
+        }
+      },
+      "version": "2.6.1",
+      "buildVersion": "261",
+      "size": 41420239,
+      "minOSVersion": "17.4",
+      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
+      "versionDate": "2026-11-25T19:03:43Z"
+    },
+    {
+      "name": "BCD",
+      "bundleIdentifier": "com.thebcd69.bcd",
+      "developerName": "thebcd69",
+      "subtitle": "Windows 游戏运行工具，当前为 Alpha，游戏兼容性因设备而异",
+      "category": "games",
+      "localizedDescription": "Windows 游戏运行工具，当前为 Alpha，游戏兼容性因设备而异",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.thebcd69.bcd.png",
+      "website": "https://github.com/thebcd69/bcd-games",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.721/BCD.ipa",
+          "size": 231480629,
+          "date": "2026-11-25T12:47:58Z",
+          "version": "0.1.721",
+          "buildVersion": "721",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "BCD uses the local network to pair with this device for JIT, without a computer, and, if you turn it on in Settings, to download Steam games from a PC on this network or to send the live log to your own devices on this Wi-Fi.",
+          "NSPhotoLibraryAddUsageDescription": "BCD saves the screenshots you take in a game to your photo library. It never reads your photos."
+        }
+      },
+      "version": "0.1.721",
+      "buildVersion": "721",
+      "size": 231480629,
+      "minOSVersion": "18.0",
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.721/BCD.ipa",
+      "versionDate": "2026-11-25T12:47:58Z"
+    },
+    {
+      "name": "Beans Music",
+      "bundleIdentifier": "com.beans.app",
+      "developerName": "XIaodou0416",
+      "subtitle": "Beans Music - iOS 26 液态玻璃风格第三方音乐播放器（仅供学习）",
+      "category": "utilities",
+      "localizedDescription": "Beans Music - iOS 26 液态玻璃风格第三方音乐播放器（仅供学习）",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.beans.app.png",
+      "website": "https://github.com/XIaodou0416/Beans-Music",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/XIaodou0416/Beans-Music/releases/download/v1.6.6/Beans-unsigned.ipa",
+          "size": 8761833,
+          "date": "2026-09-06T12:41:32Z",
+          "version": "1.6.6",
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.6.6",
+      "buildVersion": "1",
+      "size": 8761833,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/XIaodou0416/Beans-Music/releases/download/v1.6.6/Beans-unsigned.ipa",
+      "versionDate": "2026-09-06T12:41:32Z"
+    },
+    {
+      "name": "BitChord",
+      "bundleIdentifier": "com.music.bitchord",
+      "developerName": "maanya145",
+      "subtitle": "BitChord for iOS: a YouTube Music client for iPhone and iPad, ported from BitChord for Android",
+      "category": "utilities",
+      "localizedDescription": "BitChord for iOS: a YouTube Music client for iPhone and iPad, ported from BitChord for Android",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.music.bitchord.png",
+      "website": "https://github.com/maanya145/BitChord-iOS",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.0.2/BitChord-1.0.2-9.ipa",
+          "size": 55046727,
+          "date": "2026-11-13T12:21:05Z",
+          "version": "1.0.2",
+          "buildVersion": "9",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "BitChord plays music from your library.",
+          "NSLocalNetworkUsageDescription": "BitChord connects to SMB and WebDAV servers and Listen Together parties on your local network.",
+          "NSPhotoLibraryAddUsageDescription": "BitChord saves your Replay poster to Photos."
+        }
+      },
+      "version": "1.0.2",
+      "buildVersion": "9",
+      "size": 55046727,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.0.2/BitChord-1.0.2-9.ipa",
+      "versionDate": "2026-11-13T12:21:05Z"
+    },
+    {
+      "name": "Chance",
+      "bundleIdentifier": "com.moffatman.chan",
+      "developerName": "moffatman",
+      "subtitle": "Flutter imageboard browser for iOS and Android",
+      "category": "utilities",
+      "localizedDescription": "Flutter imageboard browser for iOS and Android",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.moffatman.chan.png",
+      "website": "https://github.com/moffatman/chan",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/moffatman/chan/releases/download/v1.2.9%2B126-forked-engine/Chance.ipa",
+          "size": 32818095,
+          "date": "2026-11-22T21:26:03Z",
+          "version": "1.2.9",
+          "buildVersion": "126",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Camera permissions are necessary to capture images",
+          "NSFaceIDUsageDescription": "Face ID is used to secure access to Chance",
+          "NSMicrophoneUsageDescription": "Microphone permissions are necessary to capture videos",
+          "NSPhotoLibraryAddUsageDescription": "Photo library modification permission is needed to save images directly",
+          "NSPhotoLibraryUsageDescription": "Photo library permissions are necessary to select images"
+        }
+      },
+      "version": "1.2.9",
+      "buildVersion": "126",
+      "size": 32818095,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/moffatman/chan/releases/download/v1.2.9%2B126-forked-engine/Chance.ipa",
+      "versionDate": "2026-11-22T21:26:03Z"
+    },
+    {
+      "name": "Cloudn",
+      "bundleIdentifier": "com.mengangs.Cloudn",
+      "developerName": "mengangs",
+      "subtitle": "在手机上解析、预览和下载网盘及媒体链接",
+      "category": "utilities",
+      "localizedDescription": "在手机上解析、预览和下载网盘及媒体链接",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.mengangs.Cloudn.png",
+      "website": "https://github.com/mengangs/Cloudn",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+          "size": 9034290,
+          "date": "2026-11-14T07:41:19Z",
+          "version": "1.4.2",
+          "buildVersion": "15",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于把下载的图片和视频保存到相册"
+        }
+      },
+      "version": "1.4.2",
+      "buildVersion": "15",
+      "size": 9034290,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+      "versionDate": "2026-11-14T07:41:19Z"
+    },
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "subtitle": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
+      "category": "utilities",
+      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/wow.caicai.coda.png",
+      "website": "https://github.com/Wow-CaiCai/Coda",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
+          "size": 8940737,
+          "date": "2026-11-29T19:36:07Z",
+          "version": "0.1.4",
+          "buildVersion": "8",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.4",
+      "buildVersion": "8",
+      "size": 8940737,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
+      "versionDate": "2026-11-29T19:36:07Z"
+    },
+    {
+      "name": "CoolapkDesktop",
+      "bundleIdentifier": "com.coolapk.desktop",
+      "developerName": "coolapk-desktop",
+      "subtitle": "第三方酷安客户端",
+      "category": "utilities",
+      "localizedDescription": "第三方酷安客户端",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.coolapk.desktop.png",
+      "website": "https://github.com/coolapk-desktop/coolapk-desktop",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
+          "size": 8953801,
+          "date": "2026-11-30T04:33:25Z",
+          "version": "1.49.0",
+          "buildVersion": "149.9.99",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "保存图片到相册需要访问照片权限",
+          "NSPhotoLibraryUsageDescription": "保存图片到相册需要访问照片权限"
+        }
+      },
+      "version": "1.49.0",
+      "buildVersion": "149.9.99",
+      "size": 8953801,
+      "minOSVersion": "14.0",
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
+      "versionDate": "2026-11-30T04:33:25Z"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+      "category": "utilities",
+      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.douduo.png",
+      "website": "https://github.com/81199000/DouDuo",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.4/DouDuo-2.0.4-unsigned.ipa",
+          "size": 21959206,
+          "date": "2026-11-29T19:19:27Z",
+          "version": "2.0.4",
+          "buildVersion": "137",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "发布作品时拍摄视频或照片",
+          "NSMicrophoneUsageDescription": "发布作品时录制视频的声音",
+          "NSPhotoLibraryAddUsageDescription": "保存视频和图集到相册",
+          "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
+        }
+      },
+      "version": "2.0.4",
+      "buildVersion": "137",
+      "size": 21959206,
+      "minOSVersion": "26.0",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.4/DouDuo-2.0.4-unsigned.ipa",
+      "versionDate": "2026-11-29T19:19:27Z"
+    },
+    {
+      "name": "GuoDuo",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "subtitle": "适配 iPhone 与 iPad 的第三方红果短剧客户端",
+      "category": "utilities",
+      "localizedDescription": "适配 iPhone 与 iPad 的第三方红果短剧客户端",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.hongguo.png",
+      "website": "https://github.com/81199000/GuoDuo",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.1/GuoDuo-1.1.1-unsigned.ipa",
+          "size": 5873716,
+          "date": "2026-11-29T11:04:30Z",
+          "version": "1.1.1",
+          "buildVersion": "44",
+          "minOSVersion": "18.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "扫电视上的二维码，连接 GuoDuo TV 遥控。",
+          "NSLocalNetworkUsageDescription": "GuoDuo 需要访问本地网络，才能找到你家里的电视、安装 GuoDuo TV 和用手机遥控。"
+        }
+      },
+      "version": "1.1.1",
+      "buildVersion": "44",
+      "size": 5873716,
+      "minOSVersion": "18.4",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.1/GuoDuo-1.1.1-unsigned.ipa",
+      "versionDate": "2026-11-29T11:04:30Z"
+    },
+    {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Leviidev",
+      "subtitle": "Run Android on iOS. Natively or Emulated.。运行游戏需要 JIT 或作者提供的无 JIT 模式。",
+      "category": "games",
+      "localizedDescription": "Run Android on iOS. Natively or Emulated.。运行游戏需要 JIT 或作者提供的无 JIT 模式。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.husk.app.png",
+      "website": "https://github.com/Leviidev/Husk",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+          "size": 142303569,
+          "date": "2026-11-05T03:33:53Z",
+          "version": "3.4",
+          "buildVersion": "149",
+          "minOSVersion": "15.5"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "dynamic-codesigning",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Husk uses the local network to pair with this iPhone for JIT, without a computer."
+        }
+      },
+      "version": "3.4",
+      "buildVersion": "149",
+      "size": 142303569,
+      "minOSVersion": "15.5",
+      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+      "versionDate": "2026-11-05T03:33:53Z"
+    },
+    {
+      "name": "iBuilder",
+      "bundleIdentifier": "dev.ibuilder.app",
+      "developerName": "Absenti",
+      "subtitle": "在 iPhone 上构建自己拥有的 Switch 游戏，需自行提供游戏和密钥（实验版）",
+      "category": "games",
+      "localizedDescription": "在 iPhone 上构建自己拥有的 Switch 游戏，需自行提供游戏和密钥（实验版）",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/dev.ibuilder.app.png",
+      "website": "https://github.com/Absenti/iBuilder",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.1.8/GameApp-rust-20261123-142811-rustcf3c2f55.ipa",
+          "size": 42455597,
+          "date": "2026-11-23T14:31:19Z",
+          "version": "0.1.8",
+          "buildVersion": "12",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "Saves the screenshots and clips you take while playing to your photo library."
+        }
+      },
+      "version": "0.1.8",
+      "buildVersion": "12",
+      "size": 42455597,
+      "minOSVersion": "26.0",
+      "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.1.8/GameApp-rust-20261123-142811-rustcf3c2f55.ipa",
+      "versionDate": "2026-11-23T14:31:19Z"
+    },
+    {
+      "name": "iDeck",
+      "bundleIdentifier": "com.kuschqin.madeira.steamui",
+      "developerName": "kuscholar",
+      "subtitle": "iDeck brings the Steam Big Picture experience to iOS（预发布）。完整功能需要按作者说明启用 JIT。",
+      "category": "games",
+      "localizedDescription": "iDeck brings the Steam Big Picture experience to iOS（预发布）。完整功能需要按作者说明启用 JIT。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.kuschqin.madeira.steamui.png",
+      "website": "https://github.com/kuscholar/iDeck",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
+          "size": 173835258,
+          "date": "2026-11-06T05:45:57Z",
+          "version": "0.1.3",
+          "buildVersion": "145",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.security.cs.allow-jit",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer."
+        }
+      },
+      "version": "0.1.3",
+      "buildVersion": "145",
+      "size": 173835258,
+      "minOSVersion": "26.0",
+      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
+      "versionDate": "2026-11-06T05:45:57Z"
+    },
+    {
+      "name": "Iridium",
+      "bundleIdentifier": "software.iridium",
+      "developerName": "intraducine",
+      "subtitle": "iPhone 上运行自有 Windows 游戏，多数游戏需要 JIT",
+      "category": "games",
+      "localizedDescription": "iPhone 上运行自有 Windows 游戏，多数游戏需要 JIT",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/software.iridium.png",
+      "website": "https://github.com/intraducine/iridium",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/intraducine/iridium/releases/download/v0.2.0/Iridium-unsigned.ipa",
+          "size": 399916792,
+          "date": "2026-10-04T02:20:31Z",
+          "version": "0.2.0",
+          "buildVersion": "115.1",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Iridium uses the local network to communicate with AltServer and local JIT helpers."
+        }
+      },
+      "version": "0.2.0",
+      "buildVersion": "115.1",
+      "size": 399916792,
+      "minOSVersion": "18.0",
+      "downloadURL": "https://github.com/intraducine/iridium/releases/download/v0.2.0/Iridium-unsigned.ipa",
+      "versionDate": "2026-10-04T02:20:31Z"
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "category": "utilities",
+      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.example.kazumi.png",
+      "website": "https://github.com/Predidit/Kazumi",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
+          "size": 30376353,
+          "date": "2026-11-26T05:31:42Z",
+          "version": "2.4.7",
+          "buildVersion": "20407",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": ""
+        }
+      },
+      "version": "2.4.7",
+      "buildVersion": "20407",
+      "size": 30376353,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
+      "versionDate": "2026-11-26T05:31:42Z"
+    },
+    {
+      "name": "Kazumi-Swift",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "developerName": "LinkPass888",
+      "subtitle": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "category": "utilities",
+      "localizedDescription": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.linkpass.kazumi.png",
+      "website": "https://github.com/LinkPass888/Kazumi-Swift",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.3/Kazumi_ios_v3.1.3_no_sign.ipa",
+          "size": 21572090,
+          "date": "2026-11-25T02:28:50Z",
+          "version": "3.1.3",
+          "buildVersion": "30103",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "用于在局域网内发现并投屏到电视（DLNA / AirPlay），以及「一起看」房间的局域网直连。",
+          "NSPhotoLibraryAddUsageDescription": "用于把播放器截图保存到相册。"
+        }
+      },
+      "version": "3.1.3",
+      "buildVersion": "30103",
+      "size": 21572090,
+      "minOSVersion": "26.0",
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.3/Kazumi_ios_v3.1.3_no_sign.ipa",
+      "versionDate": "2026-11-25T02:28:50Z"
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "subtitle": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT。完整功能需要按作者说明启用 JIT。",
+      "category": "games",
+      "localizedDescription": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT。完整功能需要按作者说明启用 JIT。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.willfaust.madeora.png",
+      "website": "https://github.com/willfaust/Madeira",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+          "size": 186400561,
+          "date": "2026-11-04T03:29:04Z",
+          "version": "0.2.0",
+          "buildVersion": "5",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.security.cs.allow-jit",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer, and to download Steam games from a PC on this network."
+        }
+      },
+      "version": "0.2.0",
+      "buildVersion": "5",
+      "size": 186400561,
+      "minOSVersion": "18.0",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+      "versionDate": "2026-11-04T03:29:04Z"
+    },
+    {
+      "name": "Mangayomi",
+      "bundleIdentifier": "com.kodjodevf.mangayomi",
+      "developerName": "kodjodevf",
+      "subtitle": "Free and open source application for reading manga, novels, and watching animes available on Android, iOS, macOS, Linux and Windows",
+      "category": "utilities",
+      "localizedDescription": "Free and open source application for reading manga, novels, and watching animes available on Android, iOS, macOS, Linux and Windows",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.kodjodevf.mangayomi.png",
+      "website": "https://github.com/kodjodevf/mangayomi",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.97/Mangayomi-v0.9.97-ios.ipa",
+          "size": 117415847,
+          "date": "2026-11-20T16:46:43Z",
+          "version": "0.9.97",
+          "buildVersion": "130",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Scans the QR code another of your devices shows, to sync with it.",
+          "NSDocumentUsageDescription": "Mangayomi needs access to your files to create and restore backups.",
+          "NSFaceIDUsageDescription": "Mangayomi needs to authenticate using Face ID.",
+          "NSLocalNetworkUsageDescription": "Finds your other devices on this network so they can sync with each other.",
+          "NSPhotoLibraryUsageDescription": "Mangayomi needs access to your photo library to save and restore backups."
+        }
+      },
+      "version": "0.9.97",
+      "buildVersion": "130",
+      "size": 117415847,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.97/Mangayomi-v0.9.97-ios.ipa",
+      "versionDate": "2026-11-20T16:46:43Z"
+    },
+    {
+      "name": "MD3Music",
+      "bundleIdentifier": "com.md3music.md3music",
+      "developerName": "EPXiaohua",
+      "subtitle": "音乐播放器",
+      "category": "utilities",
+      "localizedDescription": "音乐播放器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.md3music.md3music.png",
+      "website": "https://github.com/EPXiaohua/MD3Music-iOS",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0%2B53/MD3Music-3D-unsigned.ipa",
+          "size": 59561466,
+          "date": "2026-11-09T08:34:00Z",
+          "version": "6.2.0",
+          "buildVersion": "53",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "需要访问相机以拍摄歌单截图",
+          "NSLocalNetworkUsageDescription": "需要访问本地网络以使用 DLNA 投屏和局域网封面共享功能",
+          "NSMicrophoneUsageDescription": "需要访问麦克风以使用录音功能",
+          "NSPhotoLibraryAddUsageDescription": "需要保存图片到相册",
+          "NSPhotoLibraryUsageDescription": "需要访问相册以导入歌单截图"
+        }
+      },
+      "version": "6.2.0",
+      "buildVersion": "53",
+      "size": 59561466,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0%2B53/MD3Music-3D-unsigned.ipa",
+      "versionDate": "2026-11-09T08:34:00Z"
+    },
+    {
+      "name": "MeloX",
+      "bundleIdentifier": "moye.MeloX",
+      "developerName": "youshen2",
+      "subtitle": "第三方网易云音乐客户端",
+      "category": "utilities",
+      "localizedDescription": "第三方网易云音乐客户端",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/moye.MeloX.png",
+      "website": "https://github.com/youshen2/MeloX",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.5.0/MeloX-iOS-unsigned.ipa",
+          "size": 31272636,
+          "date": "2026-11-28T15:34:29Z",
+          "version": "2.0",
+          "buildVersion": "9110500",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "MeloX uses the microphone to identify nearby music on this device."
+        }
+      },
+      "version": "2.0",
+      "buildVersion": "9110500",
+      "size": 31272636,
+      "minOSVersion": "26.0",
+      "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.5.0/MeloX-iOS-unsigned.ipa",
+      "versionDate": "2026-11-28T15:34:29Z"
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "subtitle": "查看 iPhone 的充电功率和温度，部分数据依赖系统提供的接口",
+      "category": "utilities",
+      "localizedDescription": "查看 iPhone 的充电功率和温度，部分数据依赖系统提供的接口",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/org.zhaohe.MiniWatts.png",
+      "website": "https://github.com/ResistanceTo/MiniWatts",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
+          "size": 3374224,
+          "date": "2026-11-07T08:08:32Z",
+          "version": "1.7.0",
+          "buildVersion": "22",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.0",
+      "buildVersion": "22",
+      "size": 3374224,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
+      "versionDate": "2026-11-07T08:08:32Z"
+    },
+    {
+      "name": "Mori",
+      "bundleIdentifier": "com.mori.downloader",
+      "developerName": "coflyn",
+      "subtitle": "Client-side media downloader App and CLI built with Capacitor and Node.js.",
+      "category": "utilities",
+      "localizedDescription": "Client-side media downloader App and CLI built with Capacitor and Node.js.",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.mori.downloader.png",
+      "website": "https://github.com/coflyn/Mori",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
+          "size": 2257092,
+          "date": "2026-11-28T23:53:24Z",
+          "version": "4.7.0",
+          "buildVersion": "26",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlock Mori to access your download history",
+          "NSPhotoLibraryAddUsageDescription": "Save downloaded videos and photos to your library",
+          "NSPhotoLibraryUsageDescription": "Save downloaded videos and photos to your library"
+        }
+      },
+      "version": "4.7.0",
+      "buildVersion": "26",
+      "size": 2257092,
+      "minOSVersion": "14.0",
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
+      "versionDate": "2026-11-28T23:53:24Z"
+    },
+    {
+      "name": "Nuvio",
+      "bundleIdentifier": "com.nuvio.media",
+      "developerName": "NuvioMedia",
+      "subtitle": "可连接自选媒体源的跨平台播放器",
+      "category": "utilities",
+      "localizedDescription": "可连接自选媒体源的跨平台播放器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.nuvio.media.png",
+      "website": "https://github.com/NuvioMedia/NuvioMobile",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
+          "size": 69936384,
+          "date": "2026-11-21T14:50:47Z",
+          "version": "1.0.1",
+          "buildVersion": "160",
+          "minOSVersion": "16.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
+        }
+      },
+      "version": "1.0.1",
+      "buildVersion": "160",
+      "size": 69936384,
+      "minOSVersion": "16.1",
+      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
+      "versionDate": "2026-11-21T14:50:47Z"
+    },
+    {
+      "name": "Opaline",
+      "bundleIdentifier": "com.verback.YTLite",
+      "developerName": "verback2308",
+      "subtitle": "A lightweight, privacy-focused YouTube client for iOS built entirely with UIKit. No ads, no tracking, no dependencies.",
+      "category": "utilities",
+      "localizedDescription": "A lightweight, privacy-focused YouTube client for iOS built entirely with UIKit. No ads, no tracking, no dependencies.",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.verback.YTLite.png",
+      "website": "https://github.com/verback2308/Opaline",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
+          "size": 6685919,
+          "date": "2026-09-10T02:02:27Z",
+          "version": "1.12.0",
+          "buildVersion": "600",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "This lets you save a downloaded video to your photo library."
+        }
+      },
+      "version": "1.12.0",
+      "buildVersion": "600",
+      "size": 6685919,
+      "minOSVersion": "12.0",
+      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
+      "versionDate": "2026-09-10T02:02:27Z"
+    },
+    {
+      "name": "OpenParsec",
+      "bundleIdentifier": "com.aigch.OpenParsec",
+      "developerName": "NearFrame",
+      "subtitle": "OpenParsec is an open-source Parsec client for iOS/iPadOS",
+      "category": "utilities",
+      "localizedDescription": "OpenParsec is an open-source Parsec client for iOS/iPadOS",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.aigch.OpenParsec.png",
+      "website": "https://github.com/NearFrame/OpenParsec",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
+          "size": 4445097,
+          "date": "2026-11-13T07:02:53Z",
+          "version": "2.0.0",
+          "buildVersion": "262",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0.0",
+      "buildVersion": "262",
+      "size": 4445097,
+      "minOSVersion": "14.0",
+      "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
+      "versionDate": "2026-11-13T07:02:53Z"
+    },
+    {
+      "name": "Playport",
+      "bundleIdentifier": "dev.playport.app",
+      "developerName": "playportdev",
+      "subtitle": "Playport runs Windows games, 64-bit and now 32-bit, on a stock, non-jailbroken iPhone. Install a game from your library onto the phone, pick up a controller and press Play. The game runs on the phone's own CPU and GPU: no PC, no cloud, no stream.。完整功能需要按作者说明启用 JIT。",
+      "category": "games",
+      "localizedDescription": "Playport runs Windows games, 64-bit and now 32-bit, on a stock, non-jailbroken iPhone. Install a game from your library onto the phone, pick up a controller and press Play. The game runs on the phone's own CPU and GPU: no PC, no cloud, no stream.。完整功能需要按作者说明启用 JIT。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/dev.playport.app.png",
+      "website": "https://github.com/playportdev/playport",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
+          "size": 413322913,
+          "date": "2026-11-02T10:13:17Z",
+          "version": "0.5.0",
+          "buildVersion": "1",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Playport advertises a pairing host so this iPhone can set up game debugging without a computer.",
+          "NSPhotoLibraryAddUsageDescription": "Playport saves the screenshots you take from its in-game menu to Photos."
+        }
+      },
+      "version": "0.5.0",
+      "buildVersion": "1",
+      "size": 413322913,
+      "minOSVersion": "26.0",
+      "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
+      "versionDate": "2026-11-02T10:13:17Z"
+    },
+    {
+      "name": "RewindBox",
+      "bundleIdentifier": "com.neogamelab.neostation",
+      "developerName": "TarbleFR",
+      "subtitle": "多平台游戏模拟器，部分核心需要 JIT，需自行准备游戏",
+      "category": "games",
+      "localizedDescription": "多平台游戏模拟器，部分核心需要 JIT，需自行准备游戏",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.neogamelab.neostation.png",
+      "website": "https://github.com/TarbleFR/RewindBox",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
+          "size": 267033667,
+          "date": "2026-11-10T19:41:55Z",
+          "version": "0.0.8",
+          "buildVersion": "721",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-debugging-memory-limit",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "NeoStation connects to this iPhone's LocalDevVPN Remote Pairing endpoint to enable JIT.",
+          "NSMotionUsageDescription": "RewindBox uses device motion to simulate Wii Remote shakes while you play.",
+          "NSPhotoLibraryAddUsageDescription": "Save the game recordings you choose to your photo library."
+        }
+      },
+      "version": "0.0.8",
+      "buildVersion": "721",
+      "size": 267033667,
+      "minOSVersion": "18.0",
+      "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
+      "versionDate": "2026-11-10T19:41:55Z"
+    },
+    {
+      "name": "TiebaPure",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "subtitle": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。",
+      "category": "utilities",
+      "localizedDescription": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/dev.infinityf4p.tiebapure.png",
+      "website": "https://github.com/infinityf4p/TiebaPure-iOS",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "size": 9347637,
+          "date": "2026-10-10T06:07:37Z",
+          "version": "1.4.15",
+          "buildVersion": "59",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于将您选择的贴吧原图保存到系统照片。"
+        }
+      },
+      "version": "1.4.15",
+      "buildVersion": "59",
+      "size": 9347637,
+      "minOSVersion": "16.4",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+      "versionDate": "2026-10-10T06:07:37Z"
+    },
+    {
+      "name": "VRCM",
+      "bundleIdentifier": "io.github.vrcmteam.vrcm",
+      "developerName": "vrcm-team",
+      "subtitle": "A Multi-Platform friend \"monitor\" for VRChat.",
+      "category": "utilities",
+      "localizedDescription": "A Multi-Platform friend \"monitor\" for VRChat.",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/io.github.vrcmteam.vrcm.png",
+      "website": "https://github.com/vrcm-team/VRCM",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.6/VRCM-v1.1.6.ipa",
+          "size": 23232985,
+          "date": "2026-11-16T13:50:14Z",
+          "version": "1.1.6",
+          "buildVersion": "11",
+          "minOSVersion": "15.3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "VRCM uses the camera to scan VRChat login and content QR codes.",
+          "NSPhotoLibraryAddUsageDescription": "VRCM adds the images you choose to save, such as VRChat Gallery photos, Prints and your Nameplate, to your photo library."
+        }
+      },
+      "version": "1.1.6",
+      "buildVersion": "11",
+      "size": 23232985,
+      "minOSVersion": "15.3",
+      "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.6/VRCM-v1.1.6.ipa",
+      "versionDate": "2026-11-16T13:50:14Z"
+    },
+    {
+      "name": "ZhihuMinusMinus",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "subtitle": "知乎-- ｜zhihu-- ｜ zhihu-minus-minus｜一款轻量、简洁的第三方知乎客户端",
+      "category": "utilities",
+      "localizedDescription": "知乎-- ｜zhihu-- ｜ zhihu-minus-minus｜一款轻量、简洁的第三方知乎客户端",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.huamurui.ZhihuMinusMinus.png",
+      "website": "https://github.com/huamurui/zhihu-minus-minus",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+          "size": 14916202,
+          "date": "2026-11-25T07:00:41Z",
+          "version": "0.10.1",
+          "buildVersion": "1",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Allow app to access your camera",
+          "NSFaceIDUsageDescription": "Allow app to access your Face ID biometric data.",
+          "NSMicrophoneUsageDescription": "Allow app to access your microphone",
+          "NSPhotoLibraryAddUsageDescription": "Allow app to save photos",
+          "NSPhotoLibraryUsageDescription": "允许知乎--访问你的照片，以便在评论和正文中上传图片。"
+        }
+      },
+      "version": "0.10.1",
+      "buildVersion": "1",
+      "size": 14916202,
+      "minOSVersion": "16.4",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+      "versionDate": "2026-11-25T07:00:41Z"
+    },
+    {
+      "name": "Pocket8",
+      "bundleIdentifier": "com.jevon.pocket8",
+      "developerName": "jevonlipsey",
+      "subtitle": "An iOS Native Emulator for the PICO-8 fantasy console. Free and Open Source. Experimental Alpha available for Android!",
+      "category": "games",
+      "localizedDescription": "An iOS Native Emulator for the PICO-8 fantasy console. Free and Open Source. Experimental Alpha available for Android!",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.jevon.pocket8.png",
+      "website": "https://github.com/jevonlipsey/pico-ios",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+          "size": 19479747,
+          "date": "2026-01-22T23:33:34Z",
+          "version": "1.6.2",
+          "buildVersion": "11",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {}
+      },
+      "version": "1.6.2",
+      "buildVersion": "11",
+      "size": 19479747,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+      "versionDate": "2026-01-22T23:33:34Z"
+    },
+    {
+      "name": "LBox",
+      "bundleIdentifier": "Lolendor.LBox",
+      "developerName": "Lolendor",
+      "subtitle": "浏览和下载应用源里的 IPA，可与 LiveContainer 联动",
+      "category": "utilities",
+      "localizedDescription": "浏览和下载应用源里的 IPA，可与 LiveContainer 联动",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/Lolendor.LBox.png",
+      "website": "https://github.com/Lolendor/LBox",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
+          "size": 614768,
+          "date": "2025-12-08T02:13:43Z",
+          "version": "1.2",
+          "buildVersion": "1",
+          "minOSVersion": "17.6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2",
+      "buildVersion": "1",
+      "size": 614768,
+      "minOSVersion": "17.6",
+      "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
+      "versionDate": "2025-12-08T02:13:43Z"
     }
   ],
   "news": []
