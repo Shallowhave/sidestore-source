@@ -2395,6 +2395,210 @@
       "minOSVersion": "17.6",
       "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
       "versionDate": "2025-12-08T02:13:43Z"
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "搜索和管理 Apple 账号已拥有的 App，支持历史版本和分区比价。标准版含小组件和实时活动，签名占用 2 个 App ID。",
+      "category": "utilities",
+      "localizedDescription": "搜索和管理 Apple 账号已拥有的 App，支持历史版本和分区比价。标准版含小组件和实时活动，签名占用 2 个 App ID。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/app.local.iPadn.png",
+      "website": "https://github.com/mengangs/ipadn",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "date": "2026-11-23T15:22:43Z",
+          "version": "2.3.5",
+          "buildVersion": "41",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "使用面容 ID 解锁 iPadn。",
+          "NSLocalNetworkUsageDescription": "通过本机回环地址加载签名资源和提供安装包文件，查找本机的安装服务，并在你开启「Wi‑Fi 传输」时向同一网络的电脑提供安装包。"
+        }
+      },
+      "version": "2.3.5",
+      "buildVersion": "41",
+      "size": 50052300,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "versionDate": "2026-11-23T15:22:43Z"
+    },
+    {
+      "name": "BiliFast",
+      "bundleIdentifier": "com.kaichuan.bilifast",
+      "developerName": "KaiC5504",
+      "subtitle": "第三方哔哩哔哩客户端，面向 iPhone。",
+      "category": "entertainment",
+      "localizedDescription": "第三方哔哩哔哩客户端，面向 iPhone。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.kaichuan.bilifast.png",
+      "website": "https://github.com/KaiC5504/BiliFast",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-2/BiliFast-1.5.0-2.ipa",
+          "size": 19266281,
+          "date": "2026-11-20T05:31:08Z",
+          "version": "1.5.0",
+          "buildVersion": "2",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于拍照添加到评论。",
+          "NSLocalNetworkUsageDescription": "用于把调试日志发送到你电脑上的日志服务器。",
+          "NSPhotoLibraryAddUsageDescription": "用于把视频截图保存到相册。",
+          "NSPhotoLibraryUsageDescription": "用于在评论里添加图片。"
+        }
+      },
+      "version": "1.5.0",
+      "buildVersion": "2",
+      "size": 19266281,
+      "minOSVersion": "26.0",
+      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-2/BiliFast-1.5.0-2.ipa",
+      "versionDate": "2026-11-20T05:31:08Z"
+    },
+    {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "subtitle": "原生 SwiftUI 哔哩哔哩客户端，支持视频、动态和弹幕。",
+      "category": "entertainment",
+      "localizedDescription": "原生 SwiftUI 哔哩哔哩客户端，支持视频、动态和弹幕。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.rayc.cilicili.png",
+      "website": "https://github.com/Rone89/cilicili",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
+          "size": 27322877,
+          "date": "2026-11-30T18:44:55Z",
+          "version": "2.0",
+          "buildVersion": "234",
+          "minOSVersion": "26.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于将动态图片保存到系统照片图库。"
+        }
+      },
+      "version": "2.0",
+      "buildVersion": "234",
+      "size": 27322877,
+      "minOSVersion": "26.1",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
+      "versionDate": "2026-11-30T18:44:55Z"
+    },
+    {
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "subtitle": "第三方哔哩哔哩客户端，支持弹幕与离线缓存。",
+      "category": "entertainment",
+      "localizedDescription": "第三方哔哩哔哩客户端，支持弹幕与离线缓存。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.liuliuya.PiliNative.png",
+      "website": "https://github.com/liuliuya2333/LiLite",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.52/LiLite-1.0.52-unsigned.ipa",
+          "size": 34346227,
+          "date": "2026-11-30T22:51:54Z",
+          "version": "1.0.52",
+          "buildVersion": "77",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "在对话中拍照添加附件",
+          "NSFaceIDUsageDescription": "验证身份以导入或导出登录账号",
+          "NSLocalNetworkUsageDescription": "发现并连接同一网络上的投屏设备",
+          "NSMicrophoneUsageDescription": "在你开启助手听写时，用麦克风接收你的语音。",
+          "NSPhotoLibraryAddUsageDescription": "保存你选择的图片、实况照片或视频截图",
+          "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息。设备无法本地识别时，语音会交由 Apple 的语音识别服务处理。"
+        }
+      },
+      "version": "1.0.52",
+      "buildVersion": "77",
+      "size": 34346227,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.52/LiLite-1.0.52-unsigned.ipa",
+      "versionDate": "2026-11-30T22:51:54Z"
+    },
+    {
+      "name": "UTM Remote",
+      "bundleIdentifier": "com.utmapp.UTM-Remote",
+      "developerName": "utmapp",
+      "subtitle": "在 iPhone 或 iPad 上连接并操作远程 UTM 虚拟机。",
+      "category": "utilities",
+      "localizedDescription": "在 iPhone 或 iPad 上连接并操作远程 UTM 虚拟机。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.utmapp.UTM-Remote.png",
+      "website": "https://github.com/utmapp/UTM",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-Remote.ipa",
+          "size": 37685697,
+          "date": "2026-11-18T09:03:04Z",
+          "version": "5.0.9",
+          "buildVersion": "132",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "UTM uses the local network to find and connect to UTM Remote servers.",
+          "NSMicrophoneUsageDescription": "Permission is required for any virtual machine to record from the microphone."
+        }
+      },
+      "version": "5.0.9",
+      "buildVersion": "132",
+      "size": 37685697,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-Remote.ipa",
+      "versionDate": "2026-11-18T09:03:04Z"
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "subtitle": "用系统调试连接为自己的 iOS App 启用 JIT。",
+      "category": "developer",
+      "localizedDescription": "用系统调试连接为自己的 iOS App 启用 JIT。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.stik.stikdebug.png",
+      "website": "https://github.com/StikDebug/StikDebug",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "size": 16924687,
+          "date": "2026-11-08T22:05:57Z",
+          "version": "3.2.2",
+          "buildVersion": "1",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "StikDebug needs access to devices on your local network so it can connect to the targets you add to the Device Library.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection.",
+          "NSLocationWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection."
+        }
+      },
+      "version": "3.2.2",
+      "buildVersion": "1",
+      "size": 16924687,
+      "minOSVersion": "17.4",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+      "versionDate": "2026-11-08T22:05:57Z"
     }
   ],
   "news": []
