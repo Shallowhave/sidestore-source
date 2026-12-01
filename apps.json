@@ -732,6 +732,243 @@
       "minOSVersion": "16.0",
       "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
       "versionDate": "2026-07-05T02:11:53Z"
+    },
+    {
+      "name": "Omasend",
+      "bundleIdentifier": "com.huacnlee.omasend",
+      "developerName": "huacnlee",
+      "subtitle": "通过 LocalSend 协议在局域网传文件",
+      "category": "utilities",
+      "localizedDescription": "通过 LocalSend 协议在局域网传文件",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.huacnlee.omasend.png",
+      "website": "https://github.com/huacnlee/omasend",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.5.0/omasend-0.5.0-aarch64-apple-ios-unsigned.ipa",
+          "size": 20062797,
+          "date": "2026-11-27T11:16:12Z",
+          "version": "0.5.0",
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Omasend discovers nearby devices and transfers files over your local network."
+        }
+      },
+      "version": "0.5.0",
+      "buildVersion": "1",
+      "size": 20062797,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.5.0/omasend-0.5.0-aarch64-apple-ios-unsigned.ipa",
+      "versionDate": "2026-11-27T11:16:12Z"
+    },
+    {
+      "name": "Tsumiru",
+      "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
+      "developerName": "Suwayomi",
+      "subtitle": "连接自建 Suwayomi 的漫画客户端",
+      "category": "entertainment",
+      "localizedDescription": "连接自建 Suwayomi 的漫画客户端",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.suwayomi.tachideskSorayomi.png",
+      "website": "https://github.com/Suwayomi/Suwayomi-Tsumiru",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.5/tsumiru-v1.6.5-ios.ipa",
+          "size": 17346615,
+          "date": "2026-11-07T23:44:29Z",
+          "version": "1.6.5",
+          "buildVersion": "5006",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Find and connect to your Suwayomi server on your local network.",
+          "NSPhotoLibraryAddUsageDescription": "Save manga pages to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Save manga pages to your photo library."
+        }
+      },
+      "version": "1.6.5",
+      "buildVersion": "5006",
+      "size": 17346615,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.5/tsumiru-v1.6.5-ios.ipa",
+      "versionDate": "2026-11-07T23:44:29Z"
+    },
+    {
+      "name": "LightNovelShelf",
+      "bundleIdentifier": "app.lightnovel.shelf",
+      "developerName": "LightNovelShelf",
+      "subtitle": "轻书架官方 Flutter 客户端（测试版）",
+      "category": "entertainment",
+      "localizedDescription": "轻书架官方 Flutter 客户端（测试版）",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/app.lightnovel.shelf.png",
+      "website": "https://github.com/LightNovelShelf/Flutter",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/LightNovelShelf/Flutter/releases/download/v1.13.3/app-ios-unsigned.ipa",
+          "size": 11911212,
+          "date": "2026-11-25T03:28:26Z",
+          "version": "1.13.3",
+          "buildVersion": "27",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "保存预览中的图片到相册。",
+          "NSPhotoLibraryUsageDescription": "开启「图片保存到专属目录」后，把图片存进「轻书架」相册。"
+        }
+      },
+      "version": "1.13.3",
+      "buildVersion": "27",
+      "size": 11911212,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/LightNovelShelf/Flutter/releases/download/v1.13.3/app-ios-unsigned.ipa",
+      "versionDate": "2026-11-25T03:28:26Z"
+    },
+    {
+      "name": "Stats",
+      "bundleIdentifier": "com.ishtiaqsyed.StatsForIOS",
+      "developerName": "ishtiaq156",
+      "subtitle": "通过局域网查看 Mac 系统活动",
+      "category": "utilities",
+      "localizedDescription": "通过局域网查看 Mac 系统活动",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.ishtiaqsyed.StatsForIOS.png",
+      "website": "https://github.com/ishtiaq156/stats",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/ishtiaq156/stats/releases/download/v0.3.27/Stats-v0.3.18-iOS.ipa",
+          "size": 2881745,
+          "date": "2026-11-18T02:58:26Z",
+          "version": "0.3.18",
+          "buildVersion": "21",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Allow nearby device support. Stats currently connects to your Mac over your local network.",
+          "NSLocalNetworkUsageDescription": "Find Stats Companion on your local network and connect to your Mac."
+        }
+      },
+      "version": "0.3.18",
+      "buildVersion": "21",
+      "size": 2881745,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/ishtiaq156/stats/releases/download/v0.3.27/Stats-v0.3.18-iOS.ipa",
+      "versionDate": "2026-11-18T02:58:26Z"
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "InukaAsith",
+      "subtitle": "远程连接并操作桌面电脑",
+      "category": "utilities",
+      "localizedDescription": "远程连接并操作桌面电脑",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.twindesk.ios.png",
+      "website": "https://github.com/InukaAsith/TwinDesk",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
+          "size": 3706522,
+          "date": "2026-11-15T04:43:39Z",
+          "version": "3.2.1",
+          "buildVersion": "90",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "TwinDesk keeps a Bluetooth link to your computer, so its notifications reach you in the background and the session goes on away from Wi-Fi.",
+          "NSCameraUsageDescription": "Use this camera on your computer (its Camera tab and virtual camera), while you let it.",
+          "NSLocalNetworkUsageDescription": "TwinDesk finds your computers on this network and connects to them.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn’t on screen. It never stores or sends where you are.",
+          "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn’t on screen. It never stores or sends where you are.",
+          "NSMicrophoneUsageDescription": "Send this microphone’s sound to your computer, while you let it.",
+          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
+        }
+      },
+      "version": "3.2.1",
+      "buildVersion": "90",
+      "size": 3706522,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
+      "versionDate": "2026-11-15T04:43:39Z"
+    },
+    {
+      "name": "Mirarr",
+      "bundleIdentifier": "com.example.Mirarr",
+      "developerName": "mirarr-app",
+      "subtitle": "搜索影视资料并维护观看清单",
+      "category": "entertainment",
+      "localizedDescription": "搜索影视资料并维护观看清单",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.example.Mirarr.png",
+      "website": "https://github.com/mirarr-app/mirarr",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.4/mirarr.ipa",
+          "size": 11809610,
+          "date": "2026-11-22T12:41:47Z",
+          "version": "3.3.4",
+          "buildVersion": "3.3.4",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.3.4",
+      "buildVersion": "3.3.4",
+      "size": 11809610,
+      "minOSVersion": "13.0",
+      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.4/mirarr.ipa",
+      "versionDate": "2026-11-22T12:41:47Z"
+    },
+    {
+      "name": "Maid",
+      "bundleIdentifier": "com.danemadsen.maid",
+      "developerName": "Mobile-Artificial-Intelligence",
+      "subtitle": "本地大模型聊天客户端",
+      "category": "utilities",
+      "localizedDescription": "本地大模型聊天客户端",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.danemadsen.maid.png",
+      "website": "https://github.com/Mobile-Artificial-Intelligence/maid",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Mobile-Artificial-Intelligence/maid/releases/download/v2.0.7/maid.ipa",
+          "size": 31601360,
+          "date": "2025-04-25T01:15:56Z",
+          "version": "2.0.7",
+          "buildVersion": "2.0.7",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "beta-reports-active",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSNearbyInteractionUsageDescription": "Required to communicate with nearby devices.",
+          "NSLocationWhenInUseUsageDescription": "We need your location to provide better services.",
+          "NSLocationAlwaysUsageDescription": "We need your location to provide continuous services."
+        }
+      },
+      "version": "2.0.7",
+      "buildVersion": "2.0.7",
+      "size": 31601360,
+      "minOSVersion": "13.0",
+      "downloadURL": "https://github.com/Mobile-Artificial-Intelligence/maid/releases/download/v2.0.7/maid.ipa",
+      "versionDate": "2025-04-25T01:15:56Z"
     }
   ],
   "news": []
