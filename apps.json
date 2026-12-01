@@ -1,0 +1,9 @@
+{
+  "name": "Shallowhave 的应用源",
+  "identifier": "io.github.shallowhave.sidestore-source",
+  "description": "适用于 SideStore 和 LiveContainer 的应用源。",
+  "sourceURL": "https://shallowhave.github.io/sidestore-source/apps.json",
+  "nsfw": false,
+  "apps": [],
+  "news": []
+}
