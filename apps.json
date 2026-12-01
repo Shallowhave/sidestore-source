@@ -2599,6 +2599,714 @@
       "minOSVersion": "17.4",
       "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
       "versionDate": "2026-11-08T22:05:57Z"
+    },
+    {
+      "name": "Countdown",
+      "bundleIdentifier": "com.neo.countdown",
+      "developerName": "neoarz",
+      "subtitle": "电影主题的娱乐倒计时",
+      "category": "utilities",
+      "localizedDescription": "电影主题的娱乐倒计时",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.neo.countdown.png",
+      "website": "https://github.com/neoarz/Countdown-App",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/neoarz/Countdown-App/releases/download/1.6/Countdown.ipa",
+          "size": 715711,
+          "date": "2025-02-24T02:45:21Z",
+          "version": "1.6",
+          "buildVersion": "1",
+          "minOSVersion": "15.6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.6",
+      "buildVersion": "1",
+      "size": 715711,
+      "minOSVersion": "15.6",
+      "downloadURL": "https://github.com/neoarz/Countdown-App/releases/download/1.6/Countdown.ipa",
+      "versionDate": "2025-02-24T02:45:21Z"
+    },
+    {
+      "name": "StikNES",
+      "bundleIdentifier": "com.stik.StikNES",
+      "developerName": "StikNES Team",
+      "subtitle": "NES 模拟器",
+      "category": "games",
+      "localizedDescription": "NES 模拟器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.stik.StikNES.png",
+      "website": "https://github.com/StikEMU/StikNES-2.0",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+          "size": 7141231,
+          "date": "2025-02-23T19:19:28Z",
+          "version": "5.2",
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.sustained-execution",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "This app needs access to your photo library to import images for customization."
+        }
+      },
+      "version": "5.2",
+      "buildVersion": "1",
+      "size": 7141231,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+      "versionDate": "2025-02-23T19:19:28Z"
+    },
+    {
+      "name": "iNDS",
+      "bundleIdentifier": "net.nerd.iNDS",
+      "developerName": "iNDS Team",
+      "subtitle": "Nintendo DS 模拟器",
+      "category": "games",
+      "localizedDescription": "Nintendo DS 模拟器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/net.nerd.iNDS.png",
+      "website": "https://github.com/iNDS-Team/iNDS",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.8/iNDS.ipa",
+          "size": 8553596,
+          "date": "2021-03-01T22:39:20Z",
+          "version": "1.10.8",
+          "buildVersion": "120",
+          "minOSVersion": "9.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Need Permission to Access Photos",
+          "NSMicrophoneUsageDescription": "For DS Microphone"
+        }
+      },
+      "version": "1.10.8",
+      "buildVersion": "120",
+      "size": 8553596,
+      "minOSVersion": "9.0",
+      "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.8/iNDS.ipa",
+      "versionDate": "2021-03-01T22:39:20Z"
+    },
+    {
+      "name": "iDOS",
+      "bundleIdentifier": "com.litchie.idosgames",
+      "developerName": "litchie",
+      "subtitle": "DOS 模拟器",
+      "category": "games",
+      "localizedDescription": "DOS 模拟器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.litchie.idosgames.png",
+      "website": "https://github.com/litchie/dospad",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/litchie/dospad/releases/download/2.1/iDOS.ipa",
+          "size": 5704322,
+          "date": "2020-10-20T07:44:53Z",
+          "version": "2.1",
+          "buildVersion": "20201019.2116",
+          "minOSVersion": "9.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {}
+      },
+      "version": "2.1",
+      "buildVersion": "20201019.2116",
+      "size": 5704322,
+      "minOSVersion": "9.0",
+      "downloadURL": "https://github.com/litchie/dospad/releases/download/2.1/iDOS.ipa",
+      "versionDate": "2020-10-20T07:44:53Z"
+    },
+    {
+      "name": "Firebird Emu",
+      "bundleIdentifier": "com.adriweb.firebird-emu",
+      "developerName": "nspire-emus",
+      "subtitle": "TI-Nspire 图形计算器模拟器",
+      "category": "games",
+      "localizedDescription": "TI-Nspire 图形计算器模拟器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.adriweb.firebird-emu.png",
+      "website": "https://github.com/nspire-emus/firebird",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-iOS.ipa",
+          "size": 9953289,
+          "date": "2023-03-16T19:13:57Z",
+          "version": "1.5",
+          "buildVersion": "1.5",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {}
+      },
+      "version": "1.5",
+      "buildVersion": "1.5",
+      "size": 9953289,
+      "minOSVersion": "12.0",
+      "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-iOS.ipa",
+      "versionDate": "2023-03-16T19:13:57Z"
+    },
+    {
+      "name": "ActiveGS iOS",
+      "bundleIdentifier": "com.yoshisuga.activeGS",
+      "developerName": "yoshisuga & Olivier Goguel",
+      "subtitle": "Apple IIGS 模拟器",
+      "category": "games",
+      "localizedDescription": "Apple IIGS 模拟器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.yoshisuga.activeGS.png",
+      "website": "https://github.com/yoshisuga/activegs-ios",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/yoshisuga/activegs-ios/releases/download/2021.9/ActiveGS.ipa",
+          "size": 16593403,
+          "date": "2021-09-23T09:28:59Z",
+          "version": "2021.9",
+          "buildVersion": "1",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.user-fonts",
+          "get-task-allow"
+        ],
+        "privacy": {}
+      },
+      "version": "2021.9",
+      "buildVersion": "1",
+      "size": 16593403,
+      "minOSVersion": "13.0",
+      "downloadURL": "https://github.com/yoshisuga/activegs-ios/releases/download/2021.9/ActiveGS.ipa",
+      "versionDate": "2021-09-23T09:28:59Z"
+    },
+    {
+      "name": "MAME4iOS",
+      "bundleIdentifier": "com.example.mame4ios",
+      "developerName": "yoshisuga",
+      "subtitle": "街机模拟器",
+      "category": "games",
+      "localizedDescription": "街机模拟器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.example.mame4ios.png",
+      "website": "https://github.com/yoshisuga/MAME4iOS",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+          "size": 52332306,
+          "date": "2022-12-12T02:14:59Z",
+          "version": "2022.5",
+          "buildVersion": "2022.5",
+          "minOSVersion": "13.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "We need bluetooth for steam controllers"
+        }
+      },
+      "version": "2022.5",
+      "buildVersion": "2022.5",
+      "size": 52332306,
+      "minOSVersion": "13.4",
+      "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+      "versionDate": "2022-12-12T02:14:59Z"
+    },
+    {
+      "name": "OldOS",
+      "bundleIdentifier": "com.zurac.OldOS",
+      "developerName": "zzanehip",
+      "subtitle": "用 SwiftUI 重现经典 iOS 界面的演示应用",
+      "category": "games",
+      "localizedDescription": "用 SwiftUI 重现经典 iOS 界面的演示应用",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.zurac.OldOS.png",
+      "website": "https://github.com/zzanehip/The-OldOS-Project",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_18/OldOS.ipa",
+          "size": 88173533,
+          "date": "2021-11-23T19:01:37Z",
+          "version": "1.0",
+          "buildVersion": "18",
+          "minOSVersion": "14.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "beta-reports-active",
+          "com.apple.developer.networking.wifi-info",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "To view, play, and experience your music in OldOS, please enable access to your music library. ",
+          "NSCameraUsageDescription": "To take photos in OldOS, please enable access to your camera.",
+          "NSContactsUsageDescription": "To view and manage your contacts in OldOS, please enable access to your contacts list.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "To enable maps to work properly, and see your current wifi network in Settings, please enable access to your location. Then close and re-open the Maps app.",
+          "NSLocationAlwaysUsageDescription": "To enable maps to work properly, and see your current wifi network in Settings, please enable access to your location. Then close and re-open the Maps app.",
+          "NSLocationWhenInUseUsageDescription": "To enable maps to work properly, and see your current wifi network in Settings, please enable access to your location. Then close and re-open the Maps app.",
+          "NSMicrophoneUsageDescription": "To record your audio while filming a video in OldOS, please in enable microphone access.",
+          "NSPhotoLibraryAddUsageDescription": "To view, manage, and add photos to your photo library in OldOS, please enable access. Then close and re-open the Photos app.",
+          "NSPhotoLibraryUsageDescription": "To view, manage, and add photos to your photo library in OldOS, please enable access. Then close and re-open the Photos app."
+        }
+      },
+      "version": "1.0",
+      "buildVersion": "18",
+      "size": 88173533,
+      "minOSVersion": "14.1",
+      "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_18/OldOS.ipa",
+      "versionDate": "2021-11-23T19:01:37Z"
+    },
+    {
+      "name": "Mini vMac",
+      "bundleIdentifier": "net.namedfork.minivmac",
+      "developerName": "Gryphel Project & zydeco",
+      "subtitle": "经典 Macintosh 模拟器",
+      "category": "games",
+      "localizedDescription": "经典 Macintosh 模拟器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/net.namedfork.minivmac.png",
+      "website": "https://github.com/zydeco/minivmac4ios",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.5/minivmac4ios-2.5.ipa",
+          "size": 1194371,
+          "date": "2022-05-26T18:30:55Z",
+          "version": "2.5",
+          "buildVersion": "14",
+          "minOSVersion": "9.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {}
+      },
+      "version": "2.5",
+      "buildVersion": "14",
+      "size": 1194371,
+      "minOSVersion": "9.0",
+      "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.5/minivmac4ios-2.5.ipa",
+      "versionDate": "2022-05-26T18:30:55Z"
+    },
+    {
+      "name": "XPatcher",
+      "bundleIdentifier": "com.wh0ba.xpatcher",
+      "developerName": "Wh0ba",
+      "subtitle": "给自己拥有的 ROM 应用补丁",
+      "category": "utilities",
+      "localizedDescription": "给自己拥有的 ROM 应用补丁",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.wh0ba.xpatcher.png",
+      "website": "https://github.com/Wh0ba/XPatcher",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/v2.2/XPatcher_2.2.ipa",
+          "size": 357189,
+          "date": "2022-01-07T10:15:55Z",
+          "version": "2.2",
+          "buildVersion": "2.2.1",
+          "minOSVersion": "9.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.2",
+      "buildVersion": "2.2.1",
+      "size": 357189,
+      "minOSVersion": "9.0",
+      "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/v2.2/XPatcher_2.2.ipa",
+      "versionDate": "2022-01-07T10:15:55Z"
+    },
+    {
+      "name": "VCMI",
+      "bundleIdentifier": "eu.vcmi.vcmiclient",
+      "developerName": "VCMI Team",
+      "subtitle": "英雄无敌 III 开源引擎，需自行提供游戏数据",
+      "category": "games",
+      "localizedDescription": "英雄无敌 III 开源引擎，需自行提供游戏数据",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/eu.vcmi.vcmiclient.png",
+      "website": "https://github.com/vcmi/vcmi",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.6.7/VCMI-iOS.ipa",
+          "size": 20863158,
+          "date": "2025-02-28T11:07:12Z",
+          "version": "1.6.7",
+          "buildVersion": "2025-02-27-dfda6d2",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.6.7",
+      "buildVersion": "2025-02-27-dfda6d2",
+      "size": 20863158,
+      "minOSVersion": "12.0",
+      "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.6.7/VCMI-iOS.ipa",
+      "versionDate": "2025-02-28T11:07:12Z"
+    },
+    {
+      "name": "Manic EMU",
+      "bundleIdentifier": "com.aoshuang.manicemu",
+      "developerName": "Manic EMU Development Team",
+      "subtitle": "多游戏平台模拟器，本源收录的是 JIT 版本",
+      "category": "games",
+      "localizedDescription": "多游戏平台模拟器，本源收录的是 JIT 版本",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.aoshuang.manicemu.png",
+      "website": "https://github.com/Manic-EMU/ManicEMU",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
+          "size": 293317769,
+          "date": "2026-11-02T08:03:58Z",
+          "version": "2.0.2",
+          "buildVersion": "5",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "beta-reports-active",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.sustained-execution",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Manic EMU requires the use of Bluetooth functionality to enable communication features for certain games.",
+          "NSCameraUsageDescription": "Camera access required to capture photos for custom game covers in Manic EMU",
+          "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
+          "NSLocalNetworkUsageDescription": "Manic EMU needs access to your local network to find and connect with other devices for online gaming.",
+          "NSMicrophoneUsageDescription": "Microphone access required for full Nintendo DS game functionality in Manic EMU",
+          "NSPhotoLibraryUsageDescription": "Manic EMU requires photo library access to save screenshots and select images for game covers"
+        }
+      },
+      "version": "2.0.2",
+      "buildVersion": "5",
+      "size": 293317769,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
+      "versionDate": "2026-11-02T08:03:58Z"
+    },
+    {
+      "name": "Flycast",
+      "bundleIdentifier": "com.chachirie.FlycastiOS",
+      "developerName": "Chachirie",
+      "subtitle": "Dreamcast 与 NAOMI 模拟器（iOS 移植测试版）",
+      "category": "games",
+      "localizedDescription": "Dreamcast 与 NAOMI 模拟器（iOS 移植测试版）",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.chachirie.FlycastiOS.png",
+      "website": "https://github.com/chachillie/Flycast-iOS",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/chachillie/Flycast-iOS/releases/download/v1.0-beta.1/FlycastiOS.ipa",
+          "size": 8290481,
+          "date": "2026-01-18T15:54:30Z",
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "minOSVersion": "12.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "Flycast can save screenshots to your Photo library.",
+          "NSMicrophoneUsageDescription": "Flycast requires microphone access to emulate the Dreamcast microphone",
+          "NSLocalNetworkUsageDescription": "Flycast uses the local network to find and communicate with AltServer."
+        }
+      },
+      "version": "1.0",
+      "buildVersion": "1.0",
+      "size": 8290481,
+      "minOSVersion": "12.0",
+      "downloadURL": "https://github.com/chachillie/Flycast-iOS/releases/download/v1.0-beta.1/FlycastiOS.ipa",
+      "versionDate": "2026-01-18T15:54:30Z"
+    },
+    {
+      "name": "DolphiniOS Beta",
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "developerName": "OatmealDome",
+      "subtitle": "GameCube 和 Wii 模拟器（公开测试版，运行游戏需要 JIT）",
+      "category": "games",
+      "localizedDescription": "GameCube 和 Wii 模拟器（公开测试版，运行游戏需要 JIT）",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.oatmealdome.DolphiniOS-njb-patreon-beta.png",
+      "website": "https://github.com/OatmealDome/dolphin-ios",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+          "size": 17963367,
+          "date": "2026-06-20T07:01:54Z",
+          "version": "5.0.0b6",
+          "buildVersion": "26",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "DolphiniOS uses the local network to find and communicate with AltServer."
+        }
+      },
+      "version": "5.0.0b6",
+      "buildVersion": "26",
+      "size": 17963367,
+      "minOSVersion": "14.0",
+      "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+      "versionDate": "2026-06-20T07:01:54Z"
+    },
+    {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "developerName": "Provenance-EMU",
+      "subtitle": "多平台复古模拟器，需自行准备游戏",
+      "category": "games",
+      "localizedDescription": "多平台复古模拟器，需自行准备游戏",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/org.provenance-emu.provenance.png",
+      "website": "https://github.com/Provenance-Emu/Provenance",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+          "size": 1076407494,
+          "date": "2026-03-14T02:17:44Z",
+          "version": "3.3.0",
+          "buildVersion": "2852",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.sustained-execution",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Provenance uses Bluetooth to support game controllers.",
+          "NSCameraUsageDescription": "Used for album artwork.",
+          "NSFileProviderDomainUsageDescription": "Provenance uses file provider for loading ROMs.",
+          "NSLocalNetworkUsageDescription": "RetroArch needs access to Wi-Fi networks for enhanced emulated Wi-Fi network features.",
+          "NSLocationUsageDescription": "Some games may use location data to enhance emulated location gameplay features",
+          "NSLocationWhenInUseUsageDescription": "Some games may use location data to enhance emulated location gameplay features",
+          "NSMicrophoneUsageDescription": "Provenance uses the microphone for systems that support audio input (eg. Famicom, Nintendo DS, 3DS).",
+          "NSMotionUsageDescription": "Provenance uses your device's accelerometer and gyroscope to emulate the portable consoles' built-in accelerometer and gyroscope.",
+          "NSPhotoLibraryAddUsageDescription": "Provenance can set custom artworks from your photos or save screenshots to the Photo Library.",
+          "NSPhotoLibraryUsageDescription": "Provenance can set custom artworks from your photos or save screenshots to the Photo Library."
+        }
+      },
+      "version": "3.3.0",
+      "buildVersion": "2852",
+      "size": 1076407494,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+      "versionDate": "2026-03-14T02:17:44Z"
+    },
+    {
+      "name": "iFly",
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Dreamcast 与 NAOMI 模拟器",
+      "category": "games",
+      "localizedDescription": "Dreamcast 与 NAOMI 模拟器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.joemattiello.iFly.png",
+      "website": "https://github.com/JoeMatt/iFly-releases",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796089036/iFly-1.0.0-1796089036.ipa",
+          "size": 110560149,
+          "date": "2026-12-01T01:47:38Z",
+          "version": "1.0.0",
+          "buildVersion": "1796089036",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.nfc.readersession.formats",
+          "com.apple.developer.sustained-execution",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "iFly uses the camera to scan Emulation Server pairing codes.",
+          "NSLocalNetworkUsageDescription": "iFly uses your local network to upload ROMs, find Emulation Servers, and connect to nearby iFly devices.",
+          "NSMicrophoneUsageDescription": "Some Dreamcast games support microphone input for voice chat and gameplay features"
+        }
+      },
+      "version": "1.0.0",
+      "buildVersion": "1796089036",
+      "size": 110560149,
+      "minOSVersion": "17.4",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796089036/iFly-1.0.0-1796089036.ipa",
+      "versionDate": "2026-12-01T01:47:38Z"
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "GameCube 和 Wii 模拟器（测试版，部分功能需 JIT）",
+      "category": "games",
+      "localizedDescription": "GameCube 和 Wii 模拟器（测试版，部分功能需 JIT）",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.joemattiello.iCube.png",
+      "website": "https://github.com/Provenance-Emu/iCube",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-837/Non-Jailbroken.ipa",
+          "size": 142273049,
+          "date": "2026-12-01T00:19:43Z",
+          "version": "1.0.0",
+          "buildVersion": "837",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.activities",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.security.app-sandbox",
+          "com.apple.security.application-groups",
+          "com.apple.security.cs.allow-jit",
+          "com.apple.security.cs.allow-unsigned-executable-memory",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "iCube uses the camera to scan Emulation Server pairing codes.",
+          "NSLocalNetworkUsageDescription": "iCube uses your local network to discover DSU controllers, to share your library with nearby devices, and to hand a game off to another device. Transfers between devices are not encrypted.",
+          "NSMicrophoneUsageDescription": "The microphone stands in for the GameCube Microphone and Wii Speak in games that support them.",
+          "NSMotionUsageDescription": "Headphone motion keeps spatial game audio anchored while you turn your head.",
+          "NSPhotoLibraryAddUsageDescription": "Used to save gameplay clips you record with Instant Replay."
+        }
+      },
+      "version": "1.0.0",
+      "buildVersion": "837",
+      "size": 142273049,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-837/Non-Jailbroken.ipa",
+      "versionDate": "2026-12-01T00:19:43Z"
+    },
+    {
+      "name": "RetroArch",
+      "bundleIdentifier": "com.libretro.RetroArchiOS11",
+      "developerName": "RetroArch Team",
+      "subtitle": "Libretro 多平台游戏模拟前端，需自行准备游戏。安装包由开发者官网发布。",
+      "category": "games",
+      "localizedDescription": "Libretro 多平台游戏模拟前端，需自行准备游戏。安装包由开发者官网发布。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.libretro.RetroArchiOS11.png",
+      "website": "https://www.retroarch.com/platforms.html",
+      "versions": [
+        {
+          "version": "1.22.2",
+          "buildVersion": "1",
+          "minOSVersion": "12.0",
+          "size": 461036714,
+          "downloadURL": "https://raw.libretro.com/stable/1.22.2/apple/ios-arm64/RetroArch.ipa",
+          "date": "2025-11-20T03:12:17Z"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "RetroArch uses direct Bluetooth communication for some types of controllers",
+          "NSBluetoothPeripheralUsageDescription": "RetroArch uses direct Bluetooth communication for some types of controllers",
+          "NSCameraUsageDescription": "Some cores are able to provide camera input to games.",
+          "NSLocalNetworkUsageDescription": "RetroArch uses the local network to find local Netplay participants.",
+          "NSLocationWhenInUseUsageDescription": "Some cores can use location.",
+          "NSMicrophoneUsageDescription": "Some cores are able to provide microphone input to games."
+        }
+      },
+      "version": "1.22.2",
+      "buildVersion": "1",
+      "size": 461036714,
+      "minOSVersion": "12.0",
+      "downloadURL": "https://raw.libretro.com/stable/1.22.2/apple/ios-arm64/RetroArch.ipa",
+      "versionDate": "2025-11-20T03:12:17Z"
+    },
+    {
+      "name": "ScummVM",
+      "bundleIdentifier": "org.scummvm.scummvm",
+      "developerName": "ScummVM Team",
+      "subtitle": "经典冒险游戏运行引擎，需自行提供游戏数据。安装包由开发者官网发布。",
+      "category": "games",
+      "localizedDescription": "经典冒险游戏运行引擎，需自行提供游戏数据。安装包由开发者官网发布。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/org.scummvm.scummvm.png",
+      "website": "https://www.scummvm.org/downloads/",
+      "versions": [
+        {
+          "version": "2026.4.0",
+          "buildVersion": "2026.4.0",
+          "minOSVersion": "9.0",
+          "size": 148282206,
+          "downloadURL": "https://downloads.scummvm.org/frs/scummvm/2026.4.0/scummvm-2026.4.0-ios9-15.5-armv7-arm64-signed.ipa",
+          "date": "2026-10-27T00:16:15+00:00"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {}
+      },
+      "version": "2026.4.0",
+      "buildVersion": "2026.4.0",
+      "size": 148282206,
+      "minOSVersion": "9.0",
+      "downloadURL": "https://downloads.scummvm.org/frs/scummvm/2026.4.0/scummvm-2026.4.0-ios9-15.5-armv7-arm64-signed.ipa",
+      "versionDate": "2026-10-27T00:16:15+00:00"
     }
   ],
   "news": []
