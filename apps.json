@@ -969,6 +969,208 @@
       "minOSVersion": "13.0",
       "downloadURL": "https://github.com/Mobile-Artificial-Intelligence/maid/releases/download/v2.0.7/maid.ipa",
       "versionDate": "2025-04-25T01:15:56Z"
+    },
+    {
+      "name": "Octo",
+      "bundleIdentifier": "app.winters.octo",
+      "developerName": "winters27",
+      "subtitle": "连接 Navidrome 或其他 Subsonic 服务听音乐",
+      "category": "entertainment",
+      "localizedDescription": "连接 Navidrome 或其他 Subsonic 服务听音乐",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/app.winters.octo.png",
+      "website": "https://github.com/winters27/octo",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.13.0/Octo-1.13.0-iPhone.ipa",
+          "size": 21601528,
+          "date": "2026-11-16T00:43:13Z",
+          "version": "1.13.0",
+          "buildVersion": "2114",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.siri",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Octo plays the music already on your iPhone, beside your server's.",
+          "NSCameraUsageDescription": "Octo uses the camera to scan a family QR code.",
+          "NSLocalNetworkUsageDescription": "Octo connects to your music server on your home network.",
+          "NSLocationWhenInUseUsageDescription": "Octo uses your location only to find radio stations near you.",
+          "NSSiriUsageDescription": "Siri hands Octo what you ask it to play."
+        }
+      },
+      "version": "1.13.0",
+      "buildVersion": "2114",
+      "size": 21601528,
+      "minOSVersion": "26.0",
+      "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.13.0/Octo-1.13.0-iPhone.ipa",
+      "versionDate": "2026-11-16T00:43:13Z"
+    },
+    {
+      "name": "gterm",
+      "bundleIdentifier": "io.github.madeye.gterm",
+      "developerName": "madeye",
+      "subtitle": "基于 Ghostty 的 iOS 终端，支持 SSH",
+      "category": "developer",
+      "localizedDescription": "基于 Ghostty 的 iOS 终端，支持 SSH",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/io.github.madeye.gterm.png",
+      "website": "https://github.com/madeye/gterm",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/madeye/gterm/releases/download/v1.1-2026060109/gterm-1.1-2026060109.ipa",
+          "size": 18147048,
+          "date": "2026-06-01T02:53:40Z",
+          "version": "1.1",
+          "buildVersion": "2026060109",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "gterm connects to SSH servers, which may be on your local network."
+        }
+      },
+      "version": "1.1",
+      "buildVersion": "2026060109",
+      "size": 18147048,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/madeye/gterm/releases/download/v1.1-2026060109/gterm-1.1-2026060109.ipa",
+      "versionDate": "2026-06-01T02:53:40Z"
+    },
+    {
+      "name": "BlindRSS",
+      "bundleIdentifier": "org.serrebidev.BlindRSS",
+      "developerName": "serrebidev",
+      "subtitle": "RSS 阅读器",
+      "category": "news",
+      "localizedDescription": "RSS 阅读器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/org.serrebidev.BlindRSS.png",
+      "website": "https://github.com/serrebidev/BlindRSS-iOS",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.25/BlindRSS-0.1.25-iOS.ipa",
+          "size": 5905907,
+          "date": "2026-12-01T03:16:40Z",
+          "version": "0.1.25",
+          "buildVersion": "25",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "BlindRSS uses the local network to find Chromecast and Google TV devices for Google Cast playback.",
+          "NSSpeechRecognitionUsageDescription": "BlindRSS transcribes news videos on this device, so articles that are only a video can be read as text."
+        }
+      },
+      "version": "0.1.25",
+      "buildVersion": "25",
+      "size": 5905907,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.25/BlindRSS-0.1.25-iOS.ipa",
+      "versionDate": "2026-12-01T03:16:40Z"
+    },
+    {
+      "name": "Legado iOS",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "电子书阅读器",
+      "category": "entertainment",
+      "localizedDescription": "电子书阅读器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.epiboly.legado.png",
+      "website": "https://github.com/Aminark/legado-ios",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.18/legado-ios-v0.1.18-build33-unsigned.ipa",
+          "size": 29874799,
+          "date": "2026-11-27T18:12:09Z",
+          "version": "0.1.18",
+          "buildVersion": "33",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描书源和净化规则的导入二维码。",
+          "NSPhotoLibraryAddUsageDescription": "用于保存阅读页面中的图片到照片图库。"
+        }
+      },
+      "version": "0.1.18",
+      "buildVersion": "33",
+      "size": 29874799,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.18/legado-ios-v0.1.18-build33-unsigned.ipa",
+      "versionDate": "2026-11-27T18:12:09Z"
+    },
+    {
+      "name": "Venera Next",
+      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+      "developerName": "CyrilPeng",
+      "subtitle": "支持扩展的漫画阅读器",
+      "category": "entertainment",
+      "localizedDescription": "支持扩展的漫画阅读器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.github.cyrilpeng.veneranext.png",
+      "website": "https://github.com/CyrilPeng/Venera-Next",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.6/VeneraNext-ios-1.18.6%2B255.ipa",
+          "size": 21983825,
+          "date": "2026-11-29T15:55:36Z",
+          "version": "1.18.6",
+          "buildVersion": "255",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Ensure that the operation is being performed by the user themselves.",
+          "NSPhotoLibraryUsageDescription": "Choose images"
+        }
+      },
+      "version": "1.18.6",
+      "buildVersion": "255",
+      "size": 21983825,
+      "minOSVersion": "14.0",
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.6/VeneraNext-ios-1.18.6%2B255.ipa",
+      "versionDate": "2026-11-29T15:55:36Z"
+    },
+    {
+      "name": "Pixiv-SwiftUI",
+      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
+      "developerName": "Eslzzyl",
+      "subtitle": "第三方 Pixiv 插画浏览客户端",
+      "category": "entertainment",
+      "localizedDescription": "第三方 Pixiv 插画浏览客户端",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/org.eu.eslzzyl.Pixiv-SwiftUI.png",
+      "website": "https://github.com/Eslzzyl/Pixiv-SwiftUI",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa",
+          "size": 10379203,
+          "date": "2026-10-19T14:07:18Z",
+          "version": "0.16.3",
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "需要访问相册以保存插画图片"
+        }
+      },
+      "version": "0.16.3",
+      "buildVersion": "1",
+      "size": 10379203,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa",
+      "versionDate": "2026-10-19T14:07:18Z"
     }
   ],
   "news": []
