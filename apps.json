@@ -503,6 +503,14 @@
       "website": "https://github.com/yattee/yattee",
       "versions": [
         {
+          "version": "2.0.0",
+          "buildVersion": "278",
+          "minOSVersion": "18.0",
+          "date": "2026-10-31T19:49:09Z",
+          "size": 39795855,
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa"
+        },
+        {
           "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.275/Yattee-2.0.0-iOS.ipa",
           "size": 40018206,
           "date": "2026-10-22T10:52:32Z",
@@ -527,11 +535,11 @@
         }
       },
       "version": "2.0.0",
-      "buildVersion": "275",
-      "size": 40018206,
+      "buildVersion": "278",
+      "size": 39795855,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.275/Yattee-2.0.0-iOS.ipa",
-      "versionDate": "2026-10-22T10:52:32Z"
+      "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa",
+      "versionDate": "2026-10-31T19:49:09Z"
     },
     {
       "name": "Fladder",
@@ -674,6 +682,14 @@
       "website": "https://github.com/jxxghp/MoviePilot-App",
       "versions": [
         {
+          "version": "2.0.18",
+          "buildVersion": "44",
+          "minOSVersion": "16.0",
+          "date": "2026-11-30T23:03:38Z",
+          "size": 52368450,
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.18/MoviePilot-2.0.18-ios-unsigned.ipa"
+        },
+        {
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.16/MoviePilot-2.0.16-ios-unsigned.ipa",
           "size": 52233186,
           "date": "2026-11-29T15:01:52Z",
@@ -685,23 +701,24 @@
       "appPermissions": {
         "entitlements": [
           "aps-environment",
+          "com.apple.developer.associated-domains",
           "com.apple.security.application-groups"
         ],
         "privacy": {
           "NSCameraUsageDescription": "在 MoviePilot 网页、扫码与插件中使用相机拍照或识别二维码。",
           "NSFaceIDUsageDescription": "用于验证你的身份以授权敏感操作或插件安全能力。",
-          "NSLocalNetworkUsageDescription": "读取你明确启用的小组件服务的只读状态。",
+          "NSLocalNetworkUsageDescription": "连接你在局域网中配置的 MoviePilot 服务。",
           "NSMicrophoneUsageDescription": "在智能助手与插件中录制语音消息或音频时使用麦克风。",
           "NSPhotoLibraryAddUsageDescription": "将你选择保存的智能助手或插件图片存入照片图库。",
           "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
         }
       },
-      "version": "2.0.16",
-      "buildVersion": "36",
-      "size": 52233186,
+      "version": "2.0.18",
+      "buildVersion": "44",
+      "size": 52368450,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.16/MoviePilot-2.0.16-ios-unsigned.ipa",
-      "versionDate": "2026-11-29T15:01:52Z"
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.18/MoviePilot-2.0.18-ios-unsigned.ipa",
+      "versionDate": "2026-11-30T23:03:38Z"
     },
     {
       "name": "Feather",
@@ -1317,6 +1334,14 @@
       "website": "https://github.com/thebcd69/bcd-games",
       "versions": [
         {
+          "version": "0.1.724",
+          "buildVersion": "724",
+          "minOSVersion": "18.0",
+          "date": "2026-11-30T09:42:15Z",
+          "size": 236294165,
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.724/BCD.ipa"
+        },
+        {
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.721/BCD.ipa",
           "size": 231480629,
           "date": "2026-11-25T12:47:58Z",
@@ -1336,12 +1361,12 @@
           "NSPhotoLibraryAddUsageDescription": "BCD saves the screenshots you take in a game to your photo library. It never reads your photos."
         }
       },
-      "version": "0.1.721",
-      "buildVersion": "721",
-      "size": 231480629,
+      "version": "0.1.724",
+      "buildVersion": "724",
+      "size": 236294165,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.721/BCD.ipa",
-      "versionDate": "2026-11-25T12:47:58Z"
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.724/BCD.ipa",
+      "versionDate": "2026-11-30T09:42:15Z"
     },
     {
       "name": "Beans Music",
@@ -1591,6 +1616,14 @@
       "website": "https://github.com/81199000/GuoDuo",
       "versions": [
         {
+          "version": "1.1.2",
+          "buildVersion": "45",
+          "minOSVersion": "18.4",
+          "date": "2026-11-30T14:54:03Z",
+          "size": 8011626,
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.2/GuoDuo-1.1.2-unsigned.ipa"
+        },
+        {
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.1/GuoDuo-1.1.1-unsigned.ipa",
           "size": 5873716,
           "date": "2026-11-29T11:04:30Z",
@@ -1606,12 +1639,12 @@
           "NSLocalNetworkUsageDescription": "GuoDuo 需要访问本地网络，才能找到你家里的电视、安装 GuoDuo TV 和用手机遥控。"
         }
       },
-      "version": "1.1.1",
-      "buildVersion": "44",
-      "size": 5873716,
+      "version": "1.1.2",
+      "buildVersion": "45",
+      "size": 8011626,
       "minOSVersion": "18.4",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.1/GuoDuo-1.1.1-unsigned.ipa",
-      "versionDate": "2026-11-29T11:04:30Z"
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.2/GuoDuo-1.1.2-unsigned.ipa",
+      "versionDate": "2026-11-30T14:54:03Z"
     },
     {
       "name": "Husk",
