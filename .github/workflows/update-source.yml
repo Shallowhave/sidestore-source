@@ -1,0 +1,91 @@
+name: Update and publish SideStore source
+
+on:
+  schedule:
+    # 04:23 in Asia/Shanghai.
+    - cron: '23 20 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - apps.json
+      - 'icons/**'
+
+permissions: {}
+
+concurrency:
+  group: sidestore-source-pages
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    outputs:
+      manifest-sha256: ${{ steps.site.outputs.manifest-sha256 }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Check upstream releases
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_source.py
+      - name: Commit verified versions
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! git diff --quiet -- apps.json; then
+            gh auth setup-git --hostname github.com
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- apps.json
+            git commit -m 'Update verified upstream IPAs'
+            git push origin HEAD:main
+          fi
+      - name: Stage public files
+        id: site
+        run: |
+          mkdir -p public
+          cp apps.json public/
+          cp -R icons public/
+          checksum=$(sha256sum public/apps.json)
+          echo "manifest-sha256=${checksum%% *}" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: public
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Publish to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      - name: Verify the public manifest
+        env:
+          MANIFEST_SHA256: ${{ needs.prepare.outputs.manifest-sha256 }}
+        run: |
+          for attempt in {1..18}; do
+            if curl --silent --show-error --fail --max-time 15 \
+                -o deployed.json 'https://shallowhave.github.io/sidestore-source/apps.json' && \
+                printf '%s  deployed.json\n' "$MANIFEST_SHA256" | sha256sum --check --status; then
+              echo 'Published manifest matches the deployment artifact.'
+              exit 0
+            fi
+            sleep 10
+          done
+          echo 'Public manifest did not match the deployment artifact.' >&2
+          exit 1
