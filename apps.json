@@ -392,6 +392,346 @@
       "minOSVersion": "15.0",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
       "versionDate": "2026-07-17T07:44:20Z"
+    },
+    {
+      "name": "Spotube",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "team-spotube",
+      "subtitle": "开源音乐播放器（上游 Release v6.0.0）",
+      "category": "entertainment",
+      "localizedDescription": "开源音乐播放器（上游 Release v6.0.0）",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/org.spotube.spotube.Spotube.png",
+      "website": "https://github.com/team-spotube/spotube",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0/Spotube-ios.ipa",
+          "size": 45020424,
+          "date": "2026-11-10T03:40:12Z",
+          "version": "1.0",
+          "buildVersion": "1",
+          "minOSVersion": "18.2"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Required to discover local network devices"
+        }
+      },
+      "version": "1.0",
+      "buildVersion": "1",
+      "size": 45020424,
+      "minOSVersion": "18.2",
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0/Spotube-ios.ipa",
+      "versionDate": "2026-11-10T03:40:12Z"
+    },
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "developerName": "open-ani",
+      "subtitle": "番剧追踪、Bangumi 收藏同步和弹幕播放",
+      "category": "entertainment",
+      "localizedDescription": "番剧追踪、Bangumi 收藏同步和弹幕播放",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/org.animeko.animeko.png",
+      "website": "https://github.com/open-ani/animeko",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
+          "size": 48615556,
+          "date": "2026-11-18T14:44:06Z",
+          "version": "6.4.1",
+          "buildVersion": "6.4.199",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Animeko uses the camera to scan the sign-in QR code shown on your TV."
+        }
+      },
+      "version": "6.4.1",
+      "buildVersion": "6.4.199",
+      "size": 48615556,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
+      "versionDate": "2026-11-18T14:44:06Z"
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "subtitle": "第三方哔哩哔哩客户端",
+      "category": "entertainment",
+      "localizedDescription": "第三方哔哩哔哩客户端",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.example.piliplus.png",
+      "website": "https://github.com/bggRGjQaUbCoE/PiliPlus",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075,
+          "date": "2026-11-14T08:11:53Z",
+          "version": "2.2.1",
+          "buildVersion": "5655",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
+          "NSCameraUsageDescription": "App需要您的同意,才能访问相册",
+          "NSLocalNetworkUsageDescription": "需要访问本地网络以发现和连接 DLNA 投屏设备",
+          "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
+        }
+      },
+      "version": "2.2.1",
+      "buildVersion": "5655",
+      "size": 25053075,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+      "versionDate": "2026-11-14T08:11:53Z"
+    },
+    {
+      "name": "Yattee",
+      "bundleIdentifier": "stream.yattee.app",
+      "developerName": "Yattee",
+      "subtitle": "支持本地文件、SMB 和 WebDAV 的视频播放器（测试版）",
+      "category": "entertainment",
+      "localizedDescription": "支持本地文件、SMB 和 WebDAV 的视频播放器（测试版）",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/stream.yattee.app.png",
+      "website": "https://github.com/yattee/yattee",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.275/Yattee-2.0.0-iOS.ipa",
+          "size": 40018206,
+          "date": "2026-10-22T10:52:32Z",
+          "version": "2.0.0",
+          "buildVersion": "275",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "beta-reports-active",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Yattee uses local network to discover and control playback on other Yattee devices."
+        }
+      },
+      "version": "2.0.0",
+      "buildVersion": "275",
+      "size": 40018206,
+      "minOSVersion": "18.0",
+      "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.275/Yattee-2.0.0-iOS.ipa",
+      "versionDate": "2026-10-22T10:52:32Z"
+    },
+    {
+      "name": "Fladder",
+      "bundleIdentifier": "nl.jknaapen.fladder",
+      "developerName": "DonutWare",
+      "subtitle": "Jellyfin 媒体库客户端",
+      "category": "entertainment",
+      "localizedDescription": "Jellyfin 媒体库客户端",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/nl.jknaapen.fladder.png",
+      "website": "https://github.com/DonutWare/Fladder",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-iOS-0.12.1.ipa",
+          "size": 36768050,
+          "date": "2026-11-20T18:51:46Z",
+          "version": "0.12.1",
+          "buildVersion": "884",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.12.1",
+      "buildVersion": "884",
+      "size": 36768050,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-iOS-0.12.1.ipa",
+      "versionDate": "2026-11-20T18:51:46Z"
+    },
+    {
+      "name": "Simple Live",
+      "bundleIdentifier": "com.xycz.simple-live",
+      "developerName": "June6699",
+      "subtitle": "聚合多个直播平台的播放器",
+      "category": "entertainment",
+      "localizedDescription": "聚合多个直播平台的播放器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.xycz.simple-live.png",
+      "website": "https://github.com/June6699/dart_simple_live",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
+          "size": 31996317,
+          "date": "2026-11-29T09:34:13Z",
+          "version": "1.13.4",
+          "buildVersion": "11304",
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用于扫描二维码",
+          "NSLocalNetworkUsageDescription": "用于在同一局域网内发现并连接其他 Simple Live 设备进行数据同步",
+          "NSPhotoLibraryAddUsageDescription": "保存直播截图至相册",
+          "NSPhotoLibraryUsageDescription": "保存图片至相册"
+        }
+      },
+      "version": "1.13.4",
+      "buildVersion": "11304",
+      "size": 31996317,
+      "minOSVersion": "13.0",
+      "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
+      "versionDate": "2026-11-29T09:34:13Z"
+    },
+    {
+      "name": "Kumone",
+      "bundleIdentifier": "sb.moe.kumone-ios",
+      "developerName": "missuo",
+      "subtitle": "雲の音，SwiftUI 原生音乐播放器",
+      "category": "entertainment",
+      "localizedDescription": "雲の音，SwiftUI 原生音乐播放器",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/sb.moe.kumone-ios.png",
+      "website": "https://github.com/missuo/kumone",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.3.38/Kumone-iOS-0.3.38.ipa",
+          "size": 4420454,
+          "date": "2026-11-22T15:28:06Z",
+          "version": "0.3.38",
+          "buildVersion": "470",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于把分享的评论卡片保存到相册。"
+        }
+      },
+      "version": "0.3.38",
+      "buildVersion": "470",
+      "size": 4420454,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.3.38/Kumone-iOS-0.3.38.ipa",
+      "versionDate": "2026-11-22T15:28:06Z"
+    },
+    {
+      "name": "Open Screen Sharing",
+      "bundleIdentifier": "io.nekohasekai.screensharing",
+      "developerName": "nekohasekai",
+      "subtitle": "支持 VNC 和 RDP 的远程桌面客户端",
+      "category": "utilities",
+      "localizedDescription": "支持 VNC 和 RDP 的远程桌面客户端",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/io.nekohasekai.screensharing.png",
+      "website": "https://github.com/nekohasekai/open-screen-sharing",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.11/OpenScreenSharing.ipa",
+          "size": 11813792,
+          "date": "2026-11-26T04:39:39Z",
+          "version": "1.0.11",
+          "buildVersion": "81",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Screen Sharing finds and connects to Macs on your local network.",
+          "NSMicrophoneUsageDescription": "Screen Sharing sends your voice to the computer you’re connected to."
+        }
+      },
+      "version": "1.0.11",
+      "buildVersion": "81",
+      "size": 11813792,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.11/OpenScreenSharing.ipa",
+      "versionDate": "2026-11-26T04:39:39Z"
+    },
+    {
+      "name": "MoviePilot",
+      "bundleIdentifier": "com.moviepilot.app",
+      "developerName": "jxxghp",
+      "subtitle": "连接自托管 MoviePilot，管理订阅和媒体整理任务",
+      "category": "utilities",
+      "localizedDescription": "连接自托管 MoviePilot，管理订阅和媒体整理任务",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.moviepilot.app.png",
+      "website": "https://github.com/jxxghp/MoviePilot-App",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.16/MoviePilot-2.0.16-ios-unsigned.ipa",
+          "size": 52233186,
+          "date": "2026-11-29T15:01:52Z",
+          "version": "2.0.16",
+          "buildVersion": "36",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "在 MoviePilot 网页、扫码与插件中使用相机拍照或识别二维码。",
+          "NSFaceIDUsageDescription": "用于验证你的身份以授权敏感操作或插件安全能力。",
+          "NSLocalNetworkUsageDescription": "读取你明确启用的小组件服务的只读状态。",
+          "NSMicrophoneUsageDescription": "在智能助手与插件中录制语音消息或音频时使用麦克风。",
+          "NSPhotoLibraryAddUsageDescription": "将你选择保存的智能助手或插件图片存入照片图库。",
+          "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
+        }
+      },
+      "version": "2.0.16",
+      "buildVersion": "36",
+      "size": 52233186,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.16/MoviePilot-2.0.16-ios-unsigned.ipa",
+      "versionDate": "2026-11-29T15:01:52Z"
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "Samara",
+      "subtitle": "使用自己的 Apple 开发者证书签署和管理 IPA",
+      "category": "utilities",
+      "localizedDescription": "使用自己的 Apple 开发者证书签署和管理 IPA",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/thewonderofyou.Feather.png",
+      "website": "https://github.com/claration/feather",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "size": 14241853,
+          "date": "2026-07-05T02:11:53Z",
+          "version": "2.9.0",
+          "buildVersion": "1",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.9.0",
+      "buildVersion": "1",
+      "size": 14241853,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+      "versionDate": "2026-07-05T02:11:53Z"
     }
   ],
   "news": []
