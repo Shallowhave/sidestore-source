@@ -3651,6 +3651,333 @@
       "minOSVersion": "15.0",
       "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-11-27/ios-v1.3.3-2026-11-27.ipa",
       "versionDate": "2026-11-27T07:03:46Z"
+    },
+    {
+      "name": "Cassette",
+      "bundleIdentifier": "fr.mathieu-dubart.Cassette",
+      "developerName": "CassetteLab",
+      "subtitle": "连接 Navidrome 和其他 Subsonic / OpenSubsonic 服务听音乐。",
+      "category": "entertainment",
+      "localizedDescription": "连接 Navidrome 和其他 Subsonic / OpenSubsonic 服务听音乐。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/fr.mathieu-dubart.Cassette.png",
+      "website": "https://github.com/CassetteLab/cassette",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/CassetteLab/cassette/releases/download/v1.13.2/Cassette-1.13.2.ipa",
+          "size": 9798665,
+          "date": "2026-10-19T21:15:18Z",
+          "version": "1.13.2",
+          "buildVersion": "22",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Cassette needs to access your camera to take pictures for playlist artworks",
+          "NSLocalNetworkUsageDescription": "Cassette needs access to your local network to connect to your Navidrome or Subsonic server.",
+          "NSPhotoLibraryUsageDescription": "Cassette needs to access your library to upload pictures for playlists"
+        }
+      },
+      "version": "1.13.2",
+      "buildVersion": "22",
+      "size": 9798665,
+      "minOSVersion": "18.0",
+      "downloadURL": "https://github.com/CassetteLab/cassette/releases/download/v1.13.2/Cassette-1.13.2.ipa",
+      "versionDate": "2026-10-19T21:15:18Z"
+    },
+    {
+      "name": "Audiofilus",
+      "bundleIdentifier": "com.juanvillacortac.audiofilus",
+      "developerName": "juanvillacortac",
+      "subtitle": "像素风音乐播放器，提供 iPhone 版本。",
+      "category": "entertainment",
+      "localizedDescription": "像素风音乐播放器，提供 iPhone 版本。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.juanvillacortac.audiofilus.png",
+      "website": "https://github.com/juanvillacortac/audiofilus",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/juanvillacortac/audiofilus/releases/download/v0.26.0/audiofilus-ios-unsigned.ipa",
+          "size": 12592633,
+          "date": "2026-11-30T15:25:58Z",
+          "version": "0.26.0",
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Audiofilus looks for speakers, TVs and other players on your network to send music to them, and lets them find it."
+        }
+      },
+      "version": "0.26.0",
+      "buildVersion": "1",
+      "size": 12592633,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/juanvillacortac/audiofilus/releases/download/v0.26.0/audiofilus-ios-unsigned.ipa",
+      "versionDate": "2026-11-30T15:25:58Z"
+    },
+    {
+      "name": "Cloudified",
+      "bundleIdentifier": "com.vorynlabs.cloudified",
+      "developerName": "Voryn-Labs",
+      "subtitle": "把照片和视频备份到 Google Photos 或 Telegram（开发构建）。",
+      "category": "utilities",
+      "localizedDescription": "把照片和视频备份到 Google Photos 或 Telegram（开发构建）。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.vorynlabs.cloudified.png",
+      "website": "https://github.com/Voryn-Labs/Cloudified",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Voryn-Labs/Cloudified/releases/download/build-43150178566/Cloudified-unsigned.ipa",
+          "size": 17986115,
+          "date": "2026-11-12T04:06:05Z",
+          "version": "1.0",
+          "buildVersion": "40",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Cloudified backs up accessible original photos and videos, including hidden photos and every burst frame when iOS makes them available, to your enabled Google Photos and Telegram destinations."
+        }
+      },
+      "version": "1.0",
+      "buildVersion": "40",
+      "size": 17986115,
+      "minOSVersion": "26.0",
+      "downloadURL": "https://github.com/Voryn-Labs/Cloudified/releases/download/build-43150178566/Cloudified-unsigned.ipa",
+      "versionDate": "2026-11-12T04:06:05Z"
+    },
+    {
+      "name": "Tamio",
+      "bundleIdentifier": "sb.moe.tamio",
+      "developerName": "zxfccmm4",
+      "subtitle": "基于 Ghostty 的 SSH 终端，支持 SFTP 和服务器状态图表。",
+      "category": "developer",
+      "localizedDescription": "基于 Ghostty 的 SSH 终端，支持 SFTP 和服务器状态图表。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/sb.moe.tamio.png",
+      "website": "https://github.com/zxfccmm4/tamio",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.6.0-b46/TamioMobile-v0.6.0-b46.ipa",
+          "size": 35026137,
+          "date": "2026-12-02T02:33:59Z",
+          "version": "0.6.0",
+          "buildVersion": "0.6.0",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Face ID confirms it is you before a sensitive step or unlocking Tamio."
+        }
+      },
+      "version": "0.6.0",
+      "buildVersion": "0.6.0",
+      "size": 35026137,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.6.0-b46/TamioMobile-v0.6.0-b46.ipa",
+      "versionDate": "2026-12-02T02:33:59Z"
+    },
+    {
+      "name": "Fireball",
+      "bundleIdentifier": "com.fireball.nativeapp",
+      "developerName": "just-for-death",
+      "subtitle": "音乐播放器，支持同步歌词及 WebDAV 备份。",
+      "category": "entertainment",
+      "localizedDescription": "音乐播放器，支持同步歌词及 WebDAV 备份。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.fireball.nativeapp.png",
+      "website": "https://github.com/just-for-death/fireball",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/just-for-death/fireball/releases/download/v6.0.0/Fireball-6.0.0-ios-unsigned.ipa",
+          "size": 1555040,
+          "date": "2026-05-17T04:52:39Z",
+          "version": "6.0.0",
+          "buildVersion": "600",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSUserNotificationsUsageDescription": "Fireball notifies you when followed artists release new music."
+        }
+      },
+      "version": "6.0.0",
+      "buildVersion": "600",
+      "size": 1555040,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/just-for-death/fireball/releases/download/v6.0.0/Fireball-6.0.0-ios-unsigned.ipa",
+      "versionDate": "2026-05-17T04:52:39Z"
+    },
+    {
+      "name": "Studix",
+      "bundleIdentifier": "com.mecha.studix",
+      "developerName": "sh-hv",
+      "subtitle": "整理课程资料、PDF、扫描件、录音和待办（开发构建）。",
+      "category": "utilities",
+      "localizedDescription": "整理课程资料、PDF、扫描件、录音和待办（开发构建）。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.mecha.studix.png",
+      "website": "https://github.com/sh-hv/Studix",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/sh-hv/Studix/releases/download/build-48/Studix-unsigned.ipa",
+          "size": 4999992,
+          "date": "2026-11-18T13:04:20Z",
+          "version": "1.0",
+          "buildVersion": "1",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "لمسح المستندات وتحويلها إلى PDF",
+          "NSMicrophoneUsageDescription": "لتسجيل المحاضرات"
+        }
+      },
+      "version": "1.0",
+      "buildVersion": "1",
+      "size": 4999992,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/sh-hv/Studix/releases/download/build-48/Studix-unsigned.ipa",
+      "versionDate": "2026-11-18T13:04:20Z"
+    },
+    {
+      "name": "DSH Pocket",
+      "bundleIdentifier": "cc.unsplashz.dshpocket",
+      "developerName": "UnsplashZ",
+      "subtitle": "连接自己的 DeepSeek Harness 会话。",
+      "category": "developer",
+      "localizedDescription": "连接自己的 DeepSeek Harness 会话。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/cc.unsplashz.dshpocket.png",
+      "website": "https://github.com/UnsplashZ/dsh-pocket",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/UnsplashZ/dsh-pocket/releases/download/v0.4.2/DSHPocket-0.4.2-unsigned.ipa",
+          "size": 8646295,
+          "date": "2026-10-14T03:12:48Z",
+          "version": "0.4.2",
+          "buildVersion": "5",
+          "minOSVersion": "17.5"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "用相机扫描电脑上显示的配对二维码，完成与你自己电脑的配对。",
+          "NSLocalNetworkUsageDescription": "用于发现并直连同一局域网内已配对的电脑。打洞成功时数据不经过任何中转，更快也更省流量。",
+          "NSPhotoLibraryAddUsageDescription": "把电脑端返回的图片保存到你的相册。",
+          "NSPhotoLibraryUsageDescription": "选择照片后作为消息附件发送给你自己的电脑。照片只发给你已配对的电脑，不会上传到任何第三方。"
+        }
+      },
+      "version": "0.4.2",
+      "buildVersion": "5",
+      "size": 8646295,
+      "minOSVersion": "17.5",
+      "downloadURL": "https://github.com/UnsplashZ/dsh-pocket/releases/download/v0.4.2/DSHPocket-0.4.2-unsigned.ipa",
+      "versionDate": "2026-10-14T03:12:48Z"
+    },
+    {
+      "name": "SwiftIPA",
+      "bundleIdentifier": "com.xsxs18.SwiftIPA",
+      "developerName": "xsxs18-dev",
+      "subtitle": "在 iPhone 上签署 IPA（开发构建）。",
+      "category": "utilities",
+      "localizedDescription": "在 iPhone 上签署 IPA（开发构建）。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.xsxs18.SwiftIPA.png",
+      "website": "https://github.com/xsxs18-dev/SwiftIPA",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/xsxs18-dev/SwiftIPA/releases/download/build-40/SwiftIPA-unsigned.ipa",
+          "size": 3260940,
+          "date": "2026-11-03T22:13:44Z",
+          "version": "1.8.0",
+          "buildVersion": "40",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "SwiftIPA runs a local server on your device so iOS can install the app you just signed."
+        }
+      },
+      "version": "1.8.0",
+      "buildVersion": "40",
+      "size": 3260940,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/xsxs18-dev/SwiftIPA/releases/download/build-40/SwiftIPA-unsigned.ipa",
+      "versionDate": "2026-11-03T22:13:44Z"
+    },
+    {
+      "name": "MeshCore",
+      "bundleIdentifier": "io.github.thatsfguy.meshcore.ios",
+      "developerName": "thatSFguy",
+      "subtitle": "通过蓝牙连接 MeshCore LoRa 设备，进行离线通信。",
+      "category": "utilities",
+      "localizedDescription": "通过蓝牙连接 MeshCore LoRa 设备，进行离线通信。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/io.github.thatsfguy.meshcore.ios.png",
+      "website": "https://github.com/thatSFguy/meshcore-mobile-app",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/thatSFguy/meshcore-mobile-app/releases/download/ios-v0.2.3/MeshCoreHardened-iOS-0.2.3-unsigned.ipa",
+          "size": 4199292,
+          "date": "2026-11-29T03:40:16Z",
+          "version": "0.2.3",
+          "buildVersion": "5",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "MeshCore uses Bluetooth Low Energy to talk to your MeshCore LoRa radio. Granting Bluetooth lets the app send and receive off-grid messages through the radio.",
+          "NSCameraUsageDescription": "MeshCore uses the camera to scan contact and community QR codes so you can add them without typing long hex strings."
+        }
+      },
+      "version": "0.2.3",
+      "buildVersion": "5",
+      "size": 4199292,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/thatSFguy/meshcore-mobile-app/releases/download/ios-v0.2.3/MeshCoreHardened-iOS-0.2.3-unsigned.ipa",
+      "versionDate": "2026-11-29T03:40:16Z"
+    },
+    {
+      "name": "Audiobookshelf",
+      "bundleIdentifier": "com.audiobookshelf.app",
+      "developerName": "advplyr",
+      "subtitle": "Audiobookshelf 官方移动客户端，连接自建服务听有声书（测试版）。",
+      "category": "entertainment",
+      "localizedDescription": "Audiobookshelf 官方移动客户端，连接自建服务听有声书（测试版）。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.audiobookshelf.app.png",
+      "website": "https://github.com/advplyr/audiobookshelf-app",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/advplyr/audiobookshelf-app/releases/download/v0.14.2-beta/Audiobookshelf.ipa",
+          "size": 9305678,
+          "date": "2026-09-27T22:52:34Z",
+          "version": "0.14.2",
+          "buildVersion": "48",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {}
+      },
+      "version": "0.14.2",
+      "buildVersion": "48",
+      "size": 9305678,
+      "minOSVersion": "14.0",
+      "downloadURL": "https://github.com/advplyr/audiobookshelf-app/releases/download/v0.14.2-beta/Audiobookshelf.ipa",
+      "versionDate": "2026-09-27T22:52:34Z"
     }
   ],
   "news": []
