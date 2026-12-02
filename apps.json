@@ -3978,6 +3978,312 @@
       "minOSVersion": "14.0",
       "downloadURL": "https://github.com/advplyr/audiobookshelf-app/releases/download/v0.14.2-beta/Audiobookshelf.ipa",
       "versionDate": "2026-09-27T22:52:34Z"
+    },
+    {
+      "name": "HomeRoll",
+      "bundleIdentifier": "org.homeroll.app",
+      "developerName": "silentprovider423",
+      "subtitle": "连接自建 Immich 浏览照片。",
+      "category": "utilities",
+      "localizedDescription": "连接自建 Immich 浏览照片。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/org.homeroll.app.png",
+      "website": "https://github.com/silentprovider423/HomeRoll",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.35/HomeRoll.ipa",
+          "size": 3214174,
+          "date": "2026-11-30T19:49:20Z",
+          "version": "1.0.35",
+          "buildVersion": "36",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Damit „Ausgeblendet“ und „Zuletzt gelöscht“ nur du öffnen kannst.",
+          "NSLocalNetworkUsageDescription": "Verbindung zu deinem Fotoserver im Heimnetz.",
+          "NSPhotoLibraryAddUsageDescription": "Damit Fotos vom Server auf dem iPhone gespeichert werden können.",
+          "NSPhotoLibraryUsageDescription": "Damit deine Fotos auf deinem eigenen Server gesichert werden."
+        }
+      },
+      "version": "1.0.35",
+      "buildVersion": "36",
+      "size": 3214174,
+      "minOSVersion": "26.0",
+      "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.35/HomeRoll.ipa",
+      "versionDate": "2026-11-30T19:49:20Z"
+    },
+    {
+      "name": "Background Sync for Immich",
+      "bundleIdentifier": "com.difei.immichbackup",
+      "developerName": "dddd-zdf",
+      "subtitle": "通过 PhotoKit 扩展后台双向同步 Immich 与系统相册。需支持 ExtensionKit 签名的工具。开启删除同步后，两端删除会互相同步。",
+      "category": "utilities",
+      "localizedDescription": "通过 PhotoKit 扩展后台双向同步 Immich 与系统相册。需支持 ExtensionKit 签名的工具。开启删除同步后，两端删除会互相同步。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.difei.immichbackup.png",
+      "website": "https://github.com/dddd-zdf/background-sync-for-immich",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/dddd-zdf/background-sync-for-immich/releases/download/v0.10.1/BackgroundSync-0.10.1.ipa",
+          "size": 614580,
+          "date": "2026-10-19T19:00:36Z",
+          "version": "0.10.1",
+          "buildVersion": "40",
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Background Sync keeps your photos in sync with your Immich server, uploading new ones and syncing deletions."
+        }
+      },
+      "version": "0.10.1",
+      "buildVersion": "40",
+      "size": 614580,
+      "minOSVersion": "27.0",
+      "downloadURL": "https://github.com/dddd-zdf/background-sync-for-immich/releases/download/v0.10.1/BackgroundSync-0.10.1.ipa",
+      "versionDate": "2026-10-19T19:00:36Z"
+    },
+    {
+      "name": "TheFeed",
+      "bundleIdentifier": "com.thefeed.ios",
+      "developerName": "sartoopjj",
+      "subtitle": "通过自建服务读取 Telegram 频道和公开 X 动态。",
+      "category": "news",
+      "localizedDescription": "通过自建服务读取 Telegram 频道和公开 X 动态。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.thefeed.ios.png",
+      "website": "https://github.com/sartoopjj/thefeed",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/sartoopjj/thefeed/releases/download/v0.45.0/thefeed-ios-v0.45.0-unsigned.ipa",
+          "size": 9305052,
+          "date": "2026-11-15T13:53:39Z",
+          "version": "0.45.0",
+          "buildVersion": "1",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "thefeed needs to save downloaded images and videos to your Photos library."
+        }
+      },
+      "version": "0.45.0",
+      "buildVersion": "1",
+      "size": 9305052,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/sartoopjj/thefeed/releases/download/v0.45.0/thefeed-ios-v0.45.0-unsigned.ipa",
+      "versionDate": "2026-11-15T13:53:39Z"
+    },
+    {
+      "name": "TalkToHermes",
+      "bundleIdentifier": "net.acelab.TalkToHermes",
+      "developerName": "AF360",
+      "subtitle": "iPhone 和 iPad 的 Hermes Agent 按住说话客户端，需自建 TalkToHermes Voice Bridge 和 HTTPS 入口。",
+      "category": "utilities",
+      "localizedDescription": "iPhone 和 iPad 的 Hermes Agent 按住说话客户端，需自建 TalkToHermes Voice Bridge 和 HTTPS 入口。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/net.acelab.TalkToHermes.png",
+      "website": "https://github.com/AF360/TalkToHermes",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/AF360/TalkToHermes/releases/download/v1.0.4/TalkToHermes-1.0.4-build4-unsigned.ipa",
+          "size": 1166059,
+          "date": "2026-09-05T15:28:48Z",
+          "version": "1.0.4",
+          "buildVersion": "4",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "TalkToHermes benötigt das Mikrofon für Push-to-Talk-Sprachnachrichten."
+        }
+      },
+      "version": "1.0.4",
+      "buildVersion": "4",
+      "size": 1166059,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/AF360/TalkToHermes/releases/download/v1.0.4/TalkToHermes-1.0.4-build4-unsigned.ipa",
+      "versionDate": "2026-09-05T15:28:48Z"
+    },
+    {
+      "name": "Expense",
+      "bundleIdentifier": "com.winchellwang.Expense",
+      "developerName": "WinchellWang",
+      "subtitle": "开源日常记账工具。",
+      "category": "utilities",
+      "localizedDescription": "开源日常记账工具。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.winchellwang.Expense.png",
+      "website": "https://github.com/WinchellWang/expense",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/WinchellWang/expense/releases/download/Expense_v1.2/Expense_V1.2.ipa",
+          "size": 1300550,
+          "date": "2026-09-25T20:04:25Z",
+          "version": "1.2",
+          "buildVersion": "1",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2",
+      "buildVersion": "1",
+      "size": 1300550,
+      "minOSVersion": "18.0",
+      "downloadURL": "https://github.com/WinchellWang/expense/releases/download/Expense_v1.2/Expense_V1.2.ipa",
+      "versionDate": "2026-09-25T20:04:25Z"
+    },
+    {
+      "name": "NetFlow",
+      "bundleIdentifier": "com.duyhoang.netflow",
+      "developerName": "hnduy910",
+      "subtitle": "查看 Wi-Fi 和蜂窝数据用量。",
+      "category": "utilities",
+      "localizedDescription": "查看 Wi-Fi 和蜂窝数据用量。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.duyhoang.netflow.png",
+      "website": "https://github.com/hnduy910/NetFlow",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/hnduy910/NetFlow/releases/download/v4.2.0-build29/NetFlow_Universal_v4.2.0-build29.ipa",
+          "size": 1698844,
+          "date": "2026-09-22T01:16:26Z",
+          "version": "4.2.0",
+          "buildVersion": "29",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "NetFlow reads local network details to display connection information.",
+          "NSLocationWhenInUseUsageDescription": "NetFlow uses your current location to display local weather for your area."
+        }
+      },
+      "version": "4.2.0",
+      "buildVersion": "29",
+      "size": 1698844,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/hnduy910/NetFlow/releases/download/v4.2.0-build29/NetFlow_Universal_v4.2.0-build29.ipa",
+      "versionDate": "2026-09-22T01:16:26Z"
+    },
+    {
+      "name": "Beszel Swift",
+      "bundleIdentifier": "com.nohitdev.Beszel",
+      "developerName": "Loriage",
+      "subtitle": "连接自建 Beszel 查看服务器监控数据。",
+      "category": "utilities",
+      "localizedDescription": "连接自建 Beszel 查看服务器监控数据。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.nohitdev.Beszel.png",
+      "website": "https://github.com/Loriage/Beszel-Swift-App",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Loriage/Beszel-Swift-App/releases/download/v26.9.4/Beszel.ipa",
+          "size": 14174024,
+          "date": "2026-09-28T10:39:43Z",
+          "version": "26.9.4",
+          "buildVersion": "87",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlock Beszel Companion to access your server data"
+        }
+      },
+      "version": "26.9.4",
+      "buildVersion": "87",
+      "size": 14174024,
+      "minOSVersion": "18.0",
+      "downloadURL": "https://github.com/Loriage/Beszel-Swift-App/releases/download/v26.9.4/Beszel.ipa",
+      "versionDate": "2026-09-28T10:39:43Z"
+    },
+    {
+      "name": "PulseLoop",
+      "bundleIdentifier": "xyz.sakshambhutani.pulseloop2",
+      "developerName": "saksham2001",
+      "subtitle": "运动和健康数据记录工具（测试版）。",
+      "category": "utilities",
+      "localizedDescription": "运动和健康数据记录工具（测试版）。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/xyz.sakshambhutani.pulseloop2.png",
+      "website": "https://github.com/saksham2001/PulseLoopiOS",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/saksham2001/PulseLoopiOS/releases/download/v2.7.0-beta.1/PulseLoop-v2.7.0-beta.1.ipa",
+          "size": 13441903,
+          "date": "2026-11-30T17:39:07Z",
+          "version": "2.6.0",
+          "buildVersion": "1",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "PulseLoop connects to your SMART_RING to sync activity, heart rate, SpO2, and sleep.",
+          "NSBluetoothPeripheralUsageDescription": "PulseLoop connects to your SMART_RING to sync activity, heart rate, SpO2, and sleep.",
+          "NSCameraUsageDescription": "Attach a photo to ask the AI Coach about it.",
+          "NSHealthShareUsageDescription": "PulseLoop reads your Health profile (age, sex, height, weight) to personalize calorie and vitals insights.",
+          "NSHealthUpdateUsageDescription": "PulseLoop writes your ring's heart rate, blood oxygen, HRV, temperature, sleep, activity, and workouts to Apple Health — only for the data types you enable.",
+          "NSLocalNetworkUsageDescription": "PulseLoop connects to the AI model server you run on your own network, so coaching can happen without sending your health data to a cloud provider.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "PulseLoop keeps recording your workout route in the background while a workout is active.",
+          "NSLocationWhenInUseUsageDescription": "PulseLoop records your route during outdoor workouts, and — when enabled — uses your approximate location for weather-aware coaching."
+        }
+      },
+      "version": "2.6.0",
+      "buildVersion": "1",
+      "size": 13441903,
+      "minOSVersion": "18.0",
+      "downloadURL": "https://github.com/saksham2001/PulseLoopiOS/releases/download/v2.7.0-beta.1/PulseLoop-v2.7.0-beta.1.ipa",
+      "versionDate": "2026-11-30T17:39:07Z"
+    },
+    {
+      "name": "ryP0",
+      "bundleIdentifier": "com.ry0.ryP0",
+      "developerName": "Sami-Wali",
+      "subtitle": "浏览应用源、下载 IPA 和管理版本。",
+      "category": "utilities",
+      "localizedDescription": "浏览应用源、下载 IPA 和管理版本。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.ry0.ryP0.png",
+      "website": "https://github.com/Sami-Wali/ryP0",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
+          "size": 16554800,
+          "date": "2026-11-12T18:39:43Z",
+          "version": "2.3.2",
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "Save selected repository icons to Photos."
+        }
+      },
+      "version": "2.3.2",
+      "buildVersion": "1",
+      "size": 16554800,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
+      "versionDate": "2026-11-12T18:39:43Z"
     }
   ],
   "news": []
