@@ -208,6 +208,14 @@
       "website": "https://github.com/XITRIX/iTorrent",
       "versions": [
         {
+          "version": "2.3.0",
+          "buildVersion": "1",
+          "minOSVersion": "16.0",
+          "date": "2026-12-01T13:25:01Z",
+          "size": 25073464,
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa"
+        },
+        {
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
           "size": 24288935,
           "date": "2026-07-19T09:59:41Z",
@@ -225,12 +233,12 @@
           "NSLocalNetworkUsageDescription": "iTorrent uses the local network to discover playback devices and cast video on your network."
         }
       },
-      "version": "2.2.0",
+      "version": "2.3.0",
       "buildVersion": "1",
-      "size": 24288935,
+      "size": 25073464,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
-      "versionDate": "2026-07-19T09:59:41Z"
+      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+      "versionDate": "2026-12-01T13:25:01Z"
     },
     {
       "name": "PPSSPP",
@@ -649,6 +657,14 @@
       "website": "https://github.com/nekohasekai/open-screen-sharing",
       "versions": [
         {
+          "version": "1.0.12",
+          "buildVersion": "84",
+          "minOSVersion": "15.0",
+          "date": "2026-12-01T14:56:52Z",
+          "size": 11817127,
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.12/OpenScreenSharing.ipa"
+        },
+        {
           "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.11/OpenScreenSharing.ipa",
           "size": 11813792,
           "date": "2026-11-26T04:39:39Z",
@@ -664,12 +680,12 @@
           "NSMicrophoneUsageDescription": "Screen Sharing sends your voice to the computer you’re connected to."
         }
       },
-      "version": "1.0.11",
-      "buildVersion": "81",
-      "size": 11813792,
+      "version": "1.0.12",
+      "buildVersion": "84",
+      "size": 11817127,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.11/OpenScreenSharing.ipa",
-      "versionDate": "2026-11-26T04:39:39Z"
+      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.12/OpenScreenSharing.ipa",
+      "versionDate": "2026-12-01T14:56:52Z"
     },
     {
       "name": "MoviePilot",
@@ -893,6 +909,14 @@
       "website": "https://github.com/InukaAsith/TwinDesk",
       "versions": [
         {
+          "version": "3.3.0",
+          "buildVersion": "114",
+          "minOSVersion": "16.0",
+          "date": "2026-12-02T15:37:31Z",
+          "size": 4283609,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.0/TwinDesk.ipa"
+        },
+        {
           "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
           "size": 3706522,
           "date": "2026-11-15T04:43:39Z",
@@ -910,15 +934,17 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn’t on screen. It never stores or sends where you are.",
           "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn’t on screen. It never stores or sends where you are.",
           "NSMicrophoneUsageDescription": "Send this microphone’s sound to your computer, while you let it.",
-          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
+          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on).",
+          "NSFaceIDUsageDescription": "Confirm it’s you before restarting, shutting down or unlocking a computer of your mesh, or answering a pairing.",
+          "NSPhotoLibraryAddUsageDescription": "To save screenshots of the computer's screen."
         }
       },
-      "version": "3.2.1",
-      "buildVersion": "90",
-      "size": 3706522,
+      "version": "3.3.0",
+      "buildVersion": "114",
+      "size": 4283609,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.2.1/TwinDesk.ipa",
-      "versionDate": "2026-11-15T04:43:39Z"
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.0/TwinDesk.ipa",
+      "versionDate": "2026-12-02T15:37:31Z"
     },
     {
       "name": "Mirarr",
@@ -930,6 +956,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.example.Mirarr.png",
       "website": "https://github.com/mirarr-app/mirarr",
       "versions": [
+        {
+          "version": "3.3.5",
+          "buildVersion": "3.3.5",
+          "minOSVersion": "13.0",
+          "date": "2026-12-02T06:49:35Z",
+          "size": 11733270,
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa"
+        },
         {
           "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.4/mirarr.ipa",
           "size": 11809610,
@@ -943,12 +977,12 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "3.3.4",
-      "buildVersion": "3.3.4",
-      "size": 11809610,
+      "version": "3.3.5",
+      "buildVersion": "3.3.5",
+      "size": 11733270,
       "minOSVersion": "13.0",
-      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.4/mirarr.ipa",
-      "versionDate": "2026-11-22T12:41:47Z"
+      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa",
+      "versionDate": "2026-12-02T06:49:35Z"
     },
     {
       "name": "Maid",
@@ -1069,6 +1103,14 @@
       "website": "https://github.com/serrebidev/BlindRSS-iOS",
       "versions": [
         {
+          "version": "0.1.26",
+          "buildVersion": "26",
+          "minOSVersion": "17.0",
+          "date": "2026-12-01T05:12:12Z",
+          "size": 5905845,
+          "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.26/BlindRSS-0.1.26-iOS.ipa"
+        },
+        {
           "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.25/BlindRSS-0.1.25-iOS.ipa",
           "size": 5905907,
           "date": "2026-12-01T03:16:40Z",
@@ -1084,12 +1126,12 @@
           "NSSpeechRecognitionUsageDescription": "BlindRSS transcribes news videos on this device, so articles that are only a video can be read as text."
         }
       },
-      "version": "0.1.25",
-      "buildVersion": "25",
-      "size": 5905907,
+      "version": "0.1.26",
+      "buildVersion": "26",
+      "size": 5905845,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.25/BlindRSS-0.1.25-iOS.ipa",
-      "versionDate": "2026-12-01T03:16:40Z"
+      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.26/BlindRSS-0.1.26-iOS.ipa",
+      "versionDate": "2026-12-01T05:12:12Z"
     },
     {
       "name": "Legado iOS",
@@ -1200,6 +1242,14 @@
       "website": "https://github.com/Ckxkx/account-atlas",
       "versions": [
         {
+          "version": "2.7",
+          "buildVersion": "1149",
+          "minOSVersion": "17.0",
+          "date": "2026-12-02T10:43:44Z",
+          "size": 4780507,
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.7/Atlas.ipa"
+        },
+        {
           "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.6/Atlas.ipa",
           "size": 4720976,
           "date": "2026-11-29T04:50:31Z",
@@ -1211,15 +1261,15 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSFaceIDUsageDescription": "用于解锁账号星图和查看完整账号"
+          "NSFaceIDUsageDescription": "用于解锁账号星图、查看完整账号和保存在本机的密码"
         }
       },
-      "version": "2.6",
-      "buildVersion": "1134",
-      "size": 4720976,
+      "version": "2.7",
+      "buildVersion": "1149",
+      "size": 4780507,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.6/Atlas.ipa",
-      "versionDate": "2026-11-29T04:50:31Z"
+      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.7/Atlas.ipa",
+      "versionDate": "2026-12-02T10:43:44Z"
     },
     {
       "name": "AniBaka",
@@ -1581,6 +1631,14 @@
       "website": "https://github.com/81199000/DouDuo",
       "versions": [
         {
+          "version": "2.0.6",
+          "buildVersion": "139",
+          "minOSVersion": "26.0",
+          "date": "2026-12-02T07:05:15Z",
+          "size": 22008261,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.6/DouDuo-2.0.6-unsigned.ipa"
+        },
+        {
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.4/DouDuo-2.0.4-unsigned.ipa",
           "size": 21959206,
           "date": "2026-11-29T19:19:27Z",
@@ -1598,12 +1656,12 @@
           "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
         }
       },
-      "version": "2.0.4",
-      "buildVersion": "137",
-      "size": 21959206,
+      "version": "2.0.6",
+      "buildVersion": "139",
+      "size": 22008261,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.4/DouDuo-2.0.4-unsigned.ipa",
-      "versionDate": "2026-11-29T19:19:27Z"
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.6/DouDuo-2.0.6-unsigned.ipa",
+      "versionDate": "2026-12-02T07:05:15Z"
     },
     {
       "name": "GuoDuo",
@@ -1615,6 +1673,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.hongguo.png",
       "website": "https://github.com/81199000/GuoDuo",
       "versions": [
+        {
+          "version": "1.1.5",
+          "buildVersion": "48",
+          "minOSVersion": "18.4",
+          "date": "2026-12-02T08:33:40Z",
+          "size": 8141152,
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.5/GuoDuo-1.1.5-unsigned.ipa"
+        },
         {
           "version": "1.1.2",
           "buildVersion": "45",
@@ -1639,12 +1705,12 @@
           "NSLocalNetworkUsageDescription": "GuoDuo 需要访问本地网络，才能找到你家里的电视、安装 GuoDuo TV 和用手机遥控。"
         }
       },
-      "version": "1.1.2",
-      "buildVersion": "45",
-      "size": 8011626,
+      "version": "1.1.5",
+      "buildVersion": "48",
+      "size": 8141152,
       "minOSVersion": "18.4",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.2/GuoDuo-1.1.2-unsigned.ipa",
-      "versionDate": "2026-11-30T14:54:03Z"
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.5/GuoDuo-1.1.5-unsigned.ipa",
+      "versionDate": "2026-12-02T08:33:40Z"
     },
     {
       "name": "Husk",
@@ -1830,6 +1896,14 @@
       "website": "https://github.com/LinkPass888/Kazumi-Swift",
       "versions": [
         {
+          "version": "3.1.4",
+          "buildVersion": "30104",
+          "minOSVersion": "26.0",
+          "date": "2026-12-02T11:51:38Z",
+          "size": 21581388,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.4/Kazumi_ios_v3.1.4_no_sign.ipa"
+        },
+        {
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.3/Kazumi_ios_v3.1.3_no_sign.ipa",
           "size": 21572090,
           "date": "2026-11-25T02:28:50Z",
@@ -1845,12 +1919,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于把播放器截图保存到相册。"
         }
       },
-      "version": "3.1.3",
-      "buildVersion": "30103",
-      "size": 21572090,
+      "version": "3.1.4",
+      "buildVersion": "30104",
+      "size": 21581388,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.3/Kazumi_ios_v3.1.3_no_sign.ipa",
-      "versionDate": "2026-11-25T02:28:50Z"
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.4/Kazumi_ios_v3.1.4_no_sign.ipa",
+      "versionDate": "2026-12-02T11:51:38Z"
     },
     {
       "name": "Madeira",
@@ -2440,6 +2514,14 @@
       "website": "https://github.com/KaiC5504/BiliFast",
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "3",
+          "minOSVersion": "26.0",
+          "date": "2026-12-02T10:42:06Z",
+          "size": 19380512,
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-3/BiliFast-1.5.0-3.ipa"
+        },
+        {
           "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-2/BiliFast-1.5.0-2.ipa",
           "size": 19266281,
           "date": "2026-11-20T05:31:08Z",
@@ -2458,11 +2540,11 @@
         }
       },
       "version": "1.5.0",
-      "buildVersion": "2",
-      "size": 19266281,
+      "buildVersion": "3",
+      "size": 19380512,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-2/BiliFast-1.5.0-2.ipa",
-      "versionDate": "2026-11-20T05:31:08Z"
+      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-3/BiliFast-1.5.0-3.ipa",
+      "versionDate": "2026-12-02T10:42:06Z"
     },
     {
       "name": "cilicili",
@@ -2507,6 +2589,14 @@
       "website": "https://github.com/liuliuya2333/LiLite",
       "versions": [
         {
+          "version": "1.0.55",
+          "buildVersion": "80",
+          "minOSVersion": "17.0",
+          "date": "2026-12-02T07:55:58Z",
+          "size": 34876642,
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.55/LiLite-1.0.55-unsigned.ipa"
+        },
+        {
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.52/LiLite-1.0.52-unsigned.ipa",
           "size": 34346227,
           "date": "2026-11-30T22:51:54Z",
@@ -2526,12 +2616,12 @@
           "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息。设备无法本地识别时，语音会交由 Apple 的语音识别服务处理。"
         }
       },
-      "version": "1.0.52",
-      "buildVersion": "77",
-      "size": 34346227,
+      "version": "1.0.55",
+      "buildVersion": "80",
+      "size": 34876642,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.52/LiLite-1.0.52-unsigned.ipa",
-      "versionDate": "2026-11-30T22:51:54Z"
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.55/LiLite-1.0.55-unsigned.ipa",
+      "versionDate": "2026-12-02T07:55:58Z"
     },
     {
       "name": "UTM Remote",
@@ -2887,6 +2977,14 @@
       "website": "https://github.com/zydeco/minivmac4ios",
       "versions": [
         {
+          "version": "2.6",
+          "buildVersion": "15",
+          "minOSVersion": "13.4",
+          "date": "2024-07-09T16:19:25Z",
+          "size": 668434,
+          "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.6/minivmac4ios-2.6.ipa"
+        },
+        {
           "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.5/minivmac4ios-2.5.ipa",
           "size": 1194371,
           "date": "2022-05-26T18:30:55Z",
@@ -2901,12 +2999,12 @@
         ],
         "privacy": {}
       },
-      "version": "2.5",
-      "buildVersion": "14",
-      "size": 1194371,
-      "minOSVersion": "9.0",
-      "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.5/minivmac4ios-2.5.ipa",
-      "versionDate": "2022-05-26T18:30:55Z"
+      "version": "2.6",
+      "buildVersion": "15",
+      "size": 668434,
+      "minOSVersion": "13.4",
+      "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.6/minivmac4ios-2.6.ipa",
+      "versionDate": "2024-07-09T16:19:25Z"
     },
     {
       "name": "XPatcher",
