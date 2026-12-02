@@ -4284,6 +4284,42 @@
       "minOSVersion": "17.0",
       "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
       "versionDate": "2026-11-12T18:39:43Z"
+    },
+    {
+      "name": "映匣 Yingxia",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "jo32",
+      "subtitle": "支持导入 TVBox JSON、JavaScript 和部分 JAR 源",
+      "localizedDescription": "支持导入 TVBox JSON、JavaScript 和部分 JAR 源。不同站点和虫包的播放兼容性可能不同。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.jo32.yingxia.ios.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.38",
+          "buildVersion": "77",
+          "date": "2026-12-02",
+          "localizedDescription": "• 全新的点播源\n• 会动的图标\n• 全新设计的设置\n\n• A New Sources Tab\n• Animated Icons\n• Redesigned Settings",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.38/Yingxia-1.8.38-ios.ipa",
+          "size": 195744137,
+          "sha256": "3293cace83b5ef3907f11ed3c6e1c46de773164f61041f41bc146b120fbbfe64",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
+          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, and find Yingxia on your other devices.",
+          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos."
+        }
+      },
+      "version": "1.8.38",
+      "buildVersion": "77",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.38/Yingxia-1.8.38-ios.ipa",
+      "size": 195744137,
+      "minOSVersion": "17.0",
+      "versionDate": "2026-12-02",
+      "website": "https://github.com/jo32/tvbox-silicon"
     }
   ],
   "news": []
