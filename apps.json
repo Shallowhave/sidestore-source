@@ -3307,6 +3307,350 @@
       "minOSVersion": "9.0",
       "downloadURL": "https://downloads.scummvm.org/frs/scummvm/2026.4.0/scummvm-2026.4.0-ios9-15.5-armv7-arm64-signed.ipa",
       "versionDate": "2026-10-27T00:16:15+00:00"
+    },
+    {
+      "name": "Ketch",
+      "bundleIdentifier": "com.linroid.ketch.app",
+      "developerName": "linroid",
+      "subtitle": "跨平台下载管理器，支持在 iPhone 上管理下载任务。",
+      "category": "utilities",
+      "localizedDescription": "跨平台下载管理器，支持在 iPhone 上管理下载任务。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.linroid.ketch.app.png",
+      "website": "https://github.com/linroid/Ketch",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
+          "size": 29921372,
+          "date": "2026-11-14T10:56:14Z",
+          "version": "0.10.5",
+          "buildVersion": "66",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Ketch looks for your other devices running Ketch on this network, so you can add them and control their downloads."
+        }
+      },
+      "version": "0.10.5",
+      "buildVersion": "66",
+      "size": 29921372,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
+      "versionDate": "2026-11-14T10:56:14Z"
+    },
+    {
+      "name": "Debrify",
+      "bundleIdentifier": "com.varunsalian.debrify",
+      "developerName": "varunsalian",
+      "subtitle": "Your personal media hub — browse, stream, and organize media from your own services and servers, with a cinematic built-in player. Android, Android TV, iOS, Windows, macOS, and Linux.",
+      "category": "entertainment",
+      "localizedDescription": "Your personal media hub — browse, stream, and organize media from your own services and servers, with a cinematic built-in player. Android, Android TV, iOS, Windows, macOS, and Linux.",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.varunsalian.debrify.png",
+      "website": "https://github.com/varunsalian/debrify",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/varunsalian/debrify/releases/download/v0.11.0-beta.1/debrify-v0.11.0-beta.1-unsigned.ipa",
+          "size": 39783612,
+          "date": "2026-11-18T07:50:05Z",
+          "version": "0.11.0.1",
+          "buildVersion": "63",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Debrify connects to WebDAV servers and companion devices on your local network."
+        }
+      },
+      "version": "0.11.0.1",
+      "buildVersion": "63",
+      "size": 39783612,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/varunsalian/debrify/releases/download/v0.11.0-beta.1/debrify-v0.11.0-beta.1-unsigned.ipa",
+      "versionDate": "2026-11-18T07:50:05Z"
+    },
+    {
+      "name": "LocalWave",
+      "bundleIdentifier": "com.olegpustovit.localwave",
+      "developerName": "olegpustovit",
+      "subtitle": "播放「文件」和 iCloud Drive 里的本地音乐（测试版）。",
+      "category": "entertainment",
+      "localizedDescription": "播放「文件」和 iCloud Drive 里的本地音乐（测试版）。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.olegpustovit.localwave.png",
+      "website": "https://github.com/olegpustovit/localwave",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/olegpustovit/localwave/releases/download/v1.0.0-beta.4/LocalWave-unsigned.ipa",
+          "size": 103799418,
+          "date": "2026-11-05T17:56:47Z",
+          "version": "1.0.0",
+          "buildVersion": "4.1",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "buildVersion": "4.1",
+      "size": 103799418,
+      "minOSVersion": "18.0",
+      "downloadURL": "https://github.com/olegpustovit/localwave/releases/download/v1.0.0-beta.4/LocalWave-unsigned.ipa",
+      "versionDate": "2026-11-05T17:56:47Z"
+    },
+    {
+      "name": "Laya",
+      "bundleIdentifier": "com.music.laya",
+      "developerName": "impin2rex",
+      "subtitle": "第三方音乐播放器，支持同步歌词。",
+      "category": "entertainment",
+      "localizedDescription": "第三方音乐播放器，支持同步歌词。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.music.laya.png",
+      "website": "https://github.com/impin2rex/Laya",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.7/Laya-1.9.7-ios.ipa",
+          "size": 82507595,
+          "date": "2026-11-28T17:01:25Z",
+          "version": "1.9.7",
+          "buildVersion": "38",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Laya finds Chromecasts and Google Cast speakers on your Wi-Fi so you can play music on them.",
+          "NSMicrophoneUsageDescription": "Laya listens through the microphone when you search by voice or recognize a song playing nearby.",
+          "NSPhotoLibraryAddUsageDescription": "Laya saves your Replay and lyrics cards to your photo library when you tap Save.",
+          "NSSpeechRecognitionUsageDescription": "Laya turns what you say into a search for songs, artists, albums and playlists."
+        }
+      },
+      "version": "1.9.7",
+      "buildVersion": "38",
+      "size": 82507595,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.7/Laya-1.9.7-ios.ipa",
+      "versionDate": "2026-11-28T17:01:25Z"
+    },
+    {
+      "name": "Resonate",
+      "bundleIdentifier": "org.resonate.ios",
+      "developerName": "vibe-technologies-llc",
+      "subtitle": "以本地音乐库为主的开源播放器。",
+      "category": "entertainment",
+      "localizedDescription": "以本地音乐库为主的开源播放器。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/org.resonate.ios.png",
+      "website": "https://github.com/vibe-technologies-llc/resonate",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.18.0/resonate-0.18.0-ios.ipa",
+          "size": 22561092,
+          "date": "2026-12-02T01:06:21Z",
+          "version": "0.18.0",
+          "buildVersion": "22",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.hardened-process",
+          "com.apple.security.hardened-process.checked-allocations",
+          "com.apple.security.hardened-process.dyld-ro",
+          "com.apple.security.hardened-process.enhanced-security-version-string"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Resonate finds your other devices on this network and keeps them in step, sending songs directly between them, plays to the streamers and amplifiers you choose on it, and offers your music to them when you turn that on.",
+          "NSMicrophoneUsageDescription": "Resonate listens for a few seconds when you ask it to name the song playing around you."
+        }
+      },
+      "version": "0.18.0",
+      "buildVersion": "22",
+      "size": 22561092,
+      "minOSVersion": "26.0",
+      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.18.0/resonate-0.18.0-ios.ipa",
+      "versionDate": "2026-12-02T01:06:21Z"
+    },
+    {
+      "name": "LatentJam",
+      "bundleIdentifier": "io.github.nikitasud.latentjam.kmp",
+      "developerName": "Nikita-sud",
+      "subtitle": "A local music player that understands what your library sounds like: on-device neural shuffle and rediscovery for the music you already own. Android + iOS, Kotlin Multiplatform, Apache-2.0.",
+      "category": "entertainment",
+      "localizedDescription": "A local music player that understands what your library sounds like: on-device neural shuffle and rediscovery for the music you already own. Android + iOS, Kotlin Multiplatform, Apache-2.0.",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/io.github.nikitasud.latentjam.kmp.png",
+      "website": "https://github.com/Nikita-sud/latentjam",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.7/LatentJam-v0.9.7-unsigned.ipa",
+          "size": 46134642,
+          "date": "2026-12-01T06:57:39Z",
+          "version": "0.9.7",
+          "buildVersion": "48",
+          "minOSVersion": "15.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "LatentJam uses your on-device music library to organize tracks and make private recommendations locally."
+        }
+      },
+      "version": "0.9.7",
+      "buildVersion": "48",
+      "size": 46134642,
+      "minOSVersion": "15.1",
+      "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.7/LatentJam-v0.9.7-unsigned.ipa",
+      "versionDate": "2026-12-01T06:57:39Z"
+    },
+    {
+      "name": "Aura",
+      "bundleIdentifier": "com.aura.goldian",
+      "developerName": "adrbn",
+      "subtitle": "连接 Navidrome 或其他 Subsonic 音乐库的客户端。",
+      "category": "entertainment",
+      "localizedDescription": "连接 Navidrome 或其他 Subsonic 音乐库的客户端。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.aura.goldian.png",
+      "website": "https://github.com/adrbn/aura",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/adrbn/aura/releases/download/v1.10.0-build.642/Aura-v1.10.0-build.642.ipa",
+          "size": 17139988,
+          "date": "2026-11-30T15:15:18Z",
+          "version": "1.10.0",
+          "buildVersion": "642",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Aura connects to the music server on your local network that you configure, and to Aura on your Mac so this iPhone can control it.",
+          "NSPhotoLibraryAddUsageDescription": "Aura saves the covers you choose to keep to your photo library.",
+          "NSSiriUsageDescription": "Aura uses Siri so you can ask for an artist, an album, a song or a playlist out loud.",
+          "NSSpeechRecognitionUsageDescription": "Aura listens to a song on this iPhone, never to you, to place its lyrics where they are sung."
+        }
+      },
+      "version": "1.10.0",
+      "buildVersion": "642",
+      "size": 17139988,
+      "minOSVersion": "18.0",
+      "downloadURL": "https://github.com/adrbn/aura/releases/download/v1.10.0-build.642/Aura-v1.10.0-build.642.ipa",
+      "versionDate": "2026-11-30T15:15:18Z"
+    },
+    {
+      "name": "AltStore Classic",
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "developerName": "altstoreio",
+      "subtitle": "AltStore is an alternative app store for non-jailbroken iOS devices.",
+      "category": "utilities",
+      "localizedDescription": "AltStore is an alternative app store for non-jailbroken iOS devices.",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.rileytestut.AltStore.png",
+      "website": "https://github.com/altstoreio/AltStore",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+          "size": 40616419,
+          "date": "2026-09-30T20:16:23Z",
+          "version": "2.3.1",
+          "buildVersion": "63",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.siri",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "AltStore uses the local network to find and communicate with AltServer."
+        }
+      },
+      "version": "2.3.1",
+      "buildVersion": "63",
+      "size": 40616419,
+      "minOSVersion": "17.4",
+      "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+      "versionDate": "2026-09-30T20:16:23Z"
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore",
+      "subtitle": "官方 SideStore 0.7.0 Alpha，测试构建。",
+      "category": "utilities",
+      "localizedDescription": "官方 SideStore 0.7.0 Alpha，测试构建。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.SideStore.SideStore.png",
+      "website": "https://github.com/SideStore/SideStore",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+          "size": 27770821,
+          "date": "2026-09-15T11:12:49Z",
+          "version": "0.7.0-20260911.328+6032424a",
+          "buildVersion": "0700",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.siri",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "SideStore can use local network access to discover Bonjour (mDNS) services on your network. This is not required for core functionality."
+        }
+      },
+      "version": "0.7.0-20260911.328+6032424a",
+      "buildVersion": "0700",
+      "size": 27770821,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+      "versionDate": "2026-09-15T11:12:49Z"
+    },
+    {
+      "name": "MoviePilot Lite",
+      "bundleIdentifier": "com.altman.moviepilot",
+      "developerName": "singleton-altman",
+      "subtitle": "连接自建 MoviePilot v2，管理订阅、搜索、下载与整理。",
+      "category": "utilities",
+      "localizedDescription": "连接自建 MoviePilot v2，管理订阅、搜索、下载与整理。",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.altman.moviepilot.png",
+      "website": "https://github.com/singleton-altman/MoviePilotLite",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-11-27/ios-v1.3.3-2026-11-27.ipa",
+          "size": 37758539,
+          "date": "2026-11-27T07:03:46Z",
+          "version": "1.3.3",
+          "buildVersion": "42",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "需要访问相机以扫描二维码",
+          "NSPhotoLibraryAddUsageDescription": "需要访问相册以保存图片",
+          "NSPhotoLibraryUsageDescription": "需要访问相册以选择背景图片"
+        }
+      },
+      "version": "1.3.3",
+      "buildVersion": "42",
+      "size": 37758539,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-11-27/ios-v1.3.3-2026-11-27.ipa",
+      "versionDate": "2026-11-27T07:03:46Z"
     }
   ],
   "news": []
