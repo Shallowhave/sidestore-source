@@ -698,6 +698,14 @@
       "website": "https://github.com/jxxghp/MoviePilot-App",
       "versions": [
         {
+          "version": "2.1.0",
+          "buildVersion": "46",
+          "minOSVersion": "16.0",
+          "date": "2026-12-02T23:36:18Z",
+          "size": 53444096,
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.0/MoviePilot-2.1.0-ios-unsigned.ipa"
+        },
+        {
           "version": "2.0.18",
           "buildVersion": "44",
           "minOSVersion": "16.0",
@@ -718,6 +726,7 @@
         "entitlements": [
           "aps-environment",
           "com.apple.developer.associated-domains",
+          "com.apple.developer.usernotifications.communication",
           "com.apple.security.application-groups"
         ],
         "privacy": {
@@ -729,12 +738,12 @@
           "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
         }
       },
-      "version": "2.0.18",
-      "buildVersion": "44",
-      "size": 52368450,
+      "version": "2.1.0",
+      "buildVersion": "46",
+      "size": 53444096,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.18/MoviePilot-2.0.18-ios-unsigned.ipa",
-      "versionDate": "2026-11-30T23:03:38Z"
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.0/MoviePilot-2.1.0-ios-unsigned.ipa",
+      "versionDate": "2026-12-02T23:36:18Z"
     },
     {
       "name": "Feather",
@@ -809,6 +818,14 @@
       "website": "https://github.com/Suwayomi/Suwayomi-Tsumiru",
       "versions": [
         {
+          "version": "1.6.6",
+          "buildVersion": "5007",
+          "minOSVersion": "15.0",
+          "date": "2026-12-02T17:52:32Z",
+          "size": 17582268,
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa"
+        },
+        {
           "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.5/tsumiru-v1.6.5-ios.ipa",
           "size": 17346615,
           "date": "2026-11-07T23:44:29Z",
@@ -825,12 +842,12 @@
           "NSPhotoLibraryUsageDescription": "Save manga pages to your photo library."
         }
       },
-      "version": "1.6.5",
-      "buildVersion": "5006",
-      "size": 17346615,
+      "version": "1.6.6",
+      "buildVersion": "5007",
+      "size": 17582268,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.5/tsumiru-v1.6.5-ios.ipa",
-      "versionDate": "2026-11-07T23:44:29Z"
+      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
+      "versionDate": "2026-12-02T17:52:32Z"
     },
     {
       "name": "LightNovelShelf",
@@ -909,6 +926,14 @@
       "website": "https://github.com/InukaAsith/TwinDesk",
       "versions": [
         {
+          "version": "3.3.2",
+          "buildVersion": "120",
+          "minOSVersion": "16.0",
+          "date": "2026-12-03T16:10:29Z",
+          "size": 4315771,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.2/TwinDesk.ipa"
+        },
+        {
           "version": "3.3.0",
           "buildVersion": "114",
           "minOSVersion": "16.0",
@@ -939,12 +964,12 @@
           "NSPhotoLibraryAddUsageDescription": "To save screenshots of the computer's screen."
         }
       },
-      "version": "3.3.0",
-      "buildVersion": "114",
-      "size": 4283609,
+      "version": "3.3.2",
+      "buildVersion": "120",
+      "size": 4315771,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.0/TwinDesk.ipa",
-      "versionDate": "2026-12-02T15:37:31Z"
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.2/TwinDesk.ipa",
+      "versionDate": "2026-12-03T16:10:29Z"
     },
     {
       "name": "Mirarr",
@@ -1032,6 +1057,14 @@
       "website": "https://github.com/winters27/octo",
       "versions": [
         {
+          "version": "1.14.0",
+          "buildVersion": "2274",
+          "minOSVersion": "26.0",
+          "date": "2026-12-03T14:55:52Z",
+          "size": 22111748,
+          "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.14.0/Octo-1.14.0-iPhone.ipa"
+        },
+        {
           "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.13.0/Octo-1.13.0-iPhone.ipa",
           "size": 21601528,
           "date": "2026-11-16T00:43:13Z",
@@ -1053,12 +1086,12 @@
           "NSSiriUsageDescription": "Siri hands Octo what you ask it to play."
         }
       },
-      "version": "1.13.0",
-      "buildVersion": "2114",
-      "size": 21601528,
+      "version": "1.14.0",
+      "buildVersion": "2274",
+      "size": 22111748,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.13.0/Octo-1.13.0-iPhone.ipa",
-      "versionDate": "2026-11-16T00:43:13Z"
+      "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.14.0/Octo-1.14.0-iPhone.ipa",
+      "versionDate": "2026-12-03T14:55:52Z"
     },
     {
       "name": "gterm",
@@ -1177,6 +1210,14 @@
       "website": "https://github.com/CyrilPeng/Venera-Next",
       "versions": [
         {
+          "version": "1.19.0",
+          "buildVersion": "256",
+          "minOSVersion": "14.0",
+          "date": "2026-12-03T05:31:37Z",
+          "size": 22073920,
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0%2B256.ipa"
+        },
+        {
           "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.6/VeneraNext-ios-1.18.6%2B255.ipa",
           "size": 21983825,
           "date": "2026-11-29T15:55:36Z",
@@ -1192,12 +1233,12 @@
           "NSPhotoLibraryUsageDescription": "Choose images"
         }
       },
-      "version": "1.18.6",
-      "buildVersion": "255",
-      "size": 21983825,
+      "version": "1.19.0",
+      "buildVersion": "256",
+      "size": 22073920,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.6/VeneraNext-ios-1.18.6%2B255.ipa",
-      "versionDate": "2026-11-29T15:55:36Z"
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0%2B256.ipa",
+      "versionDate": "2026-12-03T05:31:37Z"
     },
     {
       "name": "Pixiv-SwiftUI",
@@ -1598,6 +1639,14 @@
       "website": "https://github.com/coolapk-desktop/coolapk-desktop",
       "versions": [
         {
+          "version": "1.50.0",
+          "buildVersion": "150.9.99",
+          "minOSVersion": "14.0",
+          "date": "2026-12-03T08:08:29Z",
+          "size": 9337118,
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0/coolapk-v1.50.0-ios-arm64-unsigned.ipa"
+        },
+        {
           "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
           "size": 8953801,
           "date": "2026-11-30T04:33:25Z",
@@ -1610,15 +1659,16 @@
         "entitlements": [],
         "privacy": {
           "NSPhotoLibraryAddUsageDescription": "保存图片到相册需要访问照片权限",
-          "NSPhotoLibraryUsageDescription": "保存图片到相册需要访问照片权限"
+          "NSPhotoLibraryUsageDescription": "保存图片到相册需要访问照片权限",
+          "NSLocationWhenInUseUsageDescription": "发布二手商品时用于识别交易地区"
         }
       },
-      "version": "1.49.0",
-      "buildVersion": "149.9.99",
-      "size": 8953801,
+      "version": "1.50.0",
+      "buildVersion": "150.9.99",
+      "size": 9337118,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
-      "versionDate": "2026-11-30T04:33:25Z"
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0/coolapk-v1.50.0-ios-arm64-unsigned.ipa",
+      "versionDate": "2026-12-03T08:08:29Z"
     },
     {
       "name": "DouDuo",
@@ -1630,6 +1680,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.douduo.png",
       "website": "https://github.com/81199000/DouDuo",
       "versions": [
+        {
+          "version": "2.0.8",
+          "buildVersion": "143",
+          "minOSVersion": "26.0",
+          "date": "2026-12-03T17:02:47Z",
+          "size": 22076053,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa"
+        },
         {
           "version": "2.0.6",
           "buildVersion": "139",
@@ -1656,12 +1714,12 @@
           "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
         }
       },
-      "version": "2.0.6",
-      "buildVersion": "139",
-      "size": 22008261,
+      "version": "2.0.8",
+      "buildVersion": "143",
+      "size": 22076053,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.6/DouDuo-2.0.6-unsigned.ipa",
-      "versionDate": "2026-12-02T07:05:15Z"
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
+      "versionDate": "2026-12-03T17:02:47Z"
     },
     {
       "name": "GuoDuo",
@@ -1673,6 +1731,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.hongguo.png",
       "website": "https://github.com/81199000/GuoDuo",
       "versions": [
+        {
+          "version": "1.1.6",
+          "buildVersion": "49",
+          "minOSVersion": "18.4",
+          "date": "2026-12-02T17:16:31Z",
+          "size": 8225246,
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa"
+        },
         {
           "version": "1.1.5",
           "buildVersion": "48",
@@ -1705,12 +1771,12 @@
           "NSLocalNetworkUsageDescription": "GuoDuo 需要访问本地网络，才能找到你家里的电视、安装 GuoDuo TV 和用手机遥控。"
         }
       },
-      "version": "1.1.5",
-      "buildVersion": "48",
-      "size": 8141152,
+      "version": "1.1.6",
+      "buildVersion": "49",
+      "size": 8225246,
       "minOSVersion": "18.4",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.5/GuoDuo-1.1.5-unsigned.ipa",
-      "versionDate": "2026-12-02T08:33:40Z"
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
+      "versionDate": "2026-12-02T17:16:31Z"
     },
     {
       "name": "Husk",
@@ -2515,6 +2581,14 @@
       "versions": [
         {
           "version": "1.5.0",
+          "buildVersion": "4",
+          "minOSVersion": "26.0",
+          "date": "2026-12-03T07:11:18Z",
+          "size": 19391555,
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-4/BiliFast-1.5.0-4.ipa"
+        },
+        {
+          "version": "1.5.0",
           "buildVersion": "3",
           "minOSVersion": "26.0",
           "date": "2026-12-02T10:42:06Z",
@@ -2540,11 +2614,11 @@
         }
       },
       "version": "1.5.0",
-      "buildVersion": "3",
-      "size": 19380512,
+      "buildVersion": "4",
+      "size": 19391555,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-3/BiliFast-1.5.0-3.ipa",
-      "versionDate": "2026-12-02T10:42:06Z"
+      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-4/BiliFast-1.5.0-4.ipa",
+      "versionDate": "2026-12-03T07:11:18Z"
     },
     {
       "name": "cilicili",
@@ -2556,6 +2630,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.rayc.cilicili.png",
       "website": "https://github.com/Rone89/cilicili",
       "versions": [
+        {
+          "version": "2.0.1",
+          "buildVersion": "334",
+          "minOSVersion": "26.1",
+          "date": "2026-12-03T09:38:46Z",
+          "size": 27768231,
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa"
+        },
         {
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
           "size": 27322877,
@@ -2571,12 +2653,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于将动态图片保存到系统照片图库。"
         }
       },
-      "version": "2.0",
-      "buildVersion": "234",
-      "size": 27322877,
+      "version": "2.0.1",
+      "buildVersion": "334",
+      "size": 27768231,
       "minOSVersion": "26.1",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
-      "versionDate": "2026-11-30T18:44:55Z"
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
+      "versionDate": "2026-12-03T09:38:46Z"
     },
     {
       "name": "LiLite",
@@ -2588,6 +2670,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.liuliuya.PiliNative.png",
       "website": "https://github.com/liuliuya2333/LiLite",
       "versions": [
+        {
+          "version": "1.0.59",
+          "buildVersion": "84",
+          "minOSVersion": "17.0",
+          "date": "2026-12-03T18:09:05Z",
+          "size": 35289116,
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.59/LiLite-1.0.59-unsigned.ipa"
+        },
         {
           "version": "1.0.55",
           "buildVersion": "80",
@@ -2616,12 +2706,12 @@
           "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息。设备无法本地识别时，语音会交由 Apple 的语音识别服务处理。"
         }
       },
-      "version": "1.0.55",
-      "buildVersion": "80",
-      "size": 34876642,
+      "version": "1.0.59",
+      "buildVersion": "84",
+      "size": 35289116,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.55/LiLite-1.0.55-unsigned.ipa",
-      "versionDate": "2026-12-02T07:55:58Z"
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.59/LiLite-1.0.59-unsigned.ipa",
+      "versionDate": "2026-12-03T18:09:05Z"
     },
     {
       "name": "UTM Remote",
@@ -3548,6 +3638,14 @@
       "website": "https://github.com/vibe-technologies-llc/resonate",
       "versions": [
         {
+          "version": "0.19.0",
+          "buildVersion": "23",
+          "minOSVersion": "26.0",
+          "date": "2026-12-03T01:59:50Z",
+          "size": 22512135,
+          "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.19.0/resonate-0.19.0-ios.ipa"
+        },
+        {
           "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.18.0/resonate-0.18.0-ios.ipa",
           "size": 22561092,
           "date": "2026-12-02T01:06:21Z",
@@ -3568,12 +3666,12 @@
           "NSMicrophoneUsageDescription": "Resonate listens for a few seconds when you ask it to name the song playing around you."
         }
       },
-      "version": "0.18.0",
-      "buildVersion": "22",
-      "size": 22561092,
+      "version": "0.19.0",
+      "buildVersion": "23",
+      "size": 22512135,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.18.0/resonate-0.18.0-ios.ipa",
-      "versionDate": "2026-12-02T01:06:21Z"
+      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.19.0/resonate-0.19.0-ios.ipa",
+      "versionDate": "2026-12-03T01:59:50Z"
     },
     {
       "name": "LatentJam",
@@ -3618,6 +3716,14 @@
       "website": "https://github.com/adrbn/aura",
       "versions": [
         {
+          "version": "1.11.0",
+          "buildVersion": "644",
+          "minOSVersion": "18.0",
+          "date": "2026-12-03T12:56:13Z",
+          "size": 18158111,
+          "downloadURL": "https://github.com/adrbn/aura/releases/download/v1.11.0-build.644/Aura-v1.11.0-build.644.ipa"
+        },
+        {
           "downloadURL": "https://github.com/adrbn/aura/releases/download/v1.10.0-build.642/Aura-v1.10.0-build.642.ipa",
           "size": 17139988,
           "date": "2026-11-30T15:15:18Z",
@@ -3635,12 +3741,12 @@
           "NSSpeechRecognitionUsageDescription": "Aura listens to a song on this iPhone, never to you, to place its lyrics where they are sung."
         }
       },
-      "version": "1.10.0",
-      "buildVersion": "642",
-      "size": 17139988,
+      "version": "1.11.0",
+      "buildVersion": "644",
+      "size": 18158111,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/adrbn/aura/releases/download/v1.10.0-build.642/Aura-v1.10.0-build.642.ipa",
-      "versionDate": "2026-11-30T15:15:18Z"
+      "downloadURL": "https://github.com/adrbn/aura/releases/download/v1.11.0-build.644/Aura-v1.11.0-build.644.ipa",
+      "versionDate": "2026-12-03T12:56:13Z"
     },
     {
       "name": "AltStore Classic",
