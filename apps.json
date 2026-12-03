@@ -4418,6 +4418,656 @@
       "minOSVersion": "17.0",
       "versionDate": "2026-12-02",
       "website": "https://github.com/jo32/tvbox-silicon"
+    },
+    {
+      "name": "Amgi",
+      "developerName": "antigluten",
+      "bundleIdentifier": "com.amgiapp.AmgiApp",
+      "category": "utilities",
+      "subtitle": "使用间隔重复法学习和复习闪卡",
+      "localizedDescription": "使用间隔重复法学习和复习闪卡。",
+      "website": "https://github.com/antigluten/amgi",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.amgiapp.AmgiApp.png",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "8",
+          "minOSVersion": "18.0",
+          "date": "2026-11-06",
+          "localizedDescription": "发行说明：https://github.com/antigluten/amgi/releases/tag/v0.3.0",
+          "downloadURL": "https://github.com/antigluten/amgi/releases/download/v0.3.0/AmgiApp-unsigned.ipa",
+          "size": 39858824,
+          "sha256": "2fe0370b37059e616a8bc1ccd4fdcaf702bf972e34b23405a4181717298ead36"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versionDate": "2026-11-06",
+      "version": "0.3.0",
+      "buildVersion": "8",
+      "downloadURL": "https://github.com/antigluten/amgi/releases/download/v0.3.0/AmgiApp-unsigned.ipa",
+      "size": 39858824,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "Kioku",
+      "developerName": "krmanik",
+      "bundleIdentifier": "io.ankidesk.kioku",
+      "category": "utilities",
+      "subtitle": "用于间隔重复学习的 iOS 闪卡工具",
+      "localizedDescription": "用于间隔重复学习的 iOS 闪卡工具。",
+      "website": "https://github.com/krmanik/kioku",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/io.ankidesk.kioku.png",
+      "versions": [
+        {
+          "version": "0.2.12",
+          "buildVersion": "12",
+          "minOSVersion": "17.0",
+          "date": "2026-11-27",
+          "localizedDescription": "发行说明：https://github.com/krmanik/kioku/releases/tag/v0.2.12",
+          "downloadURL": "https://github.com/krmanik/kioku/releases/download/v0.2.12/Kioku-iOS-0.2.12-unsigned.ipa",
+          "size": 78205479,
+          "sha256": "ed58f6b401fe1cdf892060bc6688a43304fe2372617b4c144906c74857f71769"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "With “Keep running in the background” on, location updates keep Kioku running so add-ons such as AnkiConnect keep answering other apps. Kioku asks for the lowest accuracy and doesn’t use or store your location.",
+          "NSLocationWhenInUseUsageDescription": "With “Keep running in the background” on, location updates keep Kioku running so add-ons such as AnkiConnect keep answering other apps. Kioku asks for the lowest accuracy and doesn’t use or store your location.",
+          "NSMicrophoneUsageDescription": "Add-ons can record your voice, for example to compare your pronunciation or to add recordings to notes."
+        }
+      },
+      "versionDate": "2026-11-27",
+      "version": "0.2.12",
+      "buildVersion": "12",
+      "downloadURL": "https://github.com/krmanik/kioku/releases/download/v0.2.12/Kioku-iOS-0.2.12-unsigned.ipa",
+      "size": 78205479,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "GitWriter",
+      "developerName": "jotalac",
+      "bundleIdentifier": "dev.jotalac.git-writer",
+      "category": "utilities",
+      "subtitle": "用 Git 保存和同步 Markdown 笔记",
+      "localizedDescription": "用 Git 保存和同步 Markdown 笔记。",
+      "website": "https://github.com/jotalac/git-writer",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/dev.jotalac.git-writer.png",
+      "versions": [
+        {
+          "version": "1.2.3",
+          "buildVersion": "1.2.3",
+          "minOSVersion": "18.2",
+          "date": "2026-11-27",
+          "localizedDescription": "发行说明：https://github.com/jotalac/git-writer/releases/tag/1.2.3",
+          "downloadURL": "https://github.com/jotalac/git-writer/releases/download/1.2.3/GitWriter-1.2.3-ios.ipa",
+          "size": 34963096,
+          "sha256": "2b0f2b28bb0d9aa93c5c24466bd775f651e279f1034f6091cd61f50ac5deb193"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versionDate": "2026-11-27",
+      "version": "1.2.3",
+      "buildVersion": "1.2.3",
+      "downloadURL": "https://github.com/jotalac/git-writer/releases/download/1.2.3/GitWriter-1.2.3-ios.ipa",
+      "size": 34963096,
+      "minOSVersion": "18.2"
+    },
+    {
+      "name": "openGym",
+      "developerName": "Akkikens",
+      "bundleIdentifier": "ch.duartesantos.opengym",
+      "category": "utilities",
+      "subtitle": "记录健身训练和体重",
+      "localizedDescription": "记录健身训练和体重。此 IPA 为发布者注明获维护者许可的社区构建。",
+      "website": "https://github.com/Akkikens/opengym-ios",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/ch.duartesantos.opengym.png",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "buildVersion": "26",
+          "minOSVersion": "15.5",
+          "date": "2026-10-19",
+          "localizedDescription": "发行说明：https://github.com/Akkikens/opengym-ios/releases/tag/v1.4.1",
+          "downloadURL": "https://github.com/Akkikens/opengym-ios/releases/download/v1.4.1/openGym-1.4.1.ipa",
+          "size": 209981736,
+          "sha256": "7815aff8123c3514751b0496eaaf2bf1c505c8a99dc965f72435407e8bd73ec7"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Used to scan your gym membership QR code, and to take a photo or video of an exercise you add yourself.",
+          "NSMicrophoneUsageDescription": "Used to record the sound of a video you take of an exercise you add yourself."
+        }
+      },
+      "versionDate": "2026-10-19",
+      "version": "1.4.1",
+      "buildVersion": "26",
+      "downloadURL": "https://github.com/Akkikens/opengym-ios/releases/download/v1.4.1/openGym-1.4.1.ipa",
+      "size": 209981736,
+      "minOSVersion": "15.5"
+    },
+    {
+      "name": "Lelvo",
+      "developerName": "shahil-kv",
+      "bundleIdentifier": "app.lelvo.ios",
+      "category": "utilities",
+      "subtitle": "将原画质照片和视频备份到自己的 Telegram 私有频道",
+      "localizedDescription": "将原画质照片和视频备份到自己的 Telegram 私有频道。",
+      "website": "https://github.com/shahil-kv/Lelvo",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/app.lelvo.ios.png",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "buildVersion": "16",
+          "minOSVersion": "17.0",
+          "date": "2026-11-30",
+          "localizedDescription": "发行说明：https://github.com/shahil-kv/Lelvo/releases/tag/v0.5.0",
+          "downloadURL": "https://github.com/shahil-kv/Lelvo/releases/download/v0.5.0/Lelvo.ipa",
+          "size": 32903044,
+          "sha256": "1cf9d0d39935eebb8c21b3d8a748b1cb333d064300288f6e95f28ffbc5e80f10"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "Lelvo saves photos you download from your Telegram backup back into your library.",
+          "NSPhotoLibraryUsageDescription": "Lelvo backs up your photos and videos to your own private Telegram channel and shows them in one timeline."
+        }
+      },
+      "versionDate": "2026-11-30",
+      "version": "0.5.0",
+      "buildVersion": "16",
+      "downloadURL": "https://github.com/shahil-kv/Lelvo/releases/download/v0.5.0/Lelvo.ipa",
+      "size": 32903044,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Shefu",
+      "developerName": "lenios",
+      "bundleIdentifier": "fr.orvidia.shefu",
+      "category": "utilities",
+      "subtitle": "管理菜谱和备餐",
+      "localizedDescription": "管理菜谱和备餐。",
+      "website": "https://github.com/lenios/shefu",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/fr.orvidia.shefu.png",
+      "versions": [
+        {
+          "version": "4.6.2",
+          "buildVersion": "2923",
+          "minOSVersion": "15.6",
+          "date": "2026-12-02",
+          "localizedDescription": "发行说明：https://github.com/lenios/shefu/releases/tag/v4.6.2%2B2923",
+          "downloadURL": "https://github.com/lenios/shefu/releases/download/v4.6.2%2B2923/shefu-unsigned.ipa",
+          "size": 16161352,
+          "sha256": "a9b5d1f40f97a71419d0b23361322923d7c3bbdb344cbe3a0721e80d4af4cc9b"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Shefu would like access to your photo library so you can add images to your recipes."
+        }
+      },
+      "versionDate": "2026-12-02",
+      "version": "4.6.2",
+      "buildVersion": "2923",
+      "downloadURL": "https://github.com/lenios/shefu/releases/download/v4.6.2%2B2923/shefu-unsigned.ipa",
+      "size": 16161352,
+      "minOSVersion": "15.6"
+    },
+    {
+      "name": "Kite Maps",
+      "developerName": "matteofx1",
+      "bundleIdentifier": "app.vela.ios",
+      "category": "utilities",
+      "subtitle": "地图与导航工具",
+      "localizedDescription": "地图与导航工具。",
+      "website": "https://github.com/matteofx1/kite-maps",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/app.vela.ios.png",
+      "versions": [
+        {
+          "version": "0.8.2",
+          "buildVersion": "421",
+          "minOSVersion": "16.0",
+          "date": "2026-12-02",
+          "localizedDescription": "发行说明：https://github.com/MatteoFX1/kite-maps/releases/tag/v0.8.2",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.2/Kite.ipa",
+          "size": 24967679,
+          "sha256": "2cbba73fe1c77e968069fa1bd1c73e5c7032b782651a92561f6216773ca7bcb3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Kite keeps guiding you with the screen off during navigation.",
+          "NSLocationWhenInUseUsageDescription": "Kite shows where you are on the map, finds places near you and guides you turn by turn.",
+          "NSMicrophoneUsageDescription": "Kite listens when you tap the microphone to search by voice.",
+          "NSSpeechRecognitionUsageDescription": "Kite turns what you say into a search."
+        }
+      },
+      "versionDate": "2026-12-02",
+      "version": "0.8.2",
+      "buildVersion": "421",
+      "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.8.2/Kite.ipa",
+      "size": 24967679,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Currents",
+      "developerName": "PndaMan",
+      "bundleIdentifier": "com.aidanmcconnon.currents",
+      "category": "utilities",
+      "subtitle": "查看天气和预报",
+      "localizedDescription": "查看天气和预报。",
+      "website": "https://github.com/PndaMan/Currents",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.aidanmcconnon.currents.png",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "1",
+          "minOSVersion": "26.0",
+          "date": "2026-10-22",
+          "localizedDescription": "发行说明：https://github.com/PndaMan/Currents/releases/tag/build-305",
+          "downloadURL": "https://github.com/PndaMan/Currents/releases/download/build-305/Currents.ipa",
+          "size": 95487339,
+          "sha256": "4155abd6b007ba879400f0ca239da1dac685ef2f15914635bba1849509ecdffd"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Take photos of your catches for logging and fish identification.",
+          "NSLocationWhenInUseUsageDescription": "Currents uses your location to tag catches and find nearby fishing spots.",
+          "NSMotionUsageDescription": "Currents reads the barometer to estimate local air pressure for the bite forecast when you're offline.",
+          "NSPhotoLibraryUsageDescription": "Select photos of your catches from your library."
+        }
+      },
+      "versionDate": "2026-10-22",
+      "version": "1.2.0",
+      "buildVersion": "1",
+      "downloadURL": "https://github.com/PndaMan/Currents/releases/download/build-305/Currents.ipa",
+      "size": 95487339,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "Actual Budget",
+      "developerName": "BearTS",
+      "bundleIdentifier": "com.actual.accounts",
+      "category": "utilities",
+      "subtitle": "连接自建 Actual Budget，管理账户、预算和交易",
+      "localizedDescription": "连接自建 Actual Budget，管理账户、预算和交易。",
+      "website": "https://github.com/BearTS/actual-budget-app",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.actual.accounts.png",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "1.0.1",
+          "minOSVersion": "26.0",
+          "date": "2025-10-03",
+          "localizedDescription": "发行说明：https://github.com/BearTS/actual-budget-app/releases/tag/v1.0.1",
+          "downloadURL": "https://github.com/BearTS/actual-budget-app/releases/download/v1.0.1/ActualAccounts_unsigned.ipa",
+          "size": 1124718,
+          "sha256": "aaec30277019ea23abbb8948ae674886e433059d92ded529993627261888596f"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {}
+      },
+      "versionDate": "2025-10-03",
+      "version": "1.0.1",
+      "buildVersion": "1.0.1",
+      "downloadURL": "https://github.com/BearTS/actual-budget-app/releases/download/v1.0.1/ActualAccounts_unsigned.ipa",
+      "size": 1124718,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "MuffinEMU",
+      "developerName": "MuffinEMU",
+      "bundleIdentifier": "com.void.muffinemu",
+      "category": "games",
+      "subtitle": "Wii U 模拟器",
+      "localizedDescription": "Wii U 模拟器。需要 JIT，兼容性取决于设备和系统。",
+      "website": "https://github.com/MuffinEMU/Muffin-EMU",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.void.muffinemu.png",
+      "versions": [
+        {
+          "version": "11.8",
+          "buildVersion": "36",
+          "minOSVersion": "15.0",
+          "date": "2026-11-21",
+          "localizedDescription": "发行说明：https://github.com/MuffinEMU/Muffin-EMU/releases/tag/v11.8",
+          "downloadURL": "https://github.com/MuffinEMU/Muffin-EMU/releases/download/v11.8/MuffinEMU.ipa",
+          "size": 133502129,
+          "sha256": "62ec179f38ff124b62f4cb192d6d8c2a0363e9e74e8d188a6fabcea889d8a2c1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "MuffinEMU connects to game servers on your local network when you use a custom server hosted at home.",
+          "NSMicrophoneUsageDescription": "MuffinEMU uses the microphone only when a Wii U game asks for GamePad microphone input."
+        }
+      },
+      "versionDate": "2026-11-21",
+      "version": "11.8",
+      "buildVersion": "36",
+      "downloadURL": "https://github.com/MuffinEMU/Muffin-EMU/releases/download/v11.8/MuffinEMU.ipa",
+      "size": 133502129,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "WebHTV",
+      "developerName": "st7833232",
+      "bundleIdentifier": "com.webhtv.ios.poc",
+      "category": "entertainment",
+      "subtitle": "支持导入 TVBox / CatVod 配置，播放兼容性因源而异",
+      "localizedDescription": "支持导入 TVBox / CatVod 配置，播放兼容性因源而异。",
+      "website": "https://github.com/st7833232/webhtv",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.webhtv.ios.poc.png",
+      "versions": [
+        {
+          "version": "0.1.125",
+          "buildVersion": "126",
+          "minOSVersion": "16.0",
+          "date": "2026-12-03",
+          "localizedDescription": "发行说明：https://github.com/st7833232/webhtv/releases/tag/ios-v0.1.125-b126",
+          "downloadURL": "https://github.com/st7833232/webhtv/releases/download/ios-v0.1.125-b126/WebHTV-0.1.125-126.ipa",
+          "size": 36862488,
+          "sha256": "ee1187f37c2394ccb2755a684f21098b736d838c4742a4775500c3158a569d66"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versionDate": "2026-12-03",
+      "version": "0.1.125",
+      "buildVersion": "126",
+      "downloadURL": "https://github.com/st7833232/webhtv/releases/download/ios-v0.1.125-b126/WebHTV-0.1.125-126.ipa",
+      "size": 36862488,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "AerioTV",
+      "developerName": "jonzey231",
+      "bundleIdentifier": "app.molinete.aerio",
+      "category": "entertainment",
+      "subtitle": "支持 M3U、Xtream Codes 和 Dispatcharr 的 IPTV 播放器",
+      "localizedDescription": "支持 M3U、Xtream Codes 和 Dispatcharr 的 IPTV 播放器。",
+      "website": "https://github.com/jonzey231/AerioTV",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/app.molinete.aerio.png",
+      "versions": [
+        {
+          "version": "1.8.45",
+          "buildVersion": "4",
+          "minOSVersion": "18.0",
+          "date": "2026-11-16",
+          "localizedDescription": "发行说明：https://github.com/jonzey231/AerioTV/releases/tag/v1.8.45",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa",
+          "size": 24910598,
+          "sha256": "b3b3be605037c58ac837a18ed4091fbc836255d30d85156f414f572630988c1a"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.carplay-audio",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "AerioTV uses the camera only to read QR codes.",
+          "NSLocalNetworkUsageDescription": "AerioTV needs local network access to connect to your media server on your home network, to find and stream to your AirPlay and Google Cast TVs, and to set up AerioTV on another device.",
+          "NSPhotoLibraryUsageDescription": "AerioTV asks for access only when you choose to delete a QR code image you imported."
+        }
+      },
+      "versionDate": "2026-11-16",
+      "version": "1.8.45",
+      "buildVersion": "4",
+      "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa",
+      "size": 24910598,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "Haven",
+      "developerName": "TinusTK",
+      "bundleIdentifier": "net.haven.app",
+      "category": "entertainment",
+      "subtitle": "连接 Emby、Plex、Jellyfin 和 IPTV 的播放器",
+      "localizedDescription": "连接 Emby、Plex、Jellyfin 和 IPTV 的播放器。",
+      "website": "https://github.com/TinusTK/Haven",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/net.haven.app.png",
+      "versions": [
+        {
+          "version": "0.2.6",
+          "buildVersion": "0.2.6",
+          "minOSVersion": "17.0",
+          "date": "2026-11-26",
+          "localizedDescription": "发行说明：https://github.com/TinusTK/Haven/releases/tag/v0.2.6-build3",
+          "downloadURL": "https://github.com/TinusTK/Haven/releases/download/v0.2.6-build3/Haven-ios-unsigned.ipa",
+          "size": 15160177,
+          "sha256": "85938e92db6c4832962315e8086f75eb883647023f32eb5a29df752e3a2fe300"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Haven connects to your media servers on your Local Area Network."
+        }
+      },
+      "versionDate": "2026-11-26",
+      "version": "0.2.6",
+      "buildVersion": "0.2.6",
+      "downloadURL": "https://github.com/TinusTK/Haven/releases/download/v0.2.6-build3/Haven-ios-unsigned.ipa",
+      "size": 15160177,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Streamyfin",
+      "developerName": "streamyfin",
+      "bundleIdentifier": "com.fredrikburmester.streamyfin",
+      "category": "entertainment",
+      "subtitle": "Jellyfin 的 iOS 播放客户端",
+      "localizedDescription": "Jellyfin 的 iOS 播放客户端。",
+      "website": "https://github.com/streamyfin/streamyfin",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.fredrikburmester.streamyfin.png",
+      "versions": [
+        {
+          "version": "0.55.2",
+          "buildVersion": "304",
+          "minOSVersion": "16.4",
+          "date": "2026-10-16",
+          "localizedDescription": "发行说明：https://github.com/streamyfin/streamyfin/releases/tag/v0.55.2",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-ios.ipa",
+          "size": 73761532,
+          "sha256": "94db7d9bbfe655674ce9f48d429d4dd47a2b83061aa98bd829edb9ef1c737ea1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "beta-reports-active",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocationAlwaysUsageDescription": "Allow Streamyfin to access your location",
+          "NSCameraUsageDescription": "Allow Streamyfin to access the camera to scan QR codes for TV login.",
+          "NSMotionUsageDescription": "Allow Streamyfin to detect your current motion activity",
+          "NSLocalNetworkUsageDescription": "The app needs access to your local network to connect to your Jellyfin server.",
+          "NSMicrophoneUsageDescription": "The app needs access to your microphone.",
+          "NSLocationWhenInUseUsageDescription": "Streamyfin uses your location to detect your home WiFi network for automatic local server switching.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow Streamyfin to access your location"
+        }
+      },
+      "versionDate": "2026-10-16",
+      "version": "0.55.2",
+      "buildVersion": "304",
+      "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-ios.ipa",
+      "size": 73761532,
+      "minOSVersion": "16.4"
+    },
+    {
+      "name": "M3U TV",
+      "developerName": "m3ue",
+      "bundleIdentifier": "dev.sparkison.tv",
+      "category": "entertainment",
+      "subtitle": "支持 Xtream Codes、M3U Editor 服务的 IPTV 播放器",
+      "localizedDescription": "支持 Xtream Codes、M3U Editor 服务的 IPTV 播放器。",
+      "website": "https://github.com/m3ue/m3u-tv",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/dev.sparkison.tv.png",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "66",
+          "minOSVersion": "15.0",
+          "date": "2026-12-02",
+          "localizedDescription": "发行说明：https://github.com/m3ue/m3u-tv/releases/tag/v1.4.0",
+          "downloadURL": "https://github.com/m3ue/m3u-tv/releases/download/v1.4.0/m3u-tv-v1.4.0-ios.ipa",
+          "size": 30896883,
+          "sha256": "1e8dd531e0f7d8f39b987657baecd1856563c9d8799ff05f092a84dd07260853"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "M3U TV needs local network access to connect to your streaming server."
+        }
+      },
+      "versionDate": "2026-12-02",
+      "version": "1.4.0",
+      "buildVersion": "66",
+      "downloadURL": "https://github.com/m3ue/m3u-tv/releases/download/v1.4.0/m3u-tv-v1.4.0-ios.ipa",
+      "size": 30896883,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Selene",
+      "developerName": "MoonTechLab",
+      "bundleIdentifier": "org.moontechlab.selene",
+      "category": "entertainment",
+      "subtitle": "连接 MoonTV v100 或 Helios 的播放客户端",
+      "localizedDescription": "连接 MoonTV v100 或 Helios 的播放客户端。",
+      "website": "https://github.com/MoonTechLab/Selene",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/org.moontechlab.selene.png",
+      "versions": [
+        {
+          "version": "1.6.8",
+          "buildVersion": "2158",
+          "minOSVersion": "13.0",
+          "date": "2026-05-25",
+          "localizedDescription": "发行说明：https://github.com/MoonTechLab/Selene/releases/tag/v1.6.8",
+          "downloadURL": "https://github.com/MoonTechLab/Selene/releases/download/v1.6.8/selene-1.6.8.ipa",
+          "size": 21844544,
+          "sha256": "a435384dcfd0aef062f160248c19a0916d66338b164039238031275210b050fe"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versionDate": "2026-05-25",
+      "version": "1.6.8",
+      "buildVersion": "2158",
+      "downloadURL": "https://github.com/MoonTechLab/Selene/releases/download/v1.6.8/selene-1.6.8.ipa",
+      "size": 21844544,
+      "minOSVersion": "13.0"
+    },
+    {
+      "name": "Accessible IPTV",
+      "developerName": "serrebidev",
+      "bundleIdentifier": "dev.serrebi.accessibleiptv",
+      "category": "entertainment",
+      "subtitle": "支持 VoiceOver 的 IPTV 播放器",
+      "localizedDescription": "支持 VoiceOver 的 IPTV 播放器。",
+      "website": "https://github.com/serrebidev/Accessible-IPTV-Client-iOS",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/dev.serrebi.accessibleiptv.png",
+      "versions": [
+        {
+          "version": "0.8.10",
+          "buildVersion": "48",
+          "minOSVersion": "18.0",
+          "date": "2026-12-01",
+          "localizedDescription": "发行说明：https://github.com/serrebidev/Accessible-IPTV-Client-iOS/releases/tag/v0.8.10",
+          "downloadURL": "https://github.com/serrebidev/Accessible-IPTV-Client-iOS/releases/download/v0.8.10/AccessibleIPTV-0.8.10-iOS.ipa",
+          "size": 27982402,
+          "sha256": "51ba541c2162df80ac8f1a02616fa6f3fb7bf827fa3e04f9f250493d8024c38c"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.group-session"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Finds playback devices and shares converted video with them.",
+          "NSMicrophoneUsageDescription": "Voice search listens for a channel name.",
+          "NSSpeechRecognitionUsageDescription": "Voice search turns what you say into a search."
+        }
+      },
+      "versionDate": "2026-12-01",
+      "version": "0.8.10",
+      "buildVersion": "48",
+      "downloadURL": "https://github.com/serrebidev/Accessible-IPTV-Client-iOS/releases/download/v0.8.10/AccessibleIPTV-0.8.10-iOS.ipa",
+      "size": 27982402,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "Plozz",
+      "developerName": "brandomoore",
+      "bundleIdentifier": "com.thatcube.Plozz.selfbuild",
+      "category": "entertainment",
+      "subtitle": "测试版播放器，支持 Emby、Jellyfin、Plex 和 NAS 文件协议",
+      "localizedDescription": "测试版播放器，支持 Emby、Jellyfin、Plex 和 NAS 文件协议。",
+      "website": "https://github.com/brandomoore/Plozz",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.thatcube.Plozz.selfbuild.png",
+      "versions": [
+        {
+          "version": "2026.11.29",
+          "buildVersion": "7032",
+          "minOSVersion": "18.0",
+          "date": "2026-12-03",
+          "localizedDescription": "发行说明：https://github.com/brandomoore/Plozz/releases/tag/release/076.5",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/076.5/Plozz-ios-unsigned.ipa",
+          "size": 76715772,
+          "sha256": "99b7b827d95250fe2761cb7a73e85ec483113c2b63d9b9f9e69151af9dd6d243"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Plozz uses the camera to scan the setup code shown on your other device.",
+          "NSLocalNetworkUsageDescription": "Plozz uses your local network to discover media servers and network shares.",
+          "NSMotionUsageDescription": "Plozz uses device motion to follow your phone's landscape direction during playback."
+        }
+      },
+      "versionDate": "2026-12-03",
+      "version": "2026.11.29",
+      "buildVersion": "7032",
+      "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/076.5/Plozz-ios-unsigned.ipa",
+      "size": 76715772,
+      "minOSVersion": "18.0"
     }
   ],
   "news": []
