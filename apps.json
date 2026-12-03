@@ -5068,6 +5068,624 @@
       "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/076.5/Plozz-ios-unsigned.ipa",
       "size": 76715772,
       "minOSVersion": "18.0"
+    },
+    {
+      "name": "Familienhub",
+      "developerName": "Brottuetchen",
+      "bundleIdentifier": "de.familienhub.app",
+      "category": "utilities",
+      "subtitle": "连接自建 Familienhub，管理家庭日历、购物清单与任务，支持集成 Home Assistant",
+      "localizedDescription": "连接自建 Familienhub，管理家庭日历、购物清单与任务，支持集成 Home Assistant。",
+      "website": "https://github.com/Brottuetchen/familienhub",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/de.familienhub.app.png",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "697",
+          "minOSVersion": "15.0",
+          "date": "2026-10-21",
+          "localizedDescription": "发行说明：https://github.com/Brottuetchen/familienhub/releases/tag/v1.0.0",
+          "downloadURL": "https://github.com/Brottuetchen/familienhub/releases/download/v1.0.0/familienhub-1.0.0.ipa",
+          "size": 10833195,
+          "sha256": "017e0ecdf837b029576e12772957dca8af8be9357b1b6670554f882f78673178"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Für dein Profilbild im Familienhub.",
+          "NSPhotoLibraryUsageDescription": "Um ein Profilbild aus deinen Fotos auszuwählen."
+        }
+      },
+      "versionDate": "2026-10-21",
+      "version": "1.0.0",
+      "buildVersion": "697",
+      "downloadURL": "https://github.com/Brottuetchen/familienhub/releases/download/v1.0.0/familienhub-1.0.0.ipa",
+      "size": 10833195,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Table Habit",
+      "developerName": "FriesI23",
+      "bundleIdentifier": "io.github.friesi23.mhabit",
+      "category": "utilities",
+      "subtitle": "记录习惯与进度，支持 WebDAV 同步",
+      "localizedDescription": "记录习惯与进度，支持 WebDAV 同步。",
+      "website": "https://github.com/FriesI23/mhabit",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/io.github.friesi23.mhabit.png",
+      "versions": [
+        {
+          "version": "1.27.25",
+          "buildVersion": "214",
+          "minOSVersion": "15.0",
+          "date": "2026-11-25",
+          "localizedDescription": "发行说明：https://github.com/FriesI23/mhabit/releases/tag/v1.27.25%2B214",
+          "downloadURL": "https://github.com/FriesI23/mhabit/releases/download/v1.27.25%2B214/mhabit-unsigned.ipa",
+          "size": 17659609,
+          "sha256": "cc43814805d670b1f23ec8b781c508e8989c72d00ae54627d9ce57b0d12e40d4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versionDate": "2026-11-25",
+      "version": "1.27.25",
+      "buildVersion": "214",
+      "downloadURL": "https://github.com/FriesI23/mhabit/releases/download/v1.27.25%2B214/mhabit-unsigned.ipa",
+      "size": 17659609,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Resona",
+      "developerName": "savo-o",
+      "bundleIdentifier": "com.savoo.resona",
+      "category": "entertainment",
+      "subtitle": "SoundCloud 第三方音乐客户端",
+      "localizedDescription": "SoundCloud 第三方音乐客户端。",
+      "website": "https://github.com/savo-o/resona",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.savoo.resona.png",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "17",
+          "minOSVersion": "16.0",
+          "date": "2026-10-29",
+          "localizedDescription": "发行说明：https://github.com/savo-o/resona/releases/tag/v2.0",
+          "downloadURL": "https://github.com/savo-o/resona/releases/download/v2.0/Resona-release.ipa",
+          "size": 24588169,
+          "sha256": "db1e17e26c92cc52a9cff226073280ca4153ddf0765116191e8bde0ff8a04777"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versionDate": "2026-10-29",
+      "version": "2.0",
+      "buildVersion": "17",
+      "downloadURL": "https://github.com/savo-o/resona/releases/download/v2.0/Resona-release.ipa",
+      "size": 24588169,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "iKoda",
+      "developerName": "Ivorisnoob",
+      "bundleIdentifier": "ivors.Koda",
+      "category": "entertainment",
+      "subtitle": "基于 SwiftUI 的 YouTube Music 播放器",
+      "localizedDescription": "基于 SwiftUI 的 YouTube Music 播放器。",
+      "website": "https://github.com/Ivorisnoob/iKoda",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/ivors.Koda.png",
+      "versions": [
+        {
+          "version": "0.4",
+          "buildVersion": "4",
+          "minOSVersion": "26.0",
+          "date": "2026-11-15",
+          "localizedDescription": "发行说明：https://github.com/Ivorisnoob/iKoda/releases/tag/v0.4",
+          "downloadURL": "https://github.com/Ivorisnoob/iKoda/releases/download/v0.4/Koda.ipa",
+          "size": 11619160,
+          "sha256": "6469cb7d4ccd66ce95c3eff92e8ec9893b1d028492a569f866a58d963bd5f3d3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Koda listens only while you search by voice.",
+          "NSPhotoLibraryAddUsageDescription": "Koda saves lyric cards you choose to save to your photos.",
+          "NSPhotoLibraryUsageDescription": "Koda uses a photo you pick as your profile picture. It stays on this iPhone.",
+          "NSSpeechRecognitionUsageDescription": "Koda turns what you say into a search. On iPhones that support it, this happens on the device."
+        }
+      },
+      "versionDate": "2026-11-15",
+      "version": "0.4",
+      "buildVersion": "4",
+      "downloadURL": "https://github.com/Ivorisnoob/iKoda/releases/download/v0.4/Koda.ipa",
+      "size": 11619160,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "Dove",
+      "developerName": "lakafior",
+      "bundleIdentifier": "net.smigi.dove",
+      "category": "utilities",
+      "subtitle": "管理 Debrid 和 Usenet 下载",
+      "localizedDescription": "管理 Debrid 和 Usenet 下载。",
+      "website": "https://github.com/lakafior/Dove",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/net.smigi.dove.png",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "132",
+          "minOSVersion": "17.0",
+          "date": "2026-11-24",
+          "localizedDescription": "发行说明：https://github.com/lakafior/Dove/releases/tag/v1.1.0",
+          "downloadURL": "https://github.com/lakafior/Dove/releases/download/v1.1.0/Dove-1.1.0-unsigned.ipa",
+          "size": 19062048,
+          "sha256": "317c73aa9d4796b42fffc603adb973a19506bfa48812aa2ebdef04445365db38"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Dove searches Apple Music's catalog for album covers, titles and track lists. It does not read or change your music library.",
+          "NSLocalNetworkUsageDescription": "Dove talks to servers you add on your home network, such as Jackett, Prowlarr or nzbdav."
+        }
+      },
+      "versionDate": "2026-11-24",
+      "version": "1.1.0",
+      "buildVersion": "132",
+      "downloadURL": "https://github.com/lakafior/Dove/releases/download/v1.1.0/Dove-1.1.0-unsigned.ipa",
+      "size": 19062048,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "crate",
+      "developerName": "oneamendez",
+      "bundleIdentifier": "com.amendez.crate",
+      "category": "developer",
+      "subtitle": "在 iPhone 或 iPad 上运行 Linux 虚拟机",
+      "localizedDescription": "在 iPhone 或 iPad 上运行 Linux 虚拟机。",
+      "website": "https://github.com/oneamendez/crate-ios",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.amendez.crate.png",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "buildVersion": "8",
+          "minOSVersion": "18.0",
+          "date": "2026-12-01",
+          "localizedDescription": "发行说明：https://github.com/oneamendez/crate-ios/releases/tag/v0.2.1",
+          "downloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.2.1/crate-unsigned.ipa",
+          "size": 16387842,
+          "sha256": "0e8ef75eedf3d1d59c7fa848ec50b4523002e3d767d421fe6b6571c902056079"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "crate looks for this iPhone's Remote Pairing service to turn on JIT.",
+          "NSPhotoLibraryAddUsageDescription": "crate saves screenshots of your VMs to Photos."
+        }
+      },
+      "versionDate": "2026-12-01",
+      "version": "0.2.1",
+      "buildVersion": "8",
+      "downloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.2.1/crate-unsigned.ipa",
+      "size": 16387842,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "Ito",
+      "developerName": "AtiinLabs",
+      "bundleIdentifier": "moe.itoapp.ito",
+      "category": "entertainment",
+      "subtitle": "原生漫画、小说与动画播放器，支持 AniList 发现及阅读进度跟踪",
+      "localizedDescription": "原生漫画、小说与动画播放器，支持 AniList 发现及阅读进度跟踪。",
+      "website": "https://github.com/AtiinLabs/Ito",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/moe.itoapp.ito.png",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "buildVersion": "282",
+          "minOSVersion": "15.4",
+          "date": "2026-12-02",
+          "localizedDescription": "发行说明：https://github.com/AtiinLabs/Ito/releases/tag/v1.7.0",
+          "downloadURL": "https://github.com/AtiinLabs/Ito/releases/download/v1.7.0/Ito-1.7.0-unsigned.ipa",
+          "size": 15402461,
+          "sha256": "55265b526c91dda338c887a3c3c42cd0537ab3868ed135387efae9fa3014f383"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versionDate": "2026-12-02",
+      "version": "1.7.0",
+      "buildVersion": "282",
+      "downloadURL": "https://github.com/AtiinLabs/Ito/releases/download/v1.7.0/Ito-1.7.0-unsigned.ipa",
+      "size": 15402461,
+      "minOSVersion": "15.4"
+    },
+    {
+      "name": "TVBox-tvs",
+      "developerName": "yuluoos",
+      "bundleIdentifier": "com.example.tvs",
+      "category": "entertainment",
+      "subtitle": "支持羊壳订阅和 M3U、TXT、JSON 直播源",
+      "localizedDescription": "支持羊壳订阅和 M3U、TXT、JSON 直播源。",
+      "website": "https://github.com/yuluoos/TVBox-tvs",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.example.tvs.png",
+      "versions": [
+        {
+          "version": "1.2.10",
+          "buildVersion": "3",
+          "minOSVersion": "15.0",
+          "date": "2026-12-02",
+          "localizedDescription": "发行说明：https://github.com/yuluoos/TVBox-tvs/releases/tag/v1.2.10",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.10/tvs-selfsign-1.2.10.ipa",
+          "size": 35825052,
+          "sha256": "e9cff1fc812ed19fdfa08e473629d421d24d5110ccccb17f52808d0b2cd170ab"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "用于发现同一局域网内的电视并控制投屏播放。"
+        }
+      },
+      "versionDate": "2026-12-02",
+      "version": "1.2.10",
+      "buildVersion": "3",
+      "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.2.10/tvs-selfsign-1.2.10.ipa",
+      "size": 35825052,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "TVBox Swift",
+      "developerName": "shareu007",
+      "bundleIdentifier": "com.tvbox.app",
+      "category": "entertainment",
+      "subtitle": "原生 SwiftUI 的 TVBox 客户端",
+      "localizedDescription": "原生 SwiftUI 的 TVBox 客户端。",
+      "website": "https://github.com/shareu007/tvbox-Swift-macOS",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.tvbox.app.png",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "28",
+          "minOSVersion": "17.0",
+          "date": "2026-10-18",
+          "localizedDescription": "发行说明：https://github.com/shareu007/tvbox-Swift-macOS/releases/tag/v1.2.0",
+          "downloadURL": "https://github.com/shareu007/tvbox-Swift-macOS/releases/download/v1.2.0/TVBox-iOS-iPadOS-1.2.0-build28-unsigned.ipa",
+          "size": 67115211,
+          "sha256": "316c373ab4503803696b2c370bdabcb0ab04ffbe5cc5d449ee2e6a202d25ee91"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versionDate": "2026-10-18",
+      "version": "1.2.0",
+      "buildVersion": "28",
+      "downloadURL": "https://github.com/shareu007/tvbox-Swift-macOS/releases/download/v1.2.0/TVBox-iOS-iPadOS-1.2.0-build28-unsigned.ipa",
+      "size": 67115211,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "BuildBox",
+      "developerName": "mikevillarroel",
+      "bundleIdentifier": "com.mikevillarroel.buildbox",
+      "category": "developer",
+      "subtitle": "从 iPhone 发起 GitHub 构建并签名自己的 IPA",
+      "localizedDescription": "从 iPhone 发起 GitHub 构建并签名自己的 IPA。",
+      "website": "https://github.com/mikevillarroel/buildbox-ios",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.mikevillarroel.buildbox.png",
+      "versions": [
+        {
+          "version": "2.1.9",
+          "buildVersion": "188",
+          "minOSVersion": "18.0",
+          "date": "2026-11-28",
+          "localizedDescription": "发行说明：https://github.com/mikevillarroel/buildbox-ios/releases/tag/v2.1.9",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+          "size": 27614211,
+          "sha256": "faafbe22d2a539c3b898f8f36cd1eeab2ede3166ab4785f78adfa09107016b69"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "BuildBox pairs with your own iPhone over the local network so it can open the tunnel to this device and install apps signed with a free Apple ID."
+        }
+      },
+      "versionDate": "2026-11-28",
+      "version": "2.1.9",
+      "buildVersion": "188",
+      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+      "size": 27614211,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "NOOP",
+      "developerName": "ryanbr",
+      "bundleIdentifier": "com.noopapp.noop",
+      "category": "utilities",
+      "subtitle": "通过蓝牙连接 WHOOP 手环，将数据保存在设备上",
+      "localizedDescription": "通过蓝牙连接 WHOOP 手环，将数据保存在设备上。",
+      "website": "https://github.com/ryanbr/noop",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.noopapp.noop.png",
+      "versions": [
+        {
+          "version": "12.0.0",
+          "buildVersion": "435",
+          "minOSVersion": "17.0",
+          "date": "2026-10-04",
+          "localizedDescription": "发行说明：https://github.com/ryanbr/noop/releases/tag/v12.0.0",
+          "downloadURL": "https://github.com/ryanbr/noop/releases/download/v12.0.0/NOOP-ios-unsigned-v12.0.0.ipa",
+          "size": 21936724,
+          "sha256": "e9c2c141ea7e2e40a4f6f38ae1c9e207f729c71a9488c8a21d751ce1618d0a5b"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "NOOP connects directly to your WHOOP strap over Bluetooth to read heart rate, R-R intervals, battery, and sensor data locally on your iPhone. Nothing leaves your device.",
+          "NSHealthShareUsageDescription": "NOOP reads your own Apple Health data on-device to compute recovery, strain, and sleep. Nothing leaves your device.",
+          "NSHealthUpdateUsageDescription": "NOOP writes the metrics it computes from your strap back into Apple Health, on-device and only when you allow it.",
+          "NSLocationWhenInUseUsageDescription": "NOOP records your route during an outdoor workout to show distance, pace, and a map, and keeps recording while the screen is off. The route stays on your device. Nothing leaves it.",
+          "NSMicrophoneUsageDescription": "NOOP uses the microphone to let you ask the coach a question by voice. The audio is transcribed on-device and never leaves your iPhone.",
+          "NSMotionUsageDescription": "NOOP reads your iPhone's step count for a walking or running workout to show steps in the activity summary. It stays on your device. Nothing leaves it.",
+          "NSSpeechRecognitionUsageDescription": "NOOP transcribes your question on-device so you can ask the coach out loud instead of typing. Audio never leaves your iPhone."
+        }
+      },
+      "versionDate": "2026-10-04",
+      "version": "12.0.0",
+      "buildVersion": "435",
+      "downloadURL": "https://github.com/ryanbr/noop/releases/download/v12.0.0/NOOP-ios-unsigned-v12.0.0.ipa",
+      "size": 21936724,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "CrisperWeaver",
+      "developerName": "CrispStrobe",
+      "bundleIdentifier": "com.crispstrobe.crisperweaver",
+      "category": "utilities",
+      "subtitle": "基于 Whisper 的离线语音转录",
+      "localizedDescription": "基于 Whisper 的离线语音转录。",
+      "website": "https://github.com/CrispStrobe/CrisperWeaver",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.crispstrobe.crisperweaver.png",
+      "versions": [
+        {
+          "version": "0.14.3",
+          "buildVersion": "102",
+          "minOSVersion": "15.0",
+          "date": "2026-10-17",
+          "localizedDescription": "发行说明：https://github.com/CrispStrobe/CrisperWeaver/releases/tag/v0.14.3",
+          "downloadURL": "https://github.com/CrispStrobe/CrisperWeaver/releases/download/v0.14.3/crisper_weaver-ios-appstore.ipa",
+          "size": 54437406,
+          "sha256": "a1c581aa1af337ebac698f7c47c6bce20c171039c397f10be7a7fd87a20bc942"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "beta-reports-active",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSDownloadsFolderUsageDescription": "This app needs access to downloads to import audio files for transcription.",
+          "NSDocumentsFolderUsageDescription": "This app needs access to documents to save and load audio files and transcriptions.",
+          "NSLocalNetworkUsageDescription": "CrisperWeaver needs this only if you turn on its built-in transcription server, so other apps can send it audio. The server is off by default and accepts connections from this device unless you change its address.",
+          "NSMicrophoneUsageDescription": "This app needs access to the microphone to record audio for transcription.",
+          "NSPhotoLibraryUsageDescription": "This app needs access to photo library to import media files for transcription."
+        }
+      },
+      "versionDate": "2026-10-17",
+      "version": "0.14.3",
+      "buildVersion": "102",
+      "downloadURL": "https://github.com/CrispStrobe/CrisperWeaver/releases/download/v0.14.3/crisper_weaver-ios-appstore.ipa",
+      "size": 54437406,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "SpokenLog",
+      "developerName": "Blue-B",
+      "bundleIdentifier": "io.github.blueb.spokenlog",
+      "category": "utilities",
+      "subtitle": "录音或导入文件并转录，支持本地或自选云端服务",
+      "localizedDescription": "录音或导入文件并转录，支持本地或自选云端服务。",
+      "website": "https://github.com/Blue-B/SpokenLog",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/io.github.blueb.spokenlog.png",
+      "versions": [
+        {
+          "version": "0.1.3",
+          "buildVersion": "11",
+          "minOSVersion": "15.0",
+          "date": "2026-10-05",
+          "localizedDescription": "发行说明：https://github.com/Blue-B/SpokenLog/releases/tag/v0.1.3",
+          "downloadURL": "https://github.com/Blue-B/SpokenLog/releases/download/v0.1.3/SpokenLog-iOS-unsigned.ipa",
+          "size": 19053309,
+          "sha256": "304e5d8cacbb01b8f6f408b4e59c57594e8f4117c7875cd7b48a4212974071a9"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "SpokenLog needs microphone access to record audio."
+        }
+      },
+      "versionDate": "2026-10-05",
+      "version": "0.1.3",
+      "buildVersion": "11",
+      "downloadURL": "https://github.com/Blue-B/SpokenLog/releases/download/v0.1.3/SpokenLog-iOS-unsigned.ipa",
+      "size": 19053309,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "RustEpubReader",
+      "developerName": "zhongbai2333",
+      "bundleIdentifier": "com.zhongbai233.epub.reader.ios.preview",
+      "category": "entertainment",
+      "subtitle": "EPUB 阅读器",
+      "localizedDescription": "EPUB 阅读器。",
+      "website": "https://github.com/zhongbai2333/RustEpubReader",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.zhongbai233.epub.reader.ios.preview.png",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "buildVersion": "1017.10",
+          "minOSVersion": "17.0",
+          "date": "2026-11-30",
+          "localizedDescription": "发行说明：https://github.com/zhongbai2333/RustEpubReader/releases/tag/v2.0.5",
+          "downloadURL": "https://github.com/zhongbai2333/RustEpubReader/releases/download/v2.0.5/RustEpubReader-iOS-arm64-v2.0.5-unsigned.ipa",
+          "size": 14116797,
+          "sha256": "1f2cb686a73f2bcf34db9af0cf7bbb0fb2c749e5619dcc0cdf95c7c1e4b98fbe"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "使用相机扫描书籍分享二维码。",
+          "NSLocalNetworkUsageDescription": "连接同一网络中的阅读设备，通过 PIN 传输书籍和阅读进度。"
+        }
+      },
+      "versionDate": "2026-11-30",
+      "version": "2.0.5",
+      "buildVersion": "1017.10",
+      "downloadURL": "https://github.com/zhongbai2333/RustEpubReader/releases/download/v2.0.5/RustEpubReader-iOS-arm64-v2.0.5-unsigned.ipa",
+      "size": 14116797,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Nyora",
+      "developerName": "Nyora-Manga",
+      "bundleIdentifier": "com.nyora.ios",
+      "category": "entertainment",
+      "subtitle": "漫画阅读器，支持 Nyora 云源",
+      "localizedDescription": "漫画阅读器，支持 Nyora 云源。",
+      "website": "https://github.com/Nyora-Manga/nyora-ios",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.nyora.ios.png",
+      "versions": [
+        {
+          "version": "2.7.3",
+          "buildVersion": "12",
+          "minOSVersion": "18.0",
+          "date": "2026-08-05",
+          "localizedDescription": "发行说明：https://github.com/Nyora-Manga/nyora-ios/releases/tag/v2.7.3",
+          "downloadURL": "https://github.com/Nyora-Manga/nyora-ios/releases/download/v2.7.3/Nyora-2.7.3.ipa",
+          "size": 47097388,
+          "sha256": "4eda5609b07a6b89df4f67811a42f0254a65e264f5a13ec32a891024a5e203ce"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Nyora needs FaceID permissions for user-defined settings",
+          "NSLocalNetworkUsageDescription": "Nyora needs permission to connect to local Komga and Kavita servers",
+          "NSPhotoLibraryUsageDescription": "Nyora needs permission to save pages in your photo library"
+        }
+      },
+      "versionDate": "2026-08-05",
+      "version": "2.7.3",
+      "buildVersion": "12",
+      "downloadURL": "https://github.com/Nyora-Manga/nyora-ios/releases/download/v2.7.3/Nyora-2.7.3.ipa",
+      "size": 47097388,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "Clip",
+      "developerName": "Riley Testut",
+      "category": "utilities",
+      "bundleIdentifier": "com.rileytestut.Clip",
+      "subtitle": "剪贴板历史工具",
+      "localizedDescription": "剪贴板历史工具。",
+      "website": "https://altstore.io/",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.rileytestut.Clip.png",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "15",
+          "minOSVersion": "16.0",
+          "sha256": "e501d1899938568fb7b4e6dce3eca86e01571de239c6f48ebf28c488804f2855",
+          "date": "2025-06-19",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/clip/1_2.ipa",
+          "size": 765019,
+          "localizedDescription": "iPad Support\n• Optimized for larger iPad display\n• Supports multiple windows\n\n3rd-Party Keyboard\n• Easily paste clippings into any text field\n• Switches back to default keyboard automatically after pasting"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "inter-app-audio"
+        ],
+        "privacy": {
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Clip requires “Always” location permission to automatically tag clippings with your location. Your location data never leaves this device.",
+          "NSLocationWhenInUseUsageDescription": "Clip requires location permissions to automatically tag clippings with your location. Your location data never leaves this device."
+        }
+      },
+      "versionDate": "2025-06-19",
+      "version": "1.2",
+      "buildVersion": "15",
+      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/clip/1_2.ipa",
+      "size": 765019,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "UTM",
+      "developerName": "UTM",
+      "category": "utilities",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "subtitle": "支持 JIT 的虚拟机版本",
+      "localizedDescription": "支持 JIT 的虚拟机版本。JIT 可用性取决于设备和系统。",
+      "website": "https://getutm.app/",
+      "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.utmapp.UTM.png",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "buildVersion": "132",
+          "minOSVersion": "15.0",
+          "sha256": "81a01267b5785e10e868e6ad8a471efa66e267fb8f189fd971c6511a48bcc0c5",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+          "size": 150730029,
+          "localizedDescription": "## Highlights\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\n* (macOS) **Apple Virtualization on macOS 27**: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to each other with new networking modes.\n* (macOS) **Smoother displays**: VMs now follow your display's refresh rate, so motion is fluid at up to 120 Hz on ProMotion displays.\n* **More reliable USB**: Fast external SSDs can now be shared with a VM, and disconnecting a drive no longer freezes UTM. On macOS, drives are safely unmounted before they are handed to a VM.\n* (iOS) **Better touch controls**: Gestures respond immediately, with new middle-click and right-drag actions and a new drag-to-scroll touch mode.\n* (iOS) **iPhone Duo**: Fold your iPhone Duo like a laptop, and the bottom half becomes a keyboard or touchpad for your VM.\n\n## Notes\n* Suspended VMs may not resume correctly after updating. We recommend shutting down all VMs before you update UTM.\n* The minimum supported versions are now macOS 12 and iOS 15.\n* (macOS) Check out [UTM Games Database](https://db.getutm.app/) to see and report game compatibility for the experimental 3D driver. Re-install the Windows guest tools to get the latest driver.\n* We now have a [development blog](https://blog.getutm.app)! Follow us for in-depth technical deep dives such as how we brought DirectX to QEMU.\n* (macOS) To use the new graphics driver for Windows 11, we recommend a fresh install because the driver is still experimental and its use could lead to instability in the system. During the install of the guest tools, you will be prompted to select the experimental graphics driver. If you wish to install the new driver on a system that already is running the older display only driver, you need to run the uninstall script provided on the guest tools install ISO first.\n* (macOS) Apple CoreGL backend does not support Vulkan or DirectX.\n* Linux desktop rendering in Vulkan does not work due to lack of support for indirect draws for geometry shaders. Please configure your guest to use the older VirGL Gallium driver.\n* SCSI drives on ARM64 virtual machines now use a VirtIO SCSI controller. A VM with a SCSI drive that was suspended, or has a snapshot with saved state, from an earlier version cannot resume it: delete the saved state and start the VM again.\n\n## Changes (v5.0.9)\n* (macOS 14) Display: Reverted the fix for VM windows being limited to 60 fps on ProMotion displays, because it could crash a VM at startup (#8204) and blurred Retina mode (#8191). VM windows still run at 120 Hz on a ProMotion display, unless a slower external display is the main display (added 2026-11-18)\n* Fixed Windows games hanging at startup while compiling shaders, in-game videos stalling after the first frame, and a failed 3D command resetting the guest's display (#7984)\n* Fixed X11 apps under Xwayland not displaying with Vulkan on Linux\n* Updated the virglrenderer, MoltenVK and DXMT graphics backends\n* Security: Fixed memory corruption issues that could allow a malicious guest to gain sandboxed code execution in the isolated rendering process (thanks Xusheng Li at Vector 35 Inc)\n* Home: VM notes now render Markdown (#3547) (thanks @pingu-the-penguin)\n* Home: Fixed the confirmation for Clone, Stop or Move not appearing the second time it was requested for the same VM (thanks @ianplusplus)\n* Home: Fixed the screenshot in the VM details being covered by a flat color on iOS 26, macOS 26 and visionOS 26\n* Home: The size shown in the VM details now updates after the settings are closed (#7923)\n* Home: A VM on an external drive that is listed as unavailable now stays available after its .utm is opened again (#7762)\n* Home: Fixed one unreadable saved entry making every VM lose its saved location, window state and external drives\n* Config: SCSI drives on ARM64 virtual machines now use a VirtIO SCSI controller, so guests without an LSI driver such as Rocky Linux and RHEL can see them (#7712)\n* Config: Fixed PowerPC VMs created with the default settings failing to start because of too many CPU cores\n* Config: Fixed the default devices of the Heathrow PowerMac (g3beige) machine keeping the VM from starting (#7803)\n* Config: Fixed the default configuration of the Sam460ex machine failing to start (#7603)\n* Config: Fixed new PowerPC VMs such as pseries defaulting to a network card that the machine rejects (#7592)\n* Config: Fixed saving a VM failing after adding a TPM on RISC-V and LoongArch\n* Config: Fixed a crash opening the terminal window of a VM whose configuration has no terminal settings\n* Config: Fixed the host port of port forwards being replaced by the guest port when migrating a UTM 3 configuration\n* QEMU: Guests with a VirtIO GPU now use the host display's refresh rate instead of always 75 Hz (#7820) (thanks @dragoshont)\n* QEMU: Fixed saving a VM state that takes longer than 10 seconds being reported as \"Timed out waiting for RPC\" (#8052)\n* QEMU: Fixed networking and the guest agent stalling once QEMU holds about a thousand open files, such as with a busy shared directory or 3D acceleration (#7624)\n* QEMU: Fixed the display modes missing from the Monitors control panel of Mac OS guests on the mac99 machine (thanks @giovariot)\n* QEMU: Fixed sound in Mac OS 9 and a hang at startup in its sound driver (#8033)\n* QEMU: Fixed Mac OS 9 restarting to a black screen (#7999)\n* QEMU: Fixed sound crackling and dropping out while the host is busy\n* QEMU: Fixed Windows showing \"Display output is not active.\" for several seconds on every boot with GPU acceleration\n* QEMU: Fixed wrong colors in Windows programs that run in exclusive fullscreen with a 10-bit display format\n* QEMU: Fixed a newly created VM not writing its debug log until UTM was restarted\n* SPICE: Fixed sound staying silent until UTM was restarted after the guest stopped playing audio (#8148)\n* CocoaSpice: Fixed a VM restored from a saved state showing a black screen until the guest draws again (#8050)\n* CocoaSpice: Fixed a crash when a VM's screenshot was redrawn after the guest changed resolution or the VM stopped (#7745)\n* Guest Agent: Fixed a guest being able to crash UTM through the guest agent port (#7684)\n* USB: Fixed sharing 10 Gbps (USB 3.2 Gen 2) devices such as external SSDs and NVMe enclosures (#7530) (thanks @giovariot)\n* USB: Fixed UTM freezing when a USB 3 drive is disconnected from a running VM (#5851)\n* USB: Fixed USB audio devices playing slowly and stuttering (#8028) (thanks @gitwillsky)\n* Downloader: Fixed the guest tools never updating after the first download when UTM runs in a language other than English (#7978)\n* Downloader: VMs downloaded from a link now show the same warning about custom QEMU arguments as imported VMs (#7733)\n* Downloader: Fixed some ZIP files importing as an empty VM\n* Shortcuts: Fixed \"Pause Virtual Machine\" with Save State not saving the state\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* (iOS 15) Fixed a crash on launch\n* (iOS) Fixed the state saved by \"Auto save on background\" being lost when iOS ends UTM (#8051)\n* (iOS) Home: Fixed a crash when selecting a VM whose configuration failed to load\n* (iOS) Home: Fixed the settings closing right away when editing a VM while the list is in edit mode (#7939)\n* (iOS SE) QEMU: Fixed wrong results from vector comparisons in guests (#7722)\n* (macOS) Fixed a VM never starting, and blocking every later start, when it is started while UTM is hidden (#4091, #7988)\n* (macOS) Fixed D3DMetal being selected on Apple Silicon Macs running macOS 27 without Rosetta (#8002) (thanks @pingu-the-penguin)\n* (macOS) Fixed Windows 3D acceleration on Intel Macs by no longer selecting D3DMetal there (#8040) (thanks @nightness)\n* (macOS) Updated the D3DMetal graphics backend with fixes for corrupted geometry and GPU hangs in games\n* (macOS 12) Fixed the Virtual Machine menu having no title in the menu bar (#8117)\n* (macOS 14) ~~Display: Fixed VM windows being limited to 60 fps on ProMotion displays when connected to an external display (thanks @dragoshont)~~\n* (macOS) Display: Holding a key now repeats it in guests that use a PS/2 keyboard, such as DOS and Windows 98 (#7766)\n* (macOS) Display: Fixed clicks from automation, accessibility tools and touch displays landing at the previous pointer position\n* (macOS) Toolbar: The USB, drives, shared folder, windows and keyboard shortcut menus now open under their button instead of at the pointer\n* (macOS 12) Wizard: Fixed the summary page renaming the library window to \"Summary\"\n* (macOS) Wizard: Going back to the hardware page no longer discards the machine, memory, cores and storage that were chosen\n* (macOS 26) Settings: Fixed the Input pane being cut off at both edges of the settings window (#7990, #8022)\n* (macOS) Settings: Fixed the Display and Input panes of a VM being cut off in languages with long labels (#7782)\n* (macOS) Settings: Fixed number fields with steppers not lining up with the rest of the form (#7702)\n* (macOS) Settings: Fixed a click not selecting a port forward (#7600)\n* (macOS) Settings: Fixed a crash in the keyboard shortcut editor after deleting a shortcut (thanks @namoen0301)\n* (macOS) QEMU: Better performance and steadier sound for x86_64 guests on Intel Macs, with new \"Interrupt remapping\" and \"Lock guest memory\" options under QEMU → Tweaks that are on by default (#8046) (thanks @nightness)\n* (macOS) QEMU: Fixed GPU-accelerated VMs crashing at startup on Intel Macs (#8036)\n* (macOS) QEMU: Fixed multi-core VMs hanging after the guest reboots (#8009)\n* (macOS) QEMU: Fixed Windows VMs crashing on reboot or shutdown with the 3D graphics driver (#7981)\n* (macOS) SPICE: Fixed a crash while sharing the clipboard with the guest (#8106)\n* (macOS) USB: A drive's volumes are now unmounted before it is connected to a VM, which avoids the \"Disk Not Ejected Properly\" warning (#5650) (thanks @giovariot)\n* (macOS) USB: A device set to \"Auto connect on start\" is now connected again when it is plugged back in while the VM runs (thanks @giovariot)\n* (macOS) AVF: Fixed Linux guests having no sound output (#8105)\n* (macOS) AVF: Clones now get new MAC addresses when \"Regenerate MAC addresses on clone\" is on (#7895)\n* (macOS) AVF: Say that the disk is full when a macOS install fails because the Mac ran out of space (#7958)\n* (macOS) AVF: Side mouse buttons are no longer sent to Linux guests as a middle click (#7739)\n* (macOS) AVF: Fixed a crash when taking a screenshot of a VM window with no size (#7650)\n* (macOS) Scripting: New `capture screen` and `install guest tools` commands, a `file` property for the location of a VM, and `start … environment` to pass environment variables to QEMU, also as `utmctl start --env` (#5341, #6933)\n* (macOS) Scripting: More QEMU options and the sound devices can be set in the configuration, and `guest size` now grows an existing drive\n* (macOS) Scripting: The input commands and `capture screen` now work with Apple VMs, and a macOS VM can be created and installed without supplying an IPSW\n* (macOS) Scripting: `get configuration` now returns the `source` of each drive (#7743)\n* (macOS) Scripting: Suspending with save state now leaves the VM running when its state can't be saved, instead of leaving it paused (#7934)\n* (macOS) Scripting: Fixed scripting and utmctl finding no VMs when UTM is launched hidden without its main window (#7949)\n* (macOS) Scripting: Fixed a removable drive set from a script on an Apple VM failing on the first start (#8129)\n* (macOS) Scripting: Fixed `protocol:TCP` being rejected in a port forward\n* (macOS) Scripting: A failed `update configuration` or `duplicate` no longer leaves its unsaved changes behind\n* (macOS) utmctl: Commands now exit with a failure status when they fail (#7933)\n* (macOS) utmctl: `exec` now waits for the guest process to finish and returns its exit status (#7932)\n* (macOS) utmctl: Removed the `attach` command and `start --attach`, which never worked (#7987)\n\n## Changes (v5.0.8)\n* Fixed several changes listed for v5.0.7 being left out of that build by mistake.\n* (macOS) Fixed Windows 3D acceleration on Apple Silicon Macs without Rosetta by falling back to DXMT\n* (macOS) QEMU: Fixed Windows installs from the USB CD drive stalling repeatedly, which made them much slower in v5.0.7 (#7970)\n\n## Changes (v5.0.7)\n* Updated the virglrenderer, MoltenVK and DXMT graphics backends with fixes for Windows 3D acceleration\n* ~~QEMU: Windows guests now use the host display's refresh rate instead of always 60 Hz, which also fixes 3D acceleration failing on displays faster than 125 Hz (#7820)~~ This was dropped and will be included in the next update.\n* QEMU: Fixed VirtIO GPU stalls that hung Windows at shutdown, stalled 3D benchmarks on Linux, and could leave the Windows 3D driver without a display\n* Snapshots: Fixed saving and restoring the state of VMs with compressed disks (#7916)\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* (iOS 27.1) Support for iPhone Duo: the VM toolbar sits in the outer display's camera strip, and a new laptop mode turns the bottom half of the folded screen into a keyboard or touchpad\n* (macOS) Fixed headless VMs keeping the Mac from sleeping after they were paused or stopped\n* (macOS) Closing a VM window or quitting UTM while a VM runs now confirms with \"Close\" or \"Quit\" instead of \"OK\"\n* (macOS) Fixed shaders using instancing or integer vertex attributes drawing incorrectly with the Apple Core OpenGL backend (#7944)\n* (macOS) Updated the D3DMetal graphics backend with fixes for DirectX 12\n* (macOS) Display: The option to use the area beside the camera housing in full screen is now available on macOS 12 and later (#6183)\n* (macOS) Wizard: Fixed the Name field's focus ring being clipped on the summary page (thanks @dnicolson)\n* (macOS 15) QEMU: Better performance on Apple Silicon with the Hypervisor.framework built-in interrupt controller\n* (macOS) Scripting: Force stopping a paused VM is now allowed\n* (macOS 27) AVF: Explain when a USB device such as a webcam or phone can't be passed through, instead of showing \"VZErrorDomain error -6\" (#7914)\n* (macOS) Guest Agent: Fixed an issue where clipboard sharing fails upon suspend-resume in macOS guests (you need to re-install the latest guest tools) (#7717)\n\n## Changes (v5.0.6)\n* Raised the minimum supported versions to macOS 12 and iOS 15 (#7758)\n* Updated the DXMT and MoltenVK graphics backends\n* Updated the KosmicKrisp Vulkan driver, which now requires macOS 26 or iOS 26\n* Home: The welcome screen now offers to open an existing VM instead of linking to the gallery\n* Snapshots: New Snapshots tab to save, overwrite, restore, rename and delete snapshots of QEMU and Apple VMs. Requires iOS 26 on iOS and macOS 27 for Apple VMs (#5484)\n* Settings: Custom QEMU arguments moved to their own page, and the full command line is shown as read-only text that can be copied (#489, #7604)\n* SPICE: Fixed microphone audio quality (#7751)\n* SPICE: Fixed display and input freezing when audio playback hangs under memory pressure (thanks @evan314159)\n* CocoaSpice: Fixed typing into the built-in serial terminal (#7814)\n* Terminal: Updated SwiftTerm with a new Metal renderer, and only web links printed by the guest can be opened\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* (iOS) Fixed the VM toolbar and external display on iOS 26 and iOS 27\n* (iOS 26) Reclaim Space, Compress, Resize and converting imported drives to qcow2 are now available on iOS (#4774)\n* (iOS 27) Confirm before closing the window of a running VM on iPad\n* (iOS) Display: Long press and pan gestures respond immediately, touches at the screen edges reach the guest, new middle click and right/middle drag actions, and a new \"Touch mode (drag to scroll)\" (#4738)\n* (iOS) Display: Redesigned the keyboard accessory bar to match the iOS 26 keyboard\n* (iOS) Input: Game controller Options and Home buttons can now be mapped\n* (iOS) Settings: Fixed selecting the KosmicKrisp Vulkan driver\n* (macOS) VoiceOver now announces file browse fields by their name (thanks @lprazdnik)\n* (macOS) Terminal: Added a find bar (Cmd-F)\n* (macOS 27) Display: New option to use the area beside the camera housing in full screen (#6183)\n* (macOS 27) Display: Hot Corners are turned off while a VM is in full screen\n* (macOS) Settings: Improved the notes field\n* (macOS 26) Settings: The \"New…\" device menu now matches the sidebar\n* (macOS) AVF: Sound input and output can be enabled separately, so \"Output Only\" no longer switches Bluetooth headphones to headset mode (#7875)\n* (macOS 26) AVF: New \"Shared Network (VM to VM)\" and \"Host Only\" networking modes (#6975, #7480) (thanks @lovon-spec)\n* (macOS 27) AVF: USB passthrough, also available from scripting and utmctl (#3778, #7777)\n* (macOS 27) AVF: Run without saving changes (#4201, #7326)\n* (macOS 27) AVF: Secure Boot option for UEFI guests (#7874)\n* (macOS) Scripting: Snapshots are now scriptable objects, and utmctl gains `snapshot` and `discard-state` commands\n* (macOS) Scripting: Create and install macOS VMs on the Apple backend (#6092) (thanks @meisenbarth)\n* (macOS 27) Scripting: Set up the user account, automatic login and Remote Login of a new macOS VM on first boot (#7757)\n* (macOS) Scripting: Fixed shared directories set with `update registry` failing to open on Apple VMs (thanks @atkinsam)\n* (macOS) Scripting: Fixed a crash when starting a VM after removing its displays with `update configuration` (#7882)\n\n## Changes (v5.0.5)\n* ~~Reverted minimum version requirement imposed by v5.0.4: once again we support versions down to macOS 11.3 and iOS 14.0. However, DirectX support is still limited to macOS 13.0 and iOS 16.0.~~\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* Config: For ARM64 configs, GICv3 is now selected by default. Previously this was only the case for > 8 vCPUs. This improves performance for higher vCPU counts < 8.\n* Downloader: Path traversal and symlink checks added when unpacking downloaded ZIP files\n* Wizard: scaling is now default to \"nearest\" when a \"classic\" computer emulation is created in the wizard and \"linear\" otherwise. Previously it was \"nearest\" for all configurations which led to poor scaling filter for anything with higher resolutions.\n* (iOS) Support DirectX 11 with DXMT. Note that due to older iOS version (which supports TrollStore + Hypervisor), compatibility of DirectX titles is worse than macOS.\n* (iOS) QEMU: Fixed MMIO BAR bug which prevented large hostmem window from working\n* (iOS) Config: Improved RAM limit detection\n* (macOS) DirectX 12 is now supported with D3DMetal backend (when available). You must (re)install the latest UTM guest tools experimental 3D graphics driver.\n* (macOS) Support holding down Caps Lock key when input capture is enabled (#7840) (thanks @lprazdnik)\n* (macOS) Settings: new options to gracefully power down all running VMs on exit (#7829) (thanks @vectorseven)\n* (macOS) Settings: support Cmd<->Opt swapping (#7837) (thanks @lprazdnik)\n* (macOS) Scripting: add snapshots commands to scripting interface (#7832) (thanks @naveenrajm7)\n* (macOS) AVF: Better error message when macOS guest version is too high (#7806) (thanks @sigitkusuma)\n\n## Changes (v5.0.4)\n* (macOS) Added support for Neptune backend in virglrenderer for DirectX support\n* Localization: Updated German (thanks @Benjamin123-tech)\n* Scripting: new reload config and VLAN commands (#7710, #7711) (thanks @GregOriol)\n* SPICE: Fixed various bugs in renderer that leads to performance and tearing issues\n* SPICE: Fixed a memory leak that could result in large amount of memory use by UTM\n* Updated USB icon (#7718) (thanks @tan9)\n* Fixed crash in UTMRegistry and memory leak in AVF installer (#7701) (thanks @Casey)\n\n## Changes (v5.0.3)\n* Fixed regression in GRUB rendering time due to new graphics backend\n* Fixed Vulkan issues on latest Wayland\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* Home: Confirm delete when using swipe left (#3086)\n* Home: Prevent duplicate VMs from appearing (#7533) (thanks @DevSecTim)\n* AVF: Fixed CPU spike and mic loss due to two audio devices (thanks @matapo)\n* Scripting: Added ability to get IP address from AVF machines (#7643) (thanks @hellcastter)\n* Scripting: Fixed \"update registry\" for AVM backend (#7664) (thanks @EkkoG)\n* Scripting: Improve USB device matching logic (thanks @TronickDev)\n\n## Changes (v5.0.2)\n* Environment variables are now logged when debug log is enabled\n* Fixed a regression in GL acceleration where desktop might not render correctly (#7626)\n* Added geometry shaders support to MoltenVK to enable DXVK (thanks @Anducalliew433) (#7575)\n* (iOS) Fixed an issue where EAGL backend boots into a black screen (#7587)\n* (iOS) Fixed a crash on iOS 15 due to incompatible symbols (#7593)\n* (iOS) Fixed verbose logging for graphics backend\n* (iOS) Fixed a crash when GL is enabled due to missing support for glDrawElementsInstancedBaseVertex (#7596)\n* (macOS) Fixed an issue when after resizing a window if the guest outputs a different resolution size, the wrong texture resolution is used leading to misaligned cursor and warped graphics (#5781)\n* (macOS) Fixed an issue where the window resizes to 0x0 when native scaling is enabled\n\n## Changes (v5.0.1)\n* CocoaSpice: Reworked Metal renderer to be faster and have lower latency\n* Fixed an issue where a BIOS file with a comma in the filename will fail to load\n* Default FPS will now be the maximum refresh rate of the display on macOS and iPadOS (iPhone with ProMotion will still have 60Hz as the default rate but can be overridden to 120Hz through settings)\n* (macOS) Fixed issue causing `HV_UNSUPPORTED` on startup with Vulkan enabled (#7579)\n* (iOS) Fixed resolution issue on external displays (#6040)\n* (iOS) Pinch to zoom will turn off automatically updating zoom from the guest (until reset with the resize button)\n* (iOS) Fixed external display menu not updating\n* (iOS) Fixed incorrect scale on external displays and connecting an external display will now automatically scale to fit\n* (iOS) Fixed an issue where powering off the VM will show the home screen but not terminate UTM in the background\n\n## Changes (v5.0.0)\n* Add Venus support for Vulkan (#4551)\n* Add Apple Core OpenGL support for OpenGL 4.1 (#4285) (thanks @startergo)\n\n## Issues\nPlease check the full list on [Github](https://github.com/utmapp/UTM/issues) and help report any bug you find that is not listed.\n\n## Installation\n\n* [iOS](https://docs.getutm.app/installation/ios/)\n* [macOS](https://docs.getutm.app/installation/macos/)\n\n| File | Description | Installation | JIT | Hypervisor | USB |\n|------|------------|--------------|-----|-----------|-----|\n| UTM.deb | Jailbroken iOS version | Open in Cydia, dpkg, or Sileo | Yes | Yes(1) | Yes |\n| UTM.dmg | macOS version | Mounting and copying UTM.app to /Applications | Yes | Yes | Yes |\n| UTM.ipa | Non-jailbroken iOS version (sideloading) | AltStore, etc (see guide) | Yes(2) | No | No |\n| UTM-HV.ipa | Non-jailbroken iOS version (TrollStore) | TrollStore | Yes | Yes(1) | Yes |\n| UTM-SE.ipa | Non-jailbroken iOS version (sideloading) | AltStore, enterprise signing, etc | No | No | No |\n| UTM-Remote.ipa | Remote client | Any | No | No | No |\n\n1. Hypervisor on iOS requires an M1 iPad or newer.\n2. Enabling JIT may require a separate JIT enabler such as [Jitterbug][2] or Jitstreamer.\n\n### Verification (macOS)\n\nThe macOS release (`UTM.dmg`) is notarized by Apple. To verify the download, run `xcrun stapler validate UTM.dmg`. To verify the install, run `spctl -a -vv /Applications/UTM.app` and check that it is notarized and signed by `Turing Software, LLC (WDNLXAD4W8)`. This needs a network connection, so it cannot run from a sandbox that blocks outgoing connections.\n\n[1]: https://getutm.app/install/\n[2]: https://github.com/osy/Jitterbug\n"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.private.hypervisor",
+          "com.apple.private.iokit.IOServiceSetAuthorizationID",
+          "com.apple.private.memorystatus",
+          "com.apple.security.exception.iokit-user-client-class",
+          "com.apple.system.diagnostics.iokit-properties",
+          "com.apple.vm.device-access",
+          "dynamic-codesigning",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "The virtual machine may access the local network. UTM may also use the network to communicate with local servers.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+          "NSLocationAlwaysUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+          "NSLocationWhenInUseUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+          "NSMicrophoneUsageDescription": "Permission is required for any virtual machine to record from the microphone."
+        }
+      },
+      "versionDate": "2026-11-18",
+      "version": "5.0.9",
+      "buildVersion": "132",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+      "size": 150730029,
+      "minOSVersion": "15.0"
     }
   ],
   "news": []
