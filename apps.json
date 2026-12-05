@@ -926,6 +926,14 @@
       "website": "https://github.com/InukaAsith/TwinDesk",
       "versions": [
         {
+          "version": "3.3.3",
+          "buildVersion": "121",
+          "minOSVersion": "16.0",
+          "date": "2026-12-04T01:47:23Z",
+          "size": 4315769,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa"
+        },
+        {
           "version": "3.3.2",
           "buildVersion": "120",
           "minOSVersion": "16.0",
@@ -964,12 +972,12 @@
           "NSPhotoLibraryAddUsageDescription": "To save screenshots of the computer's screen."
         }
       },
-      "version": "3.3.2",
-      "buildVersion": "120",
-      "size": 4315771,
+      "version": "3.3.3",
+      "buildVersion": "121",
+      "size": 4315769,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.2/TwinDesk.ipa",
-      "versionDate": "2026-12-03T16:10:29Z"
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+      "versionDate": "2026-12-04T01:47:23Z"
     },
     {
       "name": "Mirarr",
@@ -1283,6 +1291,14 @@
       "website": "https://github.com/Ckxkx/account-atlas",
       "versions": [
         {
+          "version": "2.8",
+          "buildVersion": "1176",
+          "minOSVersion": "17.0",
+          "date": "2026-12-04T08:38:26Z",
+          "size": 4875427,
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.8/Atlas.ipa"
+        },
+        {
           "version": "2.7",
           "buildVersion": "1149",
           "minOSVersion": "17.0",
@@ -1305,12 +1321,12 @@
           "NSFaceIDUsageDescription": "用于解锁账号星图、查看完整账号和保存在本机的密码"
         }
       },
-      "version": "2.7",
-      "buildVersion": "1149",
-      "size": 4780507,
+      "version": "2.8",
+      "buildVersion": "1176",
+      "size": 4875427,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.7/Atlas.ipa",
-      "versionDate": "2026-12-02T10:43:44Z"
+      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.8/Atlas.ipa",
+      "versionDate": "2026-12-04T08:38:26Z"
     },
     {
       "name": "AniBaka",
@@ -1425,6 +1441,14 @@
       "website": "https://github.com/thebcd69/bcd-games",
       "versions": [
         {
+          "version": "0.1.1000",
+          "buildVersion": "1000",
+          "minOSVersion": "18.0",
+          "date": "2026-12-04T04:32:18Z",
+          "size": 239041250,
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1000/BCD.ipa"
+        },
+        {
           "version": "0.1.724",
           "buildVersion": "724",
           "minOSVersion": "18.0",
@@ -1452,12 +1476,12 @@
           "NSPhotoLibraryAddUsageDescription": "BCD saves the screenshots you take in a game to your photo library. It never reads your photos."
         }
       },
-      "version": "0.1.724",
-      "buildVersion": "724",
-      "size": 236294165,
+      "version": "0.1.1000",
+      "buildVersion": "1000",
+      "size": 239041250,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.724/BCD.ipa",
-      "versionDate": "2026-11-30T09:42:15Z"
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1000/BCD.ipa",
+      "versionDate": "2026-12-04T04:32:18Z"
     },
     {
       "name": "Beans Music",
@@ -1962,6 +1986,14 @@
       "website": "https://github.com/LinkPass888/Kazumi-Swift",
       "versions": [
         {
+          "version": "3.1.5",
+          "buildVersion": "30105",
+          "minOSVersion": "26.0",
+          "date": "2026-12-04T08:50:01Z",
+          "size": 21607361,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.5/Kazumi_ios_v3.1.5_no_sign.ipa"
+        },
+        {
           "version": "3.1.4",
           "buildVersion": "30104",
           "minOSVersion": "26.0",
@@ -1985,12 +2017,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于把播放器截图保存到相册。"
         }
       },
-      "version": "3.1.4",
-      "buildVersion": "30104",
-      "size": 21581388,
+      "version": "3.1.5",
+      "buildVersion": "30105",
+      "size": 21607361,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.4/Kazumi_ios_v3.1.4_no_sign.ipa",
-      "versionDate": "2026-12-02T11:51:38Z"
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.5/Kazumi_ios_v3.1.5_no_sign.ipa",
+      "versionDate": "2026-12-04T08:50:01Z"
     },
     {
       "name": "Madeira",
@@ -2180,6 +2212,14 @@
       "website": "https://github.com/coflyn/Mori",
       "versions": [
         {
+          "version": "4.8.0",
+          "buildVersion": "27",
+          "minOSVersion": "14.0",
+          "date": "2026-12-04T23:22:24Z",
+          "size": 2289238,
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa"
+        },
+        {
           "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
           "size": 2257092,
           "date": "2026-11-28T23:53:24Z",
@@ -2196,12 +2236,12 @@
           "NSPhotoLibraryUsageDescription": "Save downloaded videos and photos to your library"
         }
       },
-      "version": "4.7.0",
-      "buildVersion": "26",
-      "size": 2257092,
+      "version": "4.8.0",
+      "buildVersion": "27",
+      "size": 2289238,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
-      "versionDate": "2026-11-28T23:53:24Z"
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
+      "versionDate": "2026-12-04T23:22:24Z"
     },
     {
       "name": "Nuvio",
@@ -2580,6 +2620,14 @@
       "website": "https://github.com/KaiC5504/BiliFast",
       "versions": [
         {
+          "version": "1.6.0",
+          "buildVersion": "1",
+          "minOSVersion": "26.0",
+          "date": "2026-12-04T20:04:16Z",
+          "size": 19686151,
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.0-1/BiliFast-1.6.0-1.ipa"
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "4",
           "minOSVersion": "26.0",
@@ -2613,12 +2661,12 @@
           "NSPhotoLibraryUsageDescription": "用于在评论里添加图片。"
         }
       },
-      "version": "1.5.0",
-      "buildVersion": "4",
-      "size": 19391555,
+      "version": "1.6.0",
+      "buildVersion": "1",
+      "size": 19686151,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-4/BiliFast-1.5.0-4.ipa",
-      "versionDate": "2026-12-03T07:11:18Z"
+      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.0-1/BiliFast-1.6.0-1.ipa",
+      "versionDate": "2026-12-04T20:04:16Z"
     },
     {
       "name": "cilicili",
@@ -2671,6 +2719,14 @@
       "website": "https://github.com/liuliuya2333/LiLite",
       "versions": [
         {
+          "version": "1.0.61",
+          "buildVersion": "86",
+          "minOSVersion": "17.0",
+          "date": "2026-12-04T18:25:32Z",
+          "size": 35316205,
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa"
+        },
+        {
           "version": "1.0.59",
           "buildVersion": "84",
           "minOSVersion": "17.0",
@@ -2706,12 +2762,12 @@
           "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息。设备无法本地识别时，语音会交由 Apple 的语音识别服务处理。"
         }
       },
-      "version": "1.0.59",
-      "buildVersion": "84",
-      "size": 35289116,
+      "version": "1.0.61",
+      "buildVersion": "86",
+      "size": 35316205,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.59/LiLite-1.0.59-unsigned.ipa",
-      "versionDate": "2026-12-03T18:09:05Z"
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
+      "versionDate": "2026-12-04T18:25:32Z"
     },
     {
       "name": "UTM Remote",
@@ -3901,6 +3957,14 @@
       "website": "https://github.com/juanvillacortac/audiofilus",
       "versions": [
         {
+          "version": "0.26.1",
+          "buildVersion": "1",
+          "minOSVersion": "15.0",
+          "date": "2026-12-05T00:55:11Z",
+          "size": 12593511,
+          "downloadURL": "https://github.com/juanvillacortac/audiofilus/releases/download/v0.26.1/audiofilus-ios-unsigned.ipa"
+        },
+        {
           "downloadURL": "https://github.com/juanvillacortac/audiofilus/releases/download/v0.26.0/audiofilus-ios-unsigned.ipa",
           "size": 12592633,
           "date": "2026-11-30T15:25:58Z",
@@ -3915,12 +3979,12 @@
           "NSLocalNetworkUsageDescription": "Audiofilus looks for speakers, TVs and other players on your network to send music to them, and lets them find it."
         }
       },
-      "version": "0.26.0",
+      "version": "0.26.1",
       "buildVersion": "1",
-      "size": 12592633,
+      "size": 12593511,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/juanvillacortac/audiofilus/releases/download/v0.26.0/audiofilus-ios-unsigned.ipa",
-      "versionDate": "2026-11-30T15:25:58Z"
+      "downloadURL": "https://github.com/juanvillacortac/audiofilus/releases/download/v0.26.1/audiofilus-ios-unsigned.ipa",
+      "versionDate": "2026-12-05T00:55:11Z"
     },
     {
       "name": "Cloudified",
