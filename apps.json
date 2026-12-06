@@ -698,6 +698,14 @@
       "website": "https://github.com/jxxghp/MoviePilot-App",
       "versions": [
         {
+          "version": "2.1.1",
+          "buildVersion": "47",
+          "minOSVersion": "16.0",
+          "date": "2026-12-05T23:12:45Z",
+          "size": 53644288,
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa"
+        },
+        {
           "version": "2.1.0",
           "buildVersion": "46",
           "minOSVersion": "16.0",
@@ -738,12 +746,12 @@
           "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
         }
       },
-      "version": "2.1.0",
-      "buildVersion": "46",
-      "size": 53444096,
+      "version": "2.1.1",
+      "buildVersion": "47",
+      "size": 53644288,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.0/MoviePilot-2.1.0-ios-unsigned.ipa",
-      "versionDate": "2026-12-02T23:36:18Z"
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa",
+      "versionDate": "2026-12-05T23:12:45Z"
     },
     {
       "name": "Feather",
@@ -1065,6 +1073,14 @@
       "website": "https://github.com/winters27/octo",
       "versions": [
         {
+          "version": "1.15.0",
+          "buildVersion": "2294",
+          "minOSVersion": "26.0",
+          "date": "2026-12-06T00:41:53Z",
+          "size": 22565209,
+          "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.15.0/Octo-1.15.0-iPhone.ipa"
+        },
+        {
           "version": "1.14.0",
           "buildVersion": "2274",
           "minOSVersion": "26.0",
@@ -1094,12 +1110,12 @@
           "NSSiriUsageDescription": "Siri hands Octo what you ask it to play."
         }
       },
-      "version": "1.14.0",
-      "buildVersion": "2274",
-      "size": 22111748,
+      "version": "1.15.0",
+      "buildVersion": "2294",
+      "size": 22565209,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.14.0/Octo-1.14.0-iPhone.ipa",
-      "versionDate": "2026-12-03T14:55:52Z"
+      "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.15.0/Octo-1.15.0-iPhone.ipa",
+      "versionDate": "2026-12-06T00:41:53Z"
     },
     {
       "name": "gterm",
@@ -1144,6 +1160,14 @@
       "website": "https://github.com/serrebidev/BlindRSS-iOS",
       "versions": [
         {
+          "version": "0.1.29",
+          "buildVersion": "29",
+          "minOSVersion": "17.0",
+          "date": "2026-12-05T17:34:12Z",
+          "size": 5921311,
+          "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.29/BlindRSS-0.1.29-iOS.ipa"
+        },
+        {
           "version": "0.1.26",
           "buildVersion": "26",
           "minOSVersion": "17.0",
@@ -1167,12 +1191,12 @@
           "NSSpeechRecognitionUsageDescription": "BlindRSS transcribes news videos on this device, so articles that are only a video can be read as text."
         }
       },
-      "version": "0.1.26",
-      "buildVersion": "26",
-      "size": 5905845,
+      "version": "0.1.29",
+      "buildVersion": "29",
+      "size": 5921311,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.26/BlindRSS-0.1.26-iOS.ipa",
-      "versionDate": "2026-12-01T05:12:12Z"
+      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.29/BlindRSS-0.1.29-iOS.ipa",
+      "versionDate": "2026-12-05T17:34:12Z"
     },
     {
       "name": "Legado iOS",
@@ -1633,6 +1657,14 @@
       "website": "https://github.com/Wow-CaiCai/Coda",
       "versions": [
         {
+          "version": "0.1.5",
+          "buildVersion": "13",
+          "minOSVersion": "16.0",
+          "date": "2026-12-05T12:31:45Z",
+          "size": 10058226,
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa"
+        },
+        {
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
           "size": 8940737,
           "date": "2026-11-29T19:36:07Z",
@@ -1645,12 +1677,12 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.4",
-      "buildVersion": "8",
-      "size": 8940737,
+      "version": "0.1.5",
+      "buildVersion": "13",
+      "size": 10058226,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
-      "versionDate": "2026-11-29T19:36:07Z"
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
+      "versionDate": "2026-12-05T12:31:45Z"
     },
     {
       "name": "CoolapkDesktop",
@@ -1705,6 +1737,14 @@
       "website": "https://github.com/81199000/DouDuo",
       "versions": [
         {
+          "version": "2.1.0",
+          "buildVersion": "145",
+          "minOSVersion": "26.0",
+          "date": "2026-12-05T20:20:01Z",
+          "size": 22087393,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa"
+        },
+        {
           "version": "2.0.8",
           "buildVersion": "143",
           "minOSVersion": "26.0",
@@ -1738,12 +1778,12 @@
           "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
         }
       },
-      "version": "2.0.8",
-      "buildVersion": "143",
-      "size": 22076053,
+      "version": "2.1.0",
+      "buildVersion": "145",
+      "size": 22087393,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
-      "versionDate": "2026-12-03T17:02:47Z"
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
+      "versionDate": "2026-12-05T20:20:01Z"
     },
     {
       "name": "GuoDuo",
@@ -1755,6 +1795,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.hongguo.png",
       "website": "https://github.com/81199000/GuoDuo",
       "versions": [
+        {
+          "version": "1.1.8",
+          "buildVersion": "51",
+          "minOSVersion": "18.4",
+          "date": "2026-12-05T20:24:48Z",
+          "size": 10461903,
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa"
+        },
         {
           "version": "1.1.6",
           "buildVersion": "49",
@@ -1791,16 +1839,16 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "扫电视上的二维码，连接 GuoDuo TV 遥控。",
-          "NSLocalNetworkUsageDescription": "GuoDuo 需要访问本地网络，才能找到你家里的电视、安装 GuoDuo TV 和用手机遥控。"
+          "NSCameraUsageDescription": "扫电视上的二维码，连接果多 TV 遥控。",
+          "NSLocalNetworkUsageDescription": "果多需要访问本地网络，才能找到你家里的电视、安装果多 TV 和用手机遥控。"
         }
       },
-      "version": "1.1.6",
-      "buildVersion": "49",
-      "size": 8225246,
+      "version": "1.1.8",
+      "buildVersion": "51",
+      "size": 10461903,
       "minOSVersion": "18.4",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
-      "versionDate": "2026-12-02T17:16:31Z"
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
+      "versionDate": "2026-12-05T20:24:48Z"
     },
     {
       "name": "Husk",
@@ -1986,6 +2034,14 @@
       "website": "https://github.com/LinkPass888/Kazumi-Swift",
       "versions": [
         {
+          "version": "3.1.6",
+          "buildVersion": "30106",
+          "minOSVersion": "26.0",
+          "date": "2026-12-05T11:38:27Z",
+          "size": 21472249,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa"
+        },
+        {
           "version": "3.1.5",
           "buildVersion": "30105",
           "minOSVersion": "26.0",
@@ -2017,12 +2073,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于把播放器截图保存到相册。"
         }
       },
-      "version": "3.1.5",
-      "buildVersion": "30105",
-      "size": 21607361,
+      "version": "3.1.6",
+      "buildVersion": "30106",
+      "size": 21472249,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.5/Kazumi_ios_v3.1.5_no_sign.ipa",
-      "versionDate": "2026-12-04T08:50:01Z"
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
+      "versionDate": "2026-12-05T11:38:27Z"
     },
     {
       "name": "Madeira",
@@ -2150,6 +2206,14 @@
       "website": "https://github.com/youshen2/MeloX",
       "versions": [
         {
+          "version": "2.0",
+          "buildVersion": "9110600",
+          "minOSVersion": "26.0",
+          "date": "2026-12-05T12:37:23Z",
+          "size": 34402925,
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa"
+        },
+        {
           "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.5.0/MeloX-iOS-unsigned.ipa",
           "size": 31272636,
           "date": "2026-11-28T15:34:29Z",
@@ -2165,11 +2229,11 @@
         }
       },
       "version": "2.0",
-      "buildVersion": "9110500",
-      "size": 31272636,
+      "buildVersion": "9110600",
+      "size": 34402925,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.5.0/MeloX-iOS-unsigned.ipa",
-      "versionDate": "2026-11-28T15:34:29Z"
+      "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa",
+      "versionDate": "2026-12-05T12:37:23Z"
     },
     {
       "name": "MiniWatts",
@@ -2719,6 +2783,14 @@
       "website": "https://github.com/liuliuya2333/LiLite",
       "versions": [
         {
+          "version": "1.0.63",
+          "buildVersion": "88",
+          "minOSVersion": "17.0",
+          "date": "2026-12-05T11:58:51Z",
+          "size": 35833118,
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa"
+        },
+        {
           "version": "1.0.61",
           "buildVersion": "86",
           "minOSVersion": "17.0",
@@ -2754,7 +2826,7 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "在对话中拍照添加附件",
+          "NSCameraUsageDescription": "用于扫描二维码，以及在对话中拍照添加附件",
           "NSFaceIDUsageDescription": "验证身份以导入或导出登录账号",
           "NSLocalNetworkUsageDescription": "发现并连接同一网络上的投屏设备",
           "NSMicrophoneUsageDescription": "在你开启助手听写时，用麦克风接收你的语音。",
@@ -2762,12 +2834,12 @@
           "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息。设备无法本地识别时，语音会交由 Apple 的语音识别服务处理。"
         }
       },
-      "version": "1.0.61",
-      "buildVersion": "86",
-      "size": 35316205,
+      "version": "1.0.63",
+      "buildVersion": "88",
+      "size": 35833118,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
-      "versionDate": "2026-12-04T18:25:32Z"
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
+      "versionDate": "2026-12-05T11:58:51Z"
     },
     {
       "name": "UTM Remote",
@@ -3694,6 +3766,14 @@
       "website": "https://github.com/vibe-technologies-llc/resonate",
       "versions": [
         {
+          "version": "0.20.0",
+          "buildVersion": "24",
+          "minOSVersion": "26.0",
+          "date": "2026-12-05T21:44:02Z",
+          "size": 23921545,
+          "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.20.0/resonate-0.20.0-ios.ipa"
+        },
+        {
           "version": "0.19.0",
           "buildVersion": "23",
           "minOSVersion": "26.0",
@@ -3722,12 +3802,12 @@
           "NSMicrophoneUsageDescription": "Resonate listens for a few seconds when you ask it to name the song playing around you."
         }
       },
-      "version": "0.19.0",
-      "buildVersion": "23",
-      "size": 22512135,
+      "version": "0.20.0",
+      "buildVersion": "24",
+      "size": 23921545,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.19.0/resonate-0.19.0-ios.ipa",
-      "versionDate": "2026-12-03T01:59:50Z"
+      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.20.0/resonate-0.20.0-ios.ipa",
+      "versionDate": "2026-12-05T21:44:02Z"
     },
     {
       "name": "LatentJam",
