@@ -698,6 +698,14 @@
       "website": "https://github.com/jxxghp/MoviePilot-App",
       "versions": [
         {
+          "version": "2.1.3",
+          "buildVersion": "49",
+          "minOSVersion": "16.0",
+          "date": "2026-12-07T22:46:34Z",
+          "size": 53865640,
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.3/MoviePilot-2.1.3-ios-unsigned.ipa"
+        },
+        {
           "version": "2.1.2",
           "buildVersion": "48",
           "minOSVersion": "16.0",
@@ -754,12 +762,12 @@
           "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
         }
       },
-      "version": "2.1.2",
-      "buildVersion": "48",
-      "size": 53718920,
+      "version": "2.1.3",
+      "buildVersion": "49",
+      "size": 53865640,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.2/MoviePilot-2.1.2-ios-unsigned.ipa",
-      "versionDate": "2026-12-06T09:23:56Z"
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.3/MoviePilot-2.1.3-ios-unsigned.ipa",
+      "versionDate": "2026-12-07T22:46:34Z"
     },
     {
       "name": "Feather",
@@ -942,6 +950,14 @@
       "website": "https://github.com/InukaAsith/TwinDesk",
       "versions": [
         {
+          "version": "3.3.4",
+          "buildVersion": "126",
+          "minOSVersion": "16.0",
+          "date": "2026-12-08T04:06:06Z",
+          "size": 4414945,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa"
+        },
+        {
           "version": "3.3.3",
           "buildVersion": "121",
           "minOSVersion": "16.0",
@@ -988,12 +1004,12 @@
           "NSPhotoLibraryAddUsageDescription": "To save screenshots of the computer's screen."
         }
       },
-      "version": "3.3.3",
-      "buildVersion": "121",
-      "size": 4315769,
+      "version": "3.3.4",
+      "buildVersion": "126",
+      "size": 4414945,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
-      "versionDate": "2026-12-04T01:47:23Z"
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
+      "versionDate": "2026-12-08T04:06:06Z"
     },
     {
       "name": "Mirarr",
@@ -1168,6 +1184,14 @@
       "website": "https://github.com/serrebidev/BlindRSS-iOS",
       "versions": [
         {
+          "version": "0.1.31",
+          "buildVersion": "31",
+          "minOSVersion": "17.0",
+          "date": "2026-12-07T23:06:36Z",
+          "size": 6017477,
+          "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.31/BlindRSS-0.1.31-iOS.ipa"
+        },
+        {
           "version": "0.1.30",
           "buildVersion": "30",
           "minOSVersion": "17.0",
@@ -1207,12 +1231,12 @@
           "NSSpeechRecognitionUsageDescription": "BlindRSS transcribes news videos on this device, so articles that are only a video can be read as text."
         }
       },
-      "version": "0.1.30",
-      "buildVersion": "30",
-      "size": 5936351,
+      "version": "0.1.31",
+      "buildVersion": "31",
+      "size": 6017477,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.30/BlindRSS-0.1.30-iOS.ipa",
-      "versionDate": "2026-12-06T16:43:09Z"
+      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.31/BlindRSS-0.1.31-iOS.ipa",
+      "versionDate": "2026-12-07T23:06:36Z"
     },
     {
       "name": "Legado iOS",
@@ -1331,6 +1355,14 @@
       "website": "https://github.com/Ckxkx/account-atlas",
       "versions": [
         {
+          "version": "2.9",
+          "buildVersion": "1194",
+          "minOSVersion": "17.0",
+          "date": "2026-12-07T08:20:35Z",
+          "size": 4960117,
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa"
+        },
+        {
           "version": "2.8",
           "buildVersion": "1176",
           "minOSVersion": "17.0",
@@ -1361,12 +1393,12 @@
           "NSFaceIDUsageDescription": "用于解锁账号星图、查看完整账号和保存在本机的密码"
         }
       },
-      "version": "2.8",
-      "buildVersion": "1176",
-      "size": 4875427,
+      "version": "2.9",
+      "buildVersion": "1194",
+      "size": 4960117,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.8/Atlas.ipa",
-      "versionDate": "2026-12-04T08:38:26Z"
+      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
+      "versionDate": "2026-12-07T08:20:35Z"
     },
     {
       "name": "AniBaka",
@@ -1481,6 +1513,14 @@
       "website": "https://github.com/thebcd69/bcd-games",
       "versions": [
         {
+          "version": "0.1.1005",
+          "buildVersion": "1005",
+          "minOSVersion": "18.0",
+          "date": "2026-12-08T05:15:35Z",
+          "size": 239422382,
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1005/BCD.ipa"
+        },
+        {
           "version": "0.1.1000",
           "buildVersion": "1000",
           "minOSVersion": "18.0",
@@ -1516,12 +1556,12 @@
           "NSPhotoLibraryAddUsageDescription": "BCD saves the screenshots you take in a game to your photo library. It never reads your photos."
         }
       },
-      "version": "0.1.1000",
-      "buildVersion": "1000",
-      "size": 239041250,
+      "version": "0.1.1005",
+      "buildVersion": "1005",
+      "size": 239422382,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1000/BCD.ipa",
-      "versionDate": "2026-12-04T04:32:18Z"
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1005/BCD.ipa",
+      "versionDate": "2026-12-08T05:15:35Z"
     },
     {
       "name": "Beans Music",
@@ -1711,6 +1751,14 @@
       "website": "https://github.com/coolapk-desktop/coolapk-desktop",
       "versions": [
         {
+          "version": "1.51.0",
+          "buildVersion": "151.9.99",
+          "minOSVersion": "14.0",
+          "date": "2026-12-07T07:23:34Z",
+          "size": 9368319,
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0/coolapk-v1.51.0-ios-arm64-unsigned.ipa"
+        },
+        {
           "version": "1.50.0",
           "buildVersion": "150.9.99",
           "minOSVersion": "14.0",
@@ -1735,12 +1783,12 @@
           "NSLocationWhenInUseUsageDescription": "发布二手商品时用于识别交易地区"
         }
       },
-      "version": "1.50.0",
-      "buildVersion": "150.9.99",
-      "size": 9337118,
+      "version": "1.51.0",
+      "buildVersion": "151.9.99",
+      "size": 9368319,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0/coolapk-v1.50.0-ios-arm64-unsigned.ipa",
-      "versionDate": "2026-12-03T08:08:29Z"
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0/coolapk-v1.51.0-ios-arm64-unsigned.ipa",
+      "versionDate": "2026-12-07T07:23:34Z"
     },
     {
       "name": "DouDuo",
@@ -2026,6 +2074,14 @@
       "website": "https://github.com/Predidit/Kazumi",
       "versions": [
         {
+          "version": "2.4.9",
+          "buildVersion": "20409",
+          "minOSVersion": "15.0",
+          "date": "2026-12-07T13:44:44Z",
+          "size": 30514267,
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa"
+        },
+        {
           "version": "2.4.8",
           "buildVersion": "20408",
           "minOSVersion": "15.0",
@@ -2048,12 +2104,12 @@
           "NSPhotoLibraryAddUsageDescription": ""
         }
       },
-      "version": "2.4.8",
-      "buildVersion": "20408",
-      "size": 30473508,
+      "version": "2.4.9",
+      "buildVersion": "20409",
+      "size": 30514267,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
-      "versionDate": "2026-12-06T14:02:10Z"
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+      "versionDate": "2026-12-07T13:44:44Z"
     },
     {
       "name": "Kazumi-Swift",
@@ -2065,6 +2121,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.linkpass.kazumi.png",
       "website": "https://github.com/LinkPass888/Kazumi-Swift",
       "versions": [
+        {
+          "version": "3.1.8",
+          "buildVersion": "30108",
+          "minOSVersion": "26.0",
+          "date": "2026-12-07T16:28:35Z",
+          "size": 21469654,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa"
+        },
         {
           "version": "3.1.7",
           "buildVersion": "30107",
@@ -2113,12 +2177,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于把播放器截图保存到相册。"
         }
       },
-      "version": "3.1.7",
-      "buildVersion": "30107",
-      "size": 21460605,
+      "version": "3.1.8",
+      "buildVersion": "30108",
+      "size": 21469654,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
-      "versionDate": "2026-12-06T14:49:48Z"
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa",
+      "versionDate": "2026-12-07T16:28:35Z"
     },
     {
       "name": "Madeira",
@@ -2732,6 +2796,14 @@
       "website": "https://github.com/KaiC5504/BiliFast",
       "versions": [
         {
+          "version": "1.6.1",
+          "buildVersion": "1",
+          "minOSVersion": "26.0",
+          "date": "2026-12-07T09:18:13Z",
+          "size": 19772825,
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa"
+        },
+        {
           "version": "1.6.0",
           "buildVersion": "1",
           "minOSVersion": "26.0",
@@ -2773,12 +2845,12 @@
           "NSPhotoLibraryUsageDescription": "用于在评论里添加图片。"
         }
       },
-      "version": "1.6.0",
+      "version": "1.6.1",
       "buildVersion": "1",
-      "size": 19686151,
+      "size": 19772825,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.0-1/BiliFast-1.6.0-1.ipa",
-      "versionDate": "2026-12-04T20:04:16Z"
+      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
+      "versionDate": "2026-12-07T09:18:13Z"
     },
     {
       "name": "cilicili",
@@ -2790,6 +2862,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.rayc.cilicili.png",
       "website": "https://github.com/Rone89/cilicili",
       "versions": [
+        {
+          "version": "2.0.3",
+          "buildVersion": "569",
+          "minOSVersion": "26.1",
+          "date": "2026-12-07T17:12:34Z",
+          "size": 27994435,
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa"
+        },
         {
           "version": "2.0.2",
           "buildVersion": "503",
@@ -2821,12 +2901,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于将动态图片保存到系统照片图库。"
         }
       },
-      "version": "2.0.2",
-      "buildVersion": "503",
-      "size": 27564242,
+      "version": "2.0.3",
+      "buildVersion": "569",
+      "size": 27994435,
       "minOSVersion": "26.1",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
-      "versionDate": "2026-12-06T13:50:03Z"
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
+      "versionDate": "2026-12-07T17:12:34Z"
     },
     {
       "name": "LiLite",
@@ -2838,6 +2918,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.liuliuya.PiliNative.png",
       "website": "https://github.com/liuliuya2333/LiLite",
       "versions": [
+        {
+          "version": "1.0.68",
+          "buildVersion": "93",
+          "minOSVersion": "17.0",
+          "date": "2026-12-08T01:49:12Z",
+          "size": 37140992,
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa"
+        },
         {
           "version": "1.0.66",
           "buildVersion": "91",
@@ -2898,12 +2986,12 @@
           "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息。设备无法本地识别时，语音会交由 Apple 的语音识别服务处理。"
         }
       },
-      "version": "1.0.66",
-      "buildVersion": "91",
-      "size": 35999434,
+      "version": "1.0.68",
+      "buildVersion": "93",
+      "size": 37140992,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
-      "versionDate": "2026-12-06T15:00:56Z"
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
+      "versionDate": "2026-12-08T01:49:12Z"
     },
     {
       "name": "UTM Remote",
