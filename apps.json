@@ -1751,6 +1751,14 @@
       "website": "https://github.com/coolapk-desktop/coolapk-desktop",
       "versions": [
         {
+          "version": "1.51.1",
+          "buildVersion": "151.19.99",
+          "minOSVersion": "14.0",
+          "date": "2026-12-09T01:28:30Z",
+          "size": 9374442,
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.1/coolapk-v1.51.1-ios-arm64-unsigned.ipa"
+        },
+        {
           "version": "1.51.0",
           "buildVersion": "151.9.99",
           "minOSVersion": "14.0",
@@ -1783,12 +1791,12 @@
           "NSLocationWhenInUseUsageDescription": "发布二手商品时用于识别交易地区"
         }
       },
-      "version": "1.51.0",
-      "buildVersion": "151.9.99",
-      "size": 9368319,
+      "version": "1.51.1",
+      "buildVersion": "151.19.99",
+      "size": 9374442,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0/coolapk-v1.51.0-ios-arm64-unsigned.ipa",
-      "versionDate": "2026-12-07T07:23:34Z"
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.1/coolapk-v1.51.1-ios-arm64-unsigned.ipa",
+      "versionDate": "2026-12-09T01:28:30Z"
     },
     {
       "name": "DouDuo",
@@ -1800,6 +1808,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.douduo.png",
       "website": "https://github.com/81199000/DouDuo",
       "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "147",
+          "minOSVersion": "26.0",
+          "date": "2026-12-08T08:26:06Z",
+          "size": 22620807,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa"
+        },
         {
           "version": "2.1.1",
           "buildVersion": "146",
@@ -1850,12 +1866,12 @@
           "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
         }
       },
-      "version": "2.1.1",
-      "buildVersion": "146",
-      "size": 22110375,
+      "version": "2.2.0",
+      "buildVersion": "147",
+      "size": 22620807,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
-      "versionDate": "2026-12-06T18:53:29Z"
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa",
+      "versionDate": "2026-12-08T08:26:06Z"
     },
     {
       "name": "GuoDuo",
@@ -1867,6 +1883,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.hongguo.png",
       "website": "https://github.com/81199000/GuoDuo",
       "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "52",
+          "minOSVersion": "18.4",
+          "date": "2026-12-08T07:42:45Z",
+          "size": 10929187,
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.2.0/GuoDuo-1.2.0-unsigned.ipa"
+        },
         {
           "version": "1.1.8",
           "buildVersion": "51",
@@ -1915,12 +1939,12 @@
           "NSLocalNetworkUsageDescription": "果多需要访问本地网络，才能找到你家里的电视、安装果多 TV 和用手机遥控。"
         }
       },
-      "version": "1.1.8",
-      "buildVersion": "51",
-      "size": 10461903,
+      "version": "1.2.0",
+      "buildVersion": "52",
+      "size": 10929187,
       "minOSVersion": "18.4",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
-      "versionDate": "2026-12-05T20:24:48Z"
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.2.0/GuoDuo-1.2.0-unsigned.ipa",
+      "versionDate": "2026-12-08T07:42:45Z"
     },
     {
       "name": "Husk",
@@ -2122,6 +2146,14 @@
       "website": "https://github.com/LinkPass888/Kazumi-Swift",
       "versions": [
         {
+          "version": "3.1.9",
+          "buildVersion": "30109",
+          "minOSVersion": "26.0",
+          "date": "2026-12-08T09:08:42Z",
+          "size": 21430046,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa"
+        },
+        {
           "version": "3.1.8",
           "buildVersion": "30108",
           "minOSVersion": "26.0",
@@ -2177,12 +2209,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于把播放器截图保存到相册。"
         }
       },
-      "version": "3.1.8",
-      "buildVersion": "30108",
-      "size": 21469654,
+      "version": "3.1.9",
+      "buildVersion": "30109",
+      "size": 21430046,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa",
-      "versionDate": "2026-12-07T16:28:35Z"
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
+      "versionDate": "2026-12-08T09:08:42Z"
     },
     {
       "name": "Madeira",
