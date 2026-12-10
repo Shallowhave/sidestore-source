@@ -251,6 +251,14 @@
       "website": "https://github.com/hrydgard/ppsspp",
       "versions": [
         {
+          "version": "20000.0.0",
+          "buildVersion": "20000.0.0",
+          "minOSVersion": "15.0",
+          "date": "2026-12-09T13:58:58Z",
+          "size": 20422762,
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa"
+        },
+        {
           "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
           "size": 31124277,
           "date": "2026-05-16T12:35:08Z",
@@ -280,12 +288,12 @@
           "NSLocalNetworkUsageDescription": "Your local network needs to be accessed by PPSSPP for network multiplayer support."
         }
       },
-      "version": "1.20.4",
-      "buildVersion": "1.20.4",
-      "size": 31124277,
-      "minOSVersion": "11.0",
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-      "versionDate": "2026-05-16T12:35:08Z"
+      "version": "20000.0.0",
+      "buildVersion": "20000.0.0",
+      "size": 20422762,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+      "versionDate": "2026-12-09T13:58:58Z"
     },
     {
       "name": "Delta",
@@ -780,6 +788,14 @@
       "website": "https://github.com/claration/feather",
       "versions": [
         {
+          "version": "2.10.0",
+          "buildVersion": "2.10.0",
+          "minOSVersion": "16.0",
+          "date": "2026-12-09T05:49:34Z",
+          "size": 14207944,
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa"
+        },
+        {
           "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
           "size": 14241853,
           "date": "2026-07-05T02:11:53Z",
@@ -792,12 +808,12 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "2.9.0",
-      "buildVersion": "1",
-      "size": 14241853,
+      "version": "2.10.0",
+      "buildVersion": "2.10.0",
+      "size": 14207944,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
-      "versionDate": "2026-07-05T02:11:53Z"
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "versionDate": "2026-12-09T05:49:34Z"
     },
     {
       "name": "Omasend",
@@ -842,6 +858,14 @@
       "website": "https://github.com/Suwayomi/Suwayomi-Tsumiru",
       "versions": [
         {
+          "version": "1.7.0",
+          "buildVersion": "5008",
+          "minOSVersion": "15.0",
+          "date": "2026-12-09T05:08:14Z",
+          "size": 17464944,
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa"
+        },
+        {
           "version": "1.6.6",
           "buildVersion": "5007",
           "minOSVersion": "15.0",
@@ -866,12 +890,12 @@
           "NSPhotoLibraryUsageDescription": "Save manga pages to your photo library."
         }
       },
-      "version": "1.6.6",
-      "buildVersion": "5007",
-      "size": 17582268,
+      "version": "1.7.0",
+      "buildVersion": "5008",
+      "size": 17464944,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
-      "versionDate": "2026-12-02T17:52:32Z"
+      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
+      "versionDate": "2026-12-09T05:08:14Z"
     },
     {
       "name": "LightNovelShelf",
@@ -1022,6 +1046,14 @@
       "website": "https://github.com/mirarr-app/mirarr",
       "versions": [
         {
+          "version": "3.3.6",
+          "buildVersion": "3.3.6",
+          "minOSVersion": "13.0",
+          "date": "2026-12-09T11:35:47Z",
+          "size": 11801168,
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa"
+        },
+        {
           "version": "3.3.5",
           "buildVersion": "3.3.5",
           "minOSVersion": "13.0",
@@ -1042,12 +1074,12 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "3.3.5",
-      "buildVersion": "3.3.5",
-      "size": 11733270,
+      "version": "3.3.6",
+      "buildVersion": "3.3.6",
+      "size": 11801168,
       "minOSVersion": "13.0",
-      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa",
-      "versionDate": "2026-12-02T06:49:35Z"
+      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa",
+      "versionDate": "2026-12-09T11:35:47Z"
     },
     {
       "name": "Maid",
@@ -2951,6 +2983,14 @@
       "website": "https://github.com/liuliuya2333/LiLite",
       "versions": [
         {
+          "version": "1.0.70",
+          "buildVersion": "95",
+          "minOSVersion": "17.0",
+          "date": "2026-12-09T18:18:50Z",
+          "size": 37697627,
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa"
+        },
+        {
           "version": "1.0.68",
           "buildVersion": "93",
           "minOSVersion": "17.0",
@@ -3018,12 +3058,12 @@
           "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息。设备无法本地识别时，语音会交由 Apple 的语音识别服务处理。"
         }
       },
-      "version": "1.0.68",
-      "buildVersion": "93",
-      "size": 37140992,
+      "version": "1.0.70",
+      "buildVersion": "95",
+      "size": 37697627,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
-      "versionDate": "2026-12-08T01:49:12Z"
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
+      "versionDate": "2026-12-09T18:18:50Z"
     },
     {
       "name": "UTM Remote",
@@ -3069,6 +3109,14 @@
       "website": "https://github.com/StikDebug/StikDebug",
       "versions": [
         {
+          "version": "3.3.0",
+          "buildVersion": "1",
+          "minOSVersion": "17.4",
+          "date": "2026-12-10T01:26:49Z",
+          "size": 17353262,
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa"
+        },
+        {
           "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
           "size": 16924687,
           "date": "2026-11-08T22:05:57Z",
@@ -3085,12 +3133,12 @@
           "NSLocationWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection."
         }
       },
-      "version": "3.2.2",
+      "version": "3.3.0",
       "buildVersion": "1",
-      "size": 16924687,
+      "size": 17353262,
       "minOSVersion": "17.4",
-      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-      "versionDate": "2026-11-08T22:05:57Z"
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+      "versionDate": "2026-12-10T01:26:49Z"
     },
     {
       "name": "Countdown",
@@ -4044,6 +4092,14 @@
       "website": "https://github.com/adrbn/aura",
       "versions": [
         {
+          "version": "1.13.0",
+          "buildVersion": "673",
+          "minOSVersion": "18.0",
+          "date": "2026-12-09T20:14:44Z",
+          "size": 18843364,
+          "downloadURL": "https://github.com/adrbn/aura/releases/download/v1.13.0-build.673/Aura-v1.13.0-build.673.ipa"
+        },
+        {
           "version": "1.11.0",
           "buildVersion": "644",
           "minOSVersion": "18.0",
@@ -4069,12 +4125,12 @@
           "NSSpeechRecognitionUsageDescription": "Aura listens to a song on this iPhone, never to you, to place its lyrics where they are sung."
         }
       },
-      "version": "1.11.0",
-      "buildVersion": "644",
-      "size": 18158111,
+      "version": "1.13.0",
+      "buildVersion": "673",
+      "size": 18843364,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/adrbn/aura/releases/download/v1.11.0-build.644/Aura-v1.11.0-build.644.ipa",
-      "versionDate": "2026-12-03T12:56:13Z"
+      "downloadURL": "https://github.com/adrbn/aura/releases/download/v1.13.0-build.673/Aura-v1.13.0-build.673.ipa",
+      "versionDate": "2026-12-09T20:14:44Z"
     },
     {
       "name": "AltStore Classic",
