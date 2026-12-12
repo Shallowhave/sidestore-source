@@ -633,6 +633,14 @@
       "website": "https://github.com/missuo/kumone",
       "versions": [
         {
+          "version": "0.4.2",
+          "buildVersion": "501",
+          "minOSVersion": "16.0",
+          "date": "2026-12-12T09:20:32Z",
+          "size": 4772249,
+          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa"
+        },
+        {
           "version": "0.4.0",
           "buildVersion": "487",
           "minOSVersion": "16.0",
@@ -655,12 +663,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于把分享的评论卡片保存到相册。"
         }
       },
-      "version": "0.4.0",
-      "buildVersion": "487",
-      "size": 4738627,
+      "version": "0.4.2",
+      "buildVersion": "501",
+      "size": 4772249,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.0/Kumone-iOS-0.4.0.ipa",
-      "versionDate": "2026-12-10T16:18:47Z"
+      "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
+      "versionDate": "2026-12-12T09:20:32Z"
     },
     {
       "name": "Open Screen Sharing",
@@ -1224,6 +1232,14 @@
       "website": "https://github.com/serrebidev/BlindRSS-iOS",
       "versions": [
         {
+          "version": "0.1.36",
+          "buildVersion": "36",
+          "minOSVersion": "17.0",
+          "date": "2026-12-12T06:18:15Z",
+          "size": 7103798,
+          "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.36/BlindRSS-0.1.36-iOS.ipa"
+        },
+        {
           "version": "0.1.34",
           "buildVersion": "34",
           "minOSVersion": "17.0",
@@ -1279,12 +1295,12 @@
           "NSSpeechRecognitionUsageDescription": "BlindRSS transcribes news videos on this device, so articles that are only a video can be read as text."
         }
       },
-      "version": "0.1.34",
-      "buildVersion": "34",
-      "size": 7024555,
+      "version": "0.1.36",
+      "buildVersion": "36",
+      "size": 7103798,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.34/BlindRSS-0.1.34-iOS.ipa",
-      "versionDate": "2026-12-11T03:44:16Z"
+      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.36/BlindRSS-0.1.36-iOS.ipa",
+      "versionDate": "2026-12-12T06:18:15Z"
     },
     {
       "name": "Legado iOS",
@@ -1330,6 +1346,14 @@
       "website": "https://github.com/CyrilPeng/Venera-Next",
       "versions": [
         {
+          "version": "1.20.0",
+          "buildVersion": "257",
+          "minOSVersion": "14.0",
+          "date": "2026-12-11T13:01:07Z",
+          "size": 22098051,
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0%2B257.ipa"
+        },
+        {
           "version": "1.19.0",
           "buildVersion": "256",
           "minOSVersion": "14.0",
@@ -1353,12 +1377,12 @@
           "NSPhotoLibraryUsageDescription": "Choose images"
         }
       },
-      "version": "1.19.0",
-      "buildVersion": "256",
-      "size": 22073920,
+      "version": "1.20.0",
+      "buildVersion": "257",
+      "size": 22098051,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0%2B256.ipa",
-      "versionDate": "2026-12-03T05:31:37Z"
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0%2B257.ipa",
+      "versionDate": "2026-12-11T13:01:07Z"
     },
     {
       "name": "Pixiv-SwiftUI",
@@ -1494,6 +1518,14 @@
       "website": "https://github.com/openAnimeFlow/AnimeFlow",
       "versions": [
         {
+          "version": "2.8.0",
+          "buildVersion": "2.8.0",
+          "minOSVersion": "15.0",
+          "date": "2026-12-11T15:18:56Z",
+          "size": 40010764,
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa"
+        },
+        {
           "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
           "size": 29762308,
           "date": "2026-11-29T12:08:42Z",
@@ -1510,12 +1542,12 @@
           "NSPhotoLibraryUsageDescription": "需要访问相册"
         }
       },
-      "version": "2.7.1",
-      "buildVersion": "2.7.1",
-      "size": 29762308,
+      "version": "2.8.0",
+      "buildVersion": "2.8.0",
+      "size": 40010764,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
-      "versionDate": "2026-11-29T12:08:42Z"
+      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
+      "versionDate": "2026-12-11T15:18:56Z"
     },
     {
       "name": "ARMSX2",
@@ -1807,6 +1839,14 @@
       "website": "https://github.com/coolapk-desktop/coolapk-desktop",
       "versions": [
         {
+          "version": "1.51.2",
+          "buildVersion": "151.29.99",
+          "minOSVersion": "14.0",
+          "date": "2026-12-12T03:08:55Z",
+          "size": 9382083,
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa"
+        },
+        {
           "version": "1.51.1",
           "buildVersion": "151.19.99",
           "minOSVersion": "14.0",
@@ -1847,12 +1887,12 @@
           "NSLocationWhenInUseUsageDescription": "发布二手商品时用于识别交易地区"
         }
       },
-      "version": "1.51.1",
-      "buildVersion": "151.19.99",
-      "size": 9374442,
+      "version": "1.51.2",
+      "buildVersion": "151.29.99",
+      "size": 9382083,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.1/coolapk-v1.51.1-ios-arm64-unsigned.ipa",
-      "versionDate": "2026-12-09T01:28:30Z"
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
+      "versionDate": "2026-12-12T03:08:55Z"
     },
     {
       "name": "DouDuo",
@@ -2218,6 +2258,14 @@
       "website": "https://github.com/LinkPass888/Kazumi-Swift",
       "versions": [
         {
+          "version": "3.1.10",
+          "buildVersion": "30110",
+          "minOSVersion": "26.0",
+          "date": "2026-12-12T07:24:26Z",
+          "size": 21486513,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa"
+        },
+        {
           "version": "3.1.9",
           "buildVersion": "30109",
           "minOSVersion": "26.0",
@@ -2281,12 +2329,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于把播放器截图保存到相册。"
         }
       },
-      "version": "3.1.9",
-      "buildVersion": "30109",
-      "size": 21430046,
+      "version": "3.1.10",
+      "buildVersion": "30110",
+      "size": 21486513,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
-      "versionDate": "2026-12-08T09:08:42Z"
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
+      "versionDate": "2026-12-12T07:24:26Z"
     },
     {
       "name": "Madeira",
@@ -2415,6 +2463,14 @@
       "versions": [
         {
           "version": "2.0",
+          "buildVersion": "9110601",
+          "minOSVersion": "26.0",
+          "date": "2026-12-12T07:52:42Z",
+          "size": 34588870,
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-unsigned.ipa"
+        },
+        {
+          "version": "2.0",
           "buildVersion": "9110600",
           "minOSVersion": "26.0",
           "date": "2026-12-05T12:37:23Z",
@@ -2437,11 +2493,11 @@
         }
       },
       "version": "2.0",
-      "buildVersion": "9110600",
-      "size": 34402925,
+      "buildVersion": "9110601",
+      "size": 34588870,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa",
-      "versionDate": "2026-12-05T12:37:23Z"
+      "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-unsigned.ipa",
+      "versionDate": "2026-12-12T07:52:42Z"
     },
     {
       "name": "MiniWatts",
@@ -2967,6 +3023,14 @@
       "website": "https://github.com/Rone89/cilicili",
       "versions": [
         {
+          "version": "2.1.1",
+          "buildVersion": "823",
+          "minOSVersion": "26.1",
+          "date": "2026-12-11T18:24:12Z",
+          "size": 22859361,
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa"
+        },
+        {
           "version": "2.1",
           "buildVersion": "797",
           "minOSVersion": "26.1",
@@ -3010,15 +3074,16 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSPhotoLibraryAddUsageDescription": "用于将动态图片保存到系统照片图库。"
+          "NSPhotoLibraryAddUsageDescription": "用于将动态图片保存到系统照片图库。",
+          "NSLocalNetworkUsageDescription": "用于发现并连接同一局域网内的 DLNA 与隔空播放投屏设备。"
         }
       },
-      "version": "2.1",
-      "buildVersion": "797",
-      "size": 29586153,
+      "version": "2.1.1",
+      "buildVersion": "823",
+      "size": 22859361,
       "minOSVersion": "26.1",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
-      "versionDate": "2026-12-10T10:05:42Z"
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
+      "versionDate": "2026-12-11T18:24:12Z"
     },
     {
       "name": "LiLite",
@@ -3030,6 +3095,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.liuliuya.PiliNative.png",
       "website": "https://github.com/liuliuya2333/LiLite",
       "versions": [
+        {
+          "version": "1.0.74",
+          "buildVersion": "99",
+          "minOSVersion": "17.0",
+          "date": "2026-12-12T07:43:58Z",
+          "size": 38807774,
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa"
+        },
         {
           "version": "1.0.71",
           "buildVersion": "96",
@@ -3110,16 +3183,16 @@
           "NSFaceIDUsageDescription": "验证身份以导入或导出登录账号",
           "NSLocalNetworkUsageDescription": "发现并连接同一网络上的投屏设备",
           "NSMicrophoneUsageDescription": "在你开启助手听写时，用麦克风接收你的语音。",
-          "NSPhotoLibraryAddUsageDescription": "保存你选择的图片、实况照片或视频截图",
+          "NSPhotoLibraryAddUsageDescription": "保存你选择的图片、实况照片或视频到相册",
           "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息。设备无法本地识别时，语音会交由 Apple 的语音识别服务处理。"
         }
       },
-      "version": "1.0.71",
-      "buildVersion": "96",
-      "size": 37794235,
+      "version": "1.0.74",
+      "buildVersion": "99",
+      "size": 38807774,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.71/LiLite-1.0.71-unsigned.ipa",
-      "versionDate": "2026-12-11T01:26:00Z"
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+      "versionDate": "2026-12-12T07:43:58Z"
     },
     {
       "name": "UTM Remote",
