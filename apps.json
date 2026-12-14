@@ -681,6 +681,14 @@
       "website": "https://github.com/nekohasekai/open-screen-sharing",
       "versions": [
         {
+          "version": "1.1.0",
+          "buildVersion": "105",
+          "minOSVersion": "15.0",
+          "date": "2026-12-13T16:22:29Z",
+          "size": 12223656,
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa"
+        },
+        {
           "version": "1.0.12",
           "buildVersion": "84",
           "minOSVersion": "15.0",
@@ -704,12 +712,12 @@
           "NSMicrophoneUsageDescription": "Screen Sharing sends your voice to the computer you’re connected to."
         }
       },
-      "version": "1.0.12",
-      "buildVersion": "84",
-      "size": 11817127,
+      "version": "1.1.0",
+      "buildVersion": "105",
+      "size": 12223656,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.12/OpenScreenSharing.ipa",
-      "versionDate": "2026-12-01T14:56:52Z"
+      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa",
+      "versionDate": "2026-12-13T16:22:29Z"
     },
     {
       "name": "MoviePilot",
@@ -1145,6 +1153,14 @@
       "website": "https://github.com/winters27/octo",
       "versions": [
         {
+          "version": "1.16.0",
+          "buildVersion": "8",
+          "minOSVersion": "26.0",
+          "date": "2026-12-13T18:32:55Z",
+          "size": 23415710,
+          "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.16.0/Octo-1.16.0-iPhone.ipa"
+        },
+        {
           "version": "1.15.0",
           "buildVersion": "2294",
           "minOSVersion": "26.0",
@@ -1182,12 +1198,12 @@
           "NSSiriUsageDescription": "Siri hands Octo what you ask it to play."
         }
       },
-      "version": "1.15.0",
-      "buildVersion": "2294",
-      "size": 22565209,
+      "version": "1.16.0",
+      "buildVersion": "8",
+      "size": 23415710,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.15.0/Octo-1.15.0-iPhone.ipa",
-      "versionDate": "2026-12-06T00:41:53Z"
+      "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.16.0/Octo-1.16.0-iPhone.ipa",
+      "versionDate": "2026-12-13T18:32:55Z"
     },
     {
       "name": "gterm",
@@ -1809,6 +1825,14 @@
       "website": "https://github.com/Wow-CaiCai/Coda",
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "102",
+          "minOSVersion": "16.0",
+          "date": "2026-12-14T03:56:52Z",
+          "size": 11253583,
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa"
+        },
+        {
           "version": "0.1.6",
           "buildVersion": "101",
           "minOSVersion": "16.0",
@@ -1839,12 +1863,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于将听歌报告图片存储到照片。"
         }
       },
-      "version": "0.1.6",
-      "buildVersion": "101",
-      "size": 11041413,
+      "version": "0.1.7",
+      "buildVersion": "102",
+      "size": 11253583,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
-      "versionDate": "2026-12-12T19:46:02Z"
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+      "versionDate": "2026-12-14T03:56:52Z"
     },
     {
       "name": "CoolapkDesktop",
@@ -2228,6 +2252,14 @@
       "website": "https://github.com/Predidit/Kazumi",
       "versions": [
         {
+          "version": "2.5.0",
+          "buildVersion": "20500",
+          "minOSVersion": "15.0",
+          "date": "2026-12-13T11:51:25Z",
+          "size": 30666036,
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa"
+        },
+        {
           "version": "2.4.9",
           "buildVersion": "20409",
           "minOSVersion": "15.0",
@@ -2258,12 +2290,12 @@
           "NSPhotoLibraryAddUsageDescription": ""
         }
       },
-      "version": "2.4.9",
-      "buildVersion": "20409",
-      "size": 30514267,
+      "version": "2.5.0",
+      "buildVersion": "20500",
+      "size": 30666036,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
-      "versionDate": "2026-12-07T13:44:44Z"
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+      "versionDate": "2026-12-13T11:51:25Z"
     },
     {
       "name": "Kazumi-Swift",
@@ -3114,6 +3146,14 @@
       "website": "https://github.com/liuliuya2333/LiLite",
       "versions": [
         {
+          "version": "1.0.77",
+          "buildVersion": "102",
+          "minOSVersion": "17.0",
+          "date": "2026-12-14T04:53:17Z",
+          "size": 39887499,
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa"
+        },
+        {
           "version": "1.0.74",
           "buildVersion": "99",
           "minOSVersion": "17.0",
@@ -3202,15 +3242,15 @@
           "NSLocalNetworkUsageDescription": "发现并连接同一网络上的投屏设备",
           "NSMicrophoneUsageDescription": "在你开启助手听写时，用麦克风接收你的语音。",
           "NSPhotoLibraryAddUsageDescription": "保存你选择的图片、实况照片或视频到相册",
-          "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息。设备无法本地识别时，语音会交由 Apple 的语音识别服务处理。"
+          "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息（设备无法本地识别时，语音会交由 Apple 的语音识别服务处理）；在本机识别视频里的语音，生成 AI 字幕。"
         }
       },
-      "version": "1.0.74",
-      "buildVersion": "99",
-      "size": 38807774,
+      "version": "1.0.77",
+      "buildVersion": "102",
+      "size": 39887499,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
-      "versionDate": "2026-12-12T07:43:58Z"
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
+      "versionDate": "2026-12-14T04:53:17Z"
     },
     {
       "name": "UTM Remote",
