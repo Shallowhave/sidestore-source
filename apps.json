@@ -1633,6 +1633,14 @@
       "website": "https://github.com/thebcd69/bcd-games",
       "versions": [
         {
+          "version": "0.1.1014",
+          "buildVersion": "1014",
+          "minOSVersion": "18.0",
+          "date": "2026-12-16T07:59:10Z",
+          "size": 240701010,
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa"
+        },
+        {
           "version": "0.1.1012",
           "buildVersion": "1012",
           "minOSVersion": "18.0",
@@ -1692,12 +1700,12 @@
           "NSPhotoLibraryAddUsageDescription": "BCD saves the screenshots you take in a game to your photo library. It never reads your photos."
         }
       },
-      "version": "0.1.1012",
-      "buildVersion": "1012",
-      "size": 240217760,
+      "version": "0.1.1014",
+      "buildVersion": "1014",
+      "size": 240701010,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
-      "versionDate": "2026-12-14T12:09:20Z"
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+      "versionDate": "2026-12-16T07:59:10Z"
     },
     {
       "name": "Beans Music",
@@ -1971,6 +1979,14 @@
       "website": "https://github.com/81199000/DouDuo",
       "versions": [
         {
+          "version": "3.0.4",
+          "buildVersion": "156",
+          "minOSVersion": "26.0",
+          "date": "2026-12-16T05:03:28Z",
+          "size": 22993980,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa"
+        },
+        {
           "version": "3.0.3",
           "buildVersion": "155",
           "minOSVersion": "26.0",
@@ -2044,12 +2060,12 @@
           "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
         }
       },
-      "version": "3.0.3",
-      "buildVersion": "155",
-      "size": 22953725,
+      "version": "3.0.4",
+      "buildVersion": "156",
+      "size": 22993980,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
-      "versionDate": "2026-12-15T07:51:54Z"
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
+      "versionDate": "2026-12-16T05:03:28Z"
     },
     {
       "name": "GuoDuo",
@@ -3194,6 +3210,14 @@
       "website": "https://github.com/liuliuya2333/LiLite",
       "versions": [
         {
+          "version": "1.0.79",
+          "buildVersion": "104",
+          "minOSVersion": "17.0",
+          "date": "2026-12-15T19:03:14Z",
+          "size": 40071096,
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa"
+        },
+        {
           "version": "1.0.78",
           "buildVersion": "103",
           "minOSVersion": "17.0",
@@ -3301,12 +3325,12 @@
           "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息（设备无法本地识别时，语音会交由 Apple 的语音识别服务处理）；在本机识别视频里的语音，生成 AI 字幕。"
         }
       },
-      "version": "1.0.78",
-      "buildVersion": "103",
-      "size": 39962599,
+      "version": "1.0.79",
+      "buildVersion": "104",
+      "size": 40071096,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
-      "versionDate": "2026-12-14T16:46:20Z"
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+      "versionDate": "2026-12-15T19:03:14Z"
     },
     {
       "name": "UTM Remote",
@@ -3352,6 +3376,14 @@
       "website": "https://github.com/StikDebug/StikDebug",
       "versions": [
         {
+          "version": "3.4.0",
+          "buildVersion": "1",
+          "minOSVersion": "17.4",
+          "date": "2026-12-16T06:07:23Z",
+          "size": 17399661,
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa"
+        },
+        {
           "version": "3.3.0",
           "buildVersion": "1",
           "minOSVersion": "17.4",
@@ -3376,12 +3408,12 @@
           "NSLocationWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection."
         }
       },
-      "version": "3.3.0",
+      "version": "3.4.0",
       "buildVersion": "1",
-      "size": 17353262,
+      "size": 17399661,
       "minOSVersion": "17.4",
-      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-      "versionDate": "2026-12-10T01:26:49Z"
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+      "versionDate": "2026-12-16T06:07:23Z"
     },
     {
       "name": "Countdown",
@@ -3770,6 +3802,14 @@
       "website": "https://github.com/Manic-EMU/ManicEMU",
       "versions": [
         {
+          "version": "2.1.0",
+          "buildVersion": "9",
+          "minOSVersion": "15.0",
+          "date": "2026-12-16T01:25:41Z",
+          "size": 326348407,
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa"
+        },
+        {
           "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
           "size": 293317769,
           "date": "2026-11-02T08:03:58Z",
@@ -3797,17 +3837,17 @@
           "NSBluetoothAlwaysUsageDescription": "Manic EMU requires the use of Bluetooth functionality to enable communication features for certain games.",
           "NSCameraUsageDescription": "Camera access required to capture photos for custom game covers in Manic EMU",
           "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
-          "NSLocalNetworkUsageDescription": "Manic EMU needs access to your local network to find and connect with other devices for online gaming.",
+          "NSLocalNetworkUsageDescription": "Manic EMU uses your local network to connect your iPhone, iPad and Apple TV, reach network shares, and find other players for online games.",
           "NSMicrophoneUsageDescription": "Microphone access required for full Nintendo DS game functionality in Manic EMU",
           "NSPhotoLibraryUsageDescription": "Manic EMU requires photo library access to save screenshots and select images for game covers"
         }
       },
-      "version": "2.0.2",
-      "buildVersion": "5",
-      "size": 293317769,
+      "version": "2.1.0",
+      "buildVersion": "9",
+      "size": 326348407,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
-      "versionDate": "2026-11-02T08:03:58Z"
+      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
+      "versionDate": "2026-12-16T01:25:41Z"
     },
     {
       "name": "Flycast",
@@ -4204,6 +4244,14 @@
       "website": "https://github.com/impin2rex/Laya",
       "versions": [
         {
+          "version": "1.9.9",
+          "buildVersion": "40",
+          "minOSVersion": "16.0",
+          "date": "2026-12-15T14:09:59Z",
+          "size": 57678605,
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.9/Laya-1.9.9-ios.ipa"
+        },
+        {
           "version": "1.9.8",
           "buildVersion": "39",
           "minOSVersion": "16.0",
@@ -4231,12 +4279,12 @@
           "NSSpeechRecognitionUsageDescription": "Laya turns what you say into a search for songs, artists, albums and playlists."
         }
       },
-      "version": "1.9.8",
-      "buildVersion": "39",
-      "size": 83643625,
+      "version": "1.9.9",
+      "buildVersion": "40",
+      "size": 57678605,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.8/Laya-1.9.8-ios.ipa",
-      "versionDate": "2026-12-10T14:25:25Z"
+      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.9/Laya-1.9.9-ios.ipa",
+      "versionDate": "2026-12-15T14:09:59Z"
     },
     {
       "name": "Resonate",
