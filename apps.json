@@ -738,6 +738,14 @@
       "website": "https://github.com/jxxghp/MoviePilot-App",
       "versions": [
         {
+          "version": "2.1.4",
+          "buildVersion": "50",
+          "minOSVersion": "17.4",
+          "date": "2026-12-17T05:52:12Z",
+          "size": 33166188,
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.4/MoviePilot-2.1.4-ios-unsigned.ipa"
+        },
+        {
           "version": "2.1.3",
           "buildVersion": "49",
           "minOSVersion": "16.0",
@@ -796,18 +804,18 @@
         "privacy": {
           "NSCameraUsageDescription": "在 MoviePilot 网页、扫码与插件中使用相机拍照或识别二维码。",
           "NSFaceIDUsageDescription": "用于验证你的身份以授权敏感操作或插件安全能力。",
-          "NSLocalNetworkUsageDescription": "连接你在局域网中配置的 MoviePilot 服务。",
+          "NSLocalNetworkUsageDescription": "连接你在局域网中配置的 MoviePilot 服务或 SMB 共享。",
           "NSMicrophoneUsageDescription": "在智能助手与插件中录制语音消息或音频时使用麦克风。",
           "NSPhotoLibraryAddUsageDescription": "将你选择保存的智能助手或插件图片存入照片图库。",
           "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
         }
       },
-      "version": "2.1.3",
-      "buildVersion": "49",
-      "size": 53865640,
-      "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.3/MoviePilot-2.1.3-ios-unsigned.ipa",
-      "versionDate": "2026-12-07T22:46:34Z"
+      "version": "2.1.4",
+      "buildVersion": "50",
+      "size": 33166188,
+      "minOSVersion": "17.4",
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.4/MoviePilot-2.1.4-ios-unsigned.ipa",
+      "versionDate": "2026-12-17T05:52:12Z"
     },
     {
       "name": "Feather",
@@ -1280,6 +1288,14 @@
       "website": "https://github.com/serrebidev/BlindRSS-iOS",
       "versions": [
         {
+          "version": "0.1.37",
+          "buildVersion": "37",
+          "minOSVersion": "17.0",
+          "date": "2026-12-17T16:20:43Z",
+          "size": 7113266,
+          "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.37/BlindRSS-0.1.37-iOS.ipa"
+        },
+        {
           "version": "0.1.36",
           "buildVersion": "36",
           "minOSVersion": "17.0",
@@ -1343,12 +1359,12 @@
           "NSSpeechRecognitionUsageDescription": "BlindRSS transcribes news videos on this device, so articles that are only a video can be read as text."
         }
       },
-      "version": "0.1.36",
-      "buildVersion": "36",
-      "size": 7103798,
+      "version": "0.1.37",
+      "buildVersion": "37",
+      "size": 7113266,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.36/BlindRSS-0.1.36-iOS.ipa",
-      "versionDate": "2026-12-12T06:18:15Z"
+      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.37/BlindRSS-0.1.37-iOS.ipa",
+      "versionDate": "2026-12-17T16:20:43Z"
     },
     {
       "name": "Legado iOS",
@@ -1394,6 +1410,14 @@
       "website": "https://github.com/CyrilPeng/Venera-Next",
       "versions": [
         {
+          "version": "1.20.1",
+          "buildVersion": "258",
+          "minOSVersion": "14.0",
+          "date": "2026-12-17T07:20:16Z",
+          "size": 22140462,
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.1/VeneraNext-ios-1.20.1%2B258.ipa"
+        },
+        {
           "version": "1.20.0",
           "buildVersion": "257",
           "minOSVersion": "14.0",
@@ -1425,12 +1449,12 @@
           "NSPhotoLibraryUsageDescription": "Choose images"
         }
       },
-      "version": "1.20.0",
-      "buildVersion": "257",
-      "size": 22098051,
+      "version": "1.20.1",
+      "buildVersion": "258",
+      "size": 22140462,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0%2B257.ipa",
-      "versionDate": "2026-12-11T13:01:07Z"
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.1/VeneraNext-ios-1.20.1%2B258.ipa",
+      "versionDate": "2026-12-17T07:20:16Z"
     },
     {
       "name": "Pixiv-SwiftUI",
@@ -2094,6 +2118,14 @@
       "website": "https://github.com/81199000/GuoDuo",
       "versions": [
         {
+          "version": "1.3.1",
+          "buildVersion": "56",
+          "minOSVersion": "18.4",
+          "date": "2026-12-17T12:13:42Z",
+          "size": 11224717,
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.1/GuoDuo-1.3.1-unsigned.ipa"
+        },
+        {
           "version": "1.3.0",
           "buildVersion": "55",
           "minOSVersion": "18.4",
@@ -2157,12 +2189,12 @@
           "NSLocalNetworkUsageDescription": "果多需要访问本地网络，才能找到你家里的电视、安装果多 TV 和用手机遥控。"
         }
       },
-      "version": "1.3.0",
-      "buildVersion": "55",
-      "size": 11056223,
+      "version": "1.3.1",
+      "buildVersion": "56",
+      "size": 11224717,
       "minOSVersion": "18.4",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.0/GuoDuo-1.3.0-unsigned.ipa",
-      "versionDate": "2026-12-10T19:03:26Z"
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.1/GuoDuo-1.3.1-unsigned.ipa",
+      "versionDate": "2026-12-17T12:13:42Z"
     },
     {
       "name": "Husk",
@@ -2752,6 +2784,14 @@
       "website": "https://github.com/verback2308/Opaline",
       "versions": [
         {
+          "version": "1.13.0",
+          "buildVersion": "639",
+          "minOSVersion": "12.0",
+          "date": "2026-12-17T15:44:58Z",
+          "size": 6760457,
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa"
+        },
+        {
           "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
           "size": 6685919,
           "date": "2026-09-10T02:02:27Z",
@@ -2768,12 +2808,12 @@
           "NSPhotoLibraryAddUsageDescription": "This lets you save a downloaded video to your photo library."
         }
       },
-      "version": "1.12.0",
-      "buildVersion": "600",
-      "size": 6685919,
+      "version": "1.13.0",
+      "buildVersion": "639",
+      "size": 6760457,
       "minOSVersion": "12.0",
-      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
-      "versionDate": "2026-09-10T02:02:27Z"
+      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+      "versionDate": "2026-12-17T15:44:58Z"
     },
     {
       "name": "OpenParsec",
