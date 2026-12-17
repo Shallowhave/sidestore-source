@@ -251,6 +251,14 @@
       "website": "https://github.com/hrydgard/ppsspp",
       "versions": [
         {
+          "version": "20000.1.0",
+          "buildVersion": "20000.1.0",
+          "minOSVersion": "15.0",
+          "date": "2026-12-16T20:55:29Z",
+          "size": 20507061,
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa"
+        },
+        {
           "version": "20000.0.0",
           "buildVersion": "20000.0.0",
           "minOSVersion": "15.0",
@@ -288,12 +296,12 @@
           "NSLocalNetworkUsageDescription": "Your local network needs to be accessed by PPSSPP for network multiplayer support."
         }
       },
-      "version": "20000.0.0",
-      "buildVersion": "20000.0.0",
-      "size": 20422762,
+      "version": "20000.1.0",
+      "buildVersion": "20000.1.0",
+      "size": 20507061,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
-      "versionDate": "2026-12-09T13:58:58Z"
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+      "versionDate": "2026-12-16T20:55:29Z"
     },
     {
       "name": "Delta",
@@ -850,6 +858,14 @@
       "website": "https://github.com/huacnlee/omasend",
       "versions": [
         {
+          "version": "0.6.1",
+          "buildVersion": "1",
+          "minOSVersion": "15.0",
+          "date": "2026-12-16T17:08:36Z",
+          "size": 16384395,
+          "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.6.1/omasend-0.6.1-aarch64-apple-ios-unsigned.ipa"
+        },
+        {
           "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.5.0/omasend-0.5.0-aarch64-apple-ios-unsigned.ipa",
           "size": 20062797,
           "date": "2026-11-27T11:16:12Z",
@@ -864,12 +880,12 @@
           "NSLocalNetworkUsageDescription": "Omasend discovers nearby devices and transfers files over your local network."
         }
       },
-      "version": "0.5.0",
+      "version": "0.6.1",
       "buildVersion": "1",
-      "size": 20062797,
+      "size": 16384395,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.5.0/omasend-0.5.0-aarch64-apple-ios-unsigned.ipa",
-      "versionDate": "2026-11-27T11:16:12Z"
+      "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.6.1/omasend-0.6.1-aarch64-apple-ios-unsigned.ipa",
+      "versionDate": "2026-12-16T17:08:36Z"
     },
     {
       "name": "Tsumiru",
@@ -2356,6 +2372,14 @@
       "website": "https://github.com/LinkPass888/Kazumi-Swift",
       "versions": [
         {
+          "version": "3.2.0",
+          "buildVersion": "30200",
+          "minOSVersion": "26.0",
+          "date": "2026-12-16T09:38:22Z",
+          "size": 20629713,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa"
+        },
+        {
           "version": "3.1.10",
           "buildVersion": "30110",
           "minOSVersion": "26.0",
@@ -2427,12 +2451,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于把播放器截图保存到相册。"
         }
       },
-      "version": "3.1.10",
-      "buildVersion": "30110",
-      "size": 21486513,
+      "version": "3.2.0",
+      "buildVersion": "30200",
+      "size": 20629713,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
-      "versionDate": "2026-12-12T07:24:26Z"
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
+      "versionDate": "2026-12-16T09:38:22Z"
     },
     {
       "name": "Madeira",
@@ -2646,6 +2670,14 @@
       "website": "https://github.com/coflyn/Mori",
       "versions": [
         {
+          "version": "4.9.0",
+          "buildVersion": "28",
+          "minOSVersion": "14.0",
+          "date": "2026-12-16T23:25:27Z",
+          "size": 2293453,
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa"
+        },
+        {
           "version": "4.8.0",
           "buildVersion": "27",
           "minOSVersion": "14.0",
@@ -2670,12 +2702,12 @@
           "NSPhotoLibraryUsageDescription": "Save downloaded videos and photos to your library"
         }
       },
-      "version": "4.8.0",
-      "buildVersion": "27",
-      "size": 2289238,
+      "version": "4.9.0",
+      "buildVersion": "28",
+      "size": 2293453,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
-      "versionDate": "2026-12-04T23:22:24Z"
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+      "versionDate": "2026-12-16T23:25:27Z"
     },
     {
       "name": "Nuvio",
@@ -2923,6 +2955,14 @@
       "website": "https://github.com/huamurui/zhihu-minus-minus",
       "versions": [
         {
+          "version": "0.10.3",
+          "buildVersion": "1",
+          "minOSVersion": "16.4",
+          "date": "2026-12-16T15:01:43Z",
+          "size": 15361147,
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa"
+        },
+        {
           "version": "0.10.2",
           "buildVersion": "1",
           "minOSVersion": "16.4",
@@ -2949,12 +2989,12 @@
           "NSPhotoLibraryUsageDescription": "允许知乎--访问你的照片，以便在评论和正文中上传图片。"
         }
       },
-      "version": "0.10.2",
+      "version": "0.10.3",
       "buildVersion": "1",
-      "size": 14945592,
+      "size": 15361147,
       "minOSVersion": "16.4",
-      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
-      "versionDate": "2026-12-15T06:32:09Z"
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+      "versionDate": "2026-12-16T15:01:43Z"
     },
     {
       "name": "Pocket8",
@@ -3129,6 +3169,14 @@
       "website": "https://github.com/Rone89/cilicili",
       "versions": [
         {
+          "version": "2.2.2",
+          "buildVersion": "1023",
+          "minOSVersion": "26.1",
+          "date": "2026-12-16T16:51:21Z",
+          "size": 24729521,
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa"
+        },
+        {
           "version": "2.2.1",
           "buildVersion": "1008",
           "minOSVersion": "26.1",
@@ -3192,12 +3240,12 @@
           "NSLocalNetworkUsageDescription": "用于发现并连接同一局域网内的 DLNA 与隔空播放投屏设备。"
         }
       },
-      "version": "2.2.1",
-      "buildVersion": "1008",
-      "size": 23607783,
+      "version": "2.2.2",
+      "buildVersion": "1023",
+      "size": 24729521,
       "minOSVersion": "26.1",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
-      "versionDate": "2026-12-15T14:12:58Z"
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
+      "versionDate": "2026-12-16T16:51:21Z"
     },
     {
       "name": "LiLite",
@@ -3209,6 +3257,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.liuliuya.PiliNative.png",
       "website": "https://github.com/liuliuya2333/LiLite",
       "versions": [
+        {
+          "version": "1.0.80",
+          "buildVersion": "105",
+          "minOSVersion": "17.0",
+          "date": "2026-12-16T09:35:29Z",
+          "size": 40195621,
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa"
+        },
         {
           "version": "1.0.79",
           "buildVersion": "104",
@@ -3325,12 +3381,12 @@
           "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息（设备无法本地识别时，语音会交由 Apple 的语音识别服务处理）；在本机识别视频里的语音，生成 AI 字幕。"
         }
       },
-      "version": "1.0.79",
-      "buildVersion": "104",
-      "size": 40071096,
+      "version": "1.0.80",
+      "buildVersion": "105",
+      "size": 40195621,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
-      "versionDate": "2026-12-15T19:03:14Z"
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
+      "versionDate": "2026-12-16T09:35:29Z"
     },
     {
       "name": "UTM Remote",
@@ -4297,6 +4353,14 @@
       "website": "https://github.com/vibe-technologies-llc/resonate",
       "versions": [
         {
+          "version": "0.23.0",
+          "buildVersion": "28",
+          "minOSVersion": "26.0",
+          "date": "2026-12-16T23:42:43Z",
+          "size": 24808250,
+          "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.23.0/resonate-0.23.0-ios.ipa"
+        },
+        {
           "version": "0.22.0",
           "buildVersion": "27",
           "minOSVersion": "26.0",
@@ -4349,12 +4413,12 @@
           "NSMicrophoneUsageDescription": "Resonate listens for a few seconds when you ask it to name the song playing around you."
         }
       },
-      "version": "0.22.0",
-      "buildVersion": "27",
-      "size": 24299384,
+      "version": "0.23.0",
+      "buildVersion": "28",
+      "size": 24808250,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.22.0/resonate-0.22.0-ios.ipa",
-      "versionDate": "2026-12-10T20:52:06Z"
+      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.23.0/resonate-0.23.0-ios.ipa",
+      "versionDate": "2026-12-16T23:42:43Z"
     },
     {
       "name": "LatentJam",
@@ -4901,6 +4965,14 @@
       "website": "https://github.com/silentprovider423/HomeRoll",
       "versions": [
         {
+          "version": "1.0.36",
+          "buildVersion": "37",
+          "minOSVersion": "26.0",
+          "date": "2026-12-16T10:05:11Z",
+          "size": 3193670,
+          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.36/HomeRoll.ipa"
+        },
+        {
           "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.35/HomeRoll.ipa",
           "size": 3214174,
           "date": "2026-11-30T19:49:20Z",
@@ -4920,12 +4992,12 @@
           "NSPhotoLibraryUsageDescription": "Damit deine Fotos auf deinem eigenen Server gesichert werden."
         }
       },
-      "version": "1.0.35",
-      "buildVersion": "36",
-      "size": 3214174,
+      "version": "1.0.36",
+      "buildVersion": "37",
+      "size": 3193670,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.35/HomeRoll.ipa",
-      "versionDate": "2026-11-30T19:49:20Z"
+      "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.36/HomeRoll.ipa",
+      "versionDate": "2026-12-16T10:05:11Z"
     },
     {
       "name": "Background Sync for Immich",
