@@ -1185,6 +1185,14 @@
       "website": "https://github.com/winters27/octo",
       "versions": [
         {
+          "version": "1.18.0",
+          "buildVersion": "21",
+          "minOSVersion": "26.0",
+          "date": "2026-12-19T05:22:23Z",
+          "size": 26668513,
+          "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.18.0/Octo-1.18.0-iPhone.ipa"
+        },
+        {
           "version": "1.17.0",
           "buildVersion": "9",
           "minOSVersion": "26.0",
@@ -1238,12 +1246,12 @@
           "NSSiriUsageDescription": "Siri hands Octo what you ask it to play."
         }
       },
-      "version": "1.17.0",
-      "buildVersion": "9",
-      "size": 24246867,
+      "version": "1.18.0",
+      "buildVersion": "21",
+      "size": 26668513,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.17.0/Octo-1.17.0-iPhone.ipa",
-      "versionDate": "2026-12-14T18:02:30Z"
+      "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.18.0/Octo-1.18.0-iPhone.ipa",
+      "versionDate": "2026-12-19T05:22:23Z"
     },
     {
       "name": "gterm",
@@ -1287,6 +1295,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/org.serrebidev.BlindRSS.png",
       "website": "https://github.com/serrebidev/BlindRSS-iOS",
       "versions": [
+        {
+          "version": "0.1.40",
+          "buildVersion": "40",
+          "minOSVersion": "17.0",
+          "date": "2026-12-19T19:19:23Z",
+          "size": 7140298,
+          "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.40/BlindRSS-0.1.40-iOS.ipa"
+        },
         {
           "version": "0.1.38",
           "buildVersion": "38",
@@ -1367,12 +1383,12 @@
           "NSSpeechRecognitionUsageDescription": "BlindRSS transcribes news videos on this device, so articles that are only a video can be read as text."
         }
       },
-      "version": "0.1.38",
-      "buildVersion": "38",
-      "size": 7123298,
+      "version": "0.1.40",
+      "buildVersion": "40",
+      "size": 7140298,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.38/BlindRSS-0.1.38-iOS.ipa",
-      "versionDate": "2026-12-18T02:17:22Z"
+      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.40/BlindRSS-0.1.40-iOS.ipa",
+      "versionDate": "2026-12-19T19:19:23Z"
     },
     {
       "name": "Legado iOS",
@@ -1706,6 +1722,14 @@
       "website": "https://github.com/thebcd69/bcd-games",
       "versions": [
         {
+          "version": "0.1.1023",
+          "buildVersion": "1023",
+          "minOSVersion": "18.0",
+          "date": "2026-12-19T12:40:38Z",
+          "size": 266956739,
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa"
+        },
+        {
           "version": "0.1.1014",
           "buildVersion": "1014",
           "minOSVersion": "18.0",
@@ -1773,12 +1797,12 @@
           "NSPhotoLibraryAddUsageDescription": "BCD saves the screenshots you take in a game to your photo library. It never reads your photos."
         }
       },
-      "version": "0.1.1014",
-      "buildVersion": "1014",
-      "size": 240701010,
+      "version": "0.1.1023",
+      "buildVersion": "1023",
+      "size": 266956739,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
-      "versionDate": "2026-12-16T07:59:10Z"
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
+      "versionDate": "2026-12-19T12:40:38Z"
     },
     {
       "name": "Beans Music",
@@ -2060,6 +2084,14 @@
       "website": "https://github.com/81199000/DouDuo",
       "versions": [
         {
+          "version": "3.0.6",
+          "buildVersion": "158",
+          "minOSVersion": "26.0",
+          "date": "2026-12-19T04:20:14Z",
+          "size": 24494370,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa"
+        },
+        {
           "version": "3.0.5",
           "buildVersion": "157",
           "minOSVersion": "26.0",
@@ -2149,12 +2181,12 @@
           "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
         }
       },
-      "version": "3.0.5",
-      "buildVersion": "157",
-      "size": 22991448,
+      "version": "3.0.6",
+      "buildVersion": "158",
+      "size": 24494370,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
-      "versionDate": "2026-12-18T07:54:37Z"
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
+      "versionDate": "2026-12-19T04:20:14Z"
     },
     {
       "name": "GuoDuo",
@@ -4405,6 +4437,14 @@
       "website": "https://github.com/impin2rex/Laya",
       "versions": [
         {
+          "version": "1.10.1",
+          "buildVersion": "41",
+          "minOSVersion": "16.0",
+          "date": "2026-12-19T09:49:34Z",
+          "size": 58150512,
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.1/Laya-1.10.1-ios.ipa"
+        },
+        {
           "version": "1.9.9",
           "buildVersion": "40",
           "minOSVersion": "16.0",
@@ -4440,12 +4480,12 @@
           "NSSpeechRecognitionUsageDescription": "Laya turns what you say into a search for songs, artists, albums and playlists."
         }
       },
-      "version": "1.9.9",
-      "buildVersion": "40",
-      "size": 57678605,
+      "version": "1.10.1",
+      "buildVersion": "41",
+      "size": 58150512,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.9/Laya-1.9.9-ios.ipa",
-      "versionDate": "2026-12-15T14:09:59Z"
+      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.1/Laya-1.10.1-ios.ipa",
+      "versionDate": "2026-12-19T09:49:34Z"
     },
     {
       "name": "Resonate",
