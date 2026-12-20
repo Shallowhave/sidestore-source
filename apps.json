@@ -1499,6 +1499,14 @@
       "website": "https://github.com/Eslzzyl/Pixiv-SwiftUI",
       "versions": [
         {
+          "version": "0.17.0",
+          "buildVersion": "1",
+          "minOSVersion": "17.0",
+          "date": "2026-12-20T05:46:45Z",
+          "size": 10578078,
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.0/Pixiv-SwiftUI.ipa"
+        },
+        {
           "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa",
           "size": 10379203,
           "date": "2026-10-19T14:07:18Z",
@@ -1513,12 +1521,12 @@
           "NSPhotoLibraryAddUsageDescription": "需要访问相册以保存插画图片"
         }
       },
-      "version": "0.16.3",
+      "version": "0.17.0",
       "buildVersion": "1",
-      "size": 10379203,
+      "size": 10578078,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa",
-      "versionDate": "2026-10-19T14:07:18Z"
+      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.0/Pixiv-SwiftUI.ipa",
+      "versionDate": "2026-12-20T05:46:45Z"
     },
     {
       "name": "Account Atlas",
@@ -2084,6 +2092,14 @@
       "website": "https://github.com/81199000/DouDuo",
       "versions": [
         {
+          "version": "3.1.0",
+          "buildVersion": "159",
+          "minOSVersion": "26.0",
+          "date": "2026-12-20T07:19:57Z",
+          "size": 24535315,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa"
+        },
+        {
           "version": "3.0.6",
           "buildVersion": "158",
           "minOSVersion": "26.0",
@@ -2181,12 +2197,12 @@
           "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
         }
       },
-      "version": "3.0.6",
-      "buildVersion": "158",
-      "size": 24494370,
+      "version": "3.1.0",
+      "buildVersion": "159",
+      "size": 24535315,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
-      "versionDate": "2026-12-19T04:20:14Z"
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
+      "versionDate": "2026-12-20T07:19:57Z"
     },
     {
       "name": "GuoDuo",
@@ -3231,6 +3247,14 @@
       "website": "https://github.com/KaiC5504/BiliFast",
       "versions": [
         {
+          "version": "1.6.2",
+          "buildVersion": "1",
+          "minOSVersion": "26.0",
+          "date": "2026-12-20T10:01:04Z",
+          "size": 19785700,
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa"
+        },
+        {
           "version": "1.6.1",
           "buildVersion": "1",
           "minOSVersion": "26.0",
@@ -3280,12 +3304,12 @@
           "NSPhotoLibraryUsageDescription": "用于在评论里添加图片。"
         }
       },
-      "version": "1.6.1",
+      "version": "1.6.2",
       "buildVersion": "1",
-      "size": 19772825,
+      "size": 19785700,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
-      "versionDate": "2026-12-07T09:18:13Z"
+      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa",
+      "versionDate": "2026-12-20T10:01:04Z"
     },
     {
       "name": "cilicili",
@@ -4498,6 +4522,14 @@
       "website": "https://github.com/vibe-technologies-llc/resonate",
       "versions": [
         {
+          "version": "0.24.0",
+          "buildVersion": "29",
+          "minOSVersion": "26.0",
+          "date": "2026-12-20T19:45:35Z",
+          "size": 24844851,
+          "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.24.0/resonate-0.24.0-ios.ipa"
+        },
+        {
           "version": "0.23.0",
           "buildVersion": "28",
           "minOSVersion": "26.0",
@@ -4558,12 +4590,12 @@
           "NSMicrophoneUsageDescription": "Resonate listens for a few seconds when you ask it to name the song playing around you."
         }
       },
-      "version": "0.23.0",
-      "buildVersion": "28",
-      "size": 24808250,
+      "version": "0.24.0",
+      "buildVersion": "29",
+      "size": 24844851,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.23.0/resonate-0.23.0-ios.ipa",
-      "versionDate": "2026-12-16T23:42:43Z"
+      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.24.0/resonate-0.24.0-ios.ipa",
+      "versionDate": "2026-12-20T19:45:35Z"
     },
     {
       "name": "LatentJam",
@@ -4575,6 +4607,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/io.github.nikitasud.latentjam.kmp.png",
       "website": "https://github.com/Nikita-sud/latentjam",
       "versions": [
+        {
+          "version": "0.9.9",
+          "buildVersion": "50",
+          "minOSVersion": "15.1",
+          "date": "2026-12-20T19:28:09Z",
+          "size": 46349315,
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.9/LatentJam-v0.9.9-unsigned.ipa"
+        },
         {
           "version": "0.9.8",
           "buildVersion": "49",
@@ -4598,12 +4638,12 @@
           "NSAppleMusicUsageDescription": "LatentJam uses your on-device music library to organize tracks and make private recommendations locally."
         }
       },
-      "version": "0.9.8",
-      "buildVersion": "49",
-      "size": 46345730,
+      "version": "0.9.9",
+      "buildVersion": "50",
+      "size": 46349315,
       "minOSVersion": "15.1",
-      "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.8/LatentJam-v0.9.8-unsigned.ipa",
-      "versionDate": "2026-12-10T20:15:25Z"
+      "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.9/LatentJam-v0.9.9-unsigned.ipa",
+      "versionDate": "2026-12-20T19:28:09Z"
     },
     {
       "name": "Aura",
