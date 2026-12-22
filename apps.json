@@ -1296,6 +1296,14 @@
       "website": "https://github.com/serrebidev/BlindRSS-iOS",
       "versions": [
         {
+          "version": "0.1.41",
+          "buildVersion": "41",
+          "minOSVersion": "17.0",
+          "date": "2026-12-21T05:32:06Z",
+          "size": 7144034,
+          "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.41/BlindRSS-0.1.41-iOS.ipa"
+        },
+        {
           "version": "0.1.40",
           "buildVersion": "40",
           "minOSVersion": "17.0",
@@ -1383,12 +1391,12 @@
           "NSSpeechRecognitionUsageDescription": "BlindRSS transcribes news videos on this device, so articles that are only a video can be read as text."
         }
       },
-      "version": "0.1.40",
-      "buildVersion": "40",
-      "size": 7140298,
+      "version": "0.1.41",
+      "buildVersion": "41",
+      "size": 7144034,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.40/BlindRSS-0.1.40-iOS.ipa",
-      "versionDate": "2026-12-19T19:19:23Z"
+      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.41/BlindRSS-0.1.41-iOS.ipa",
+      "versionDate": "2026-12-21T05:32:06Z"
     },
     {
       "name": "Legado iOS",
@@ -1499,6 +1507,14 @@
       "website": "https://github.com/Eslzzyl/Pixiv-SwiftUI",
       "versions": [
         {
+          "version": "0.17.1",
+          "buildVersion": "1",
+          "minOSVersion": "17.0",
+          "date": "2026-12-21T02:55:32Z",
+          "size": 13400842,
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa"
+        },
+        {
           "version": "0.17.0",
           "buildVersion": "1",
           "minOSVersion": "17.0",
@@ -1521,12 +1537,12 @@
           "NSPhotoLibraryAddUsageDescription": "需要访问相册以保存插画图片"
         }
       },
-      "version": "0.17.0",
+      "version": "0.17.1",
       "buildVersion": "1",
-      "size": 10578078,
+      "size": 13400842,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.0/Pixiv-SwiftUI.ipa",
-      "versionDate": "2026-12-20T05:46:45Z"
+      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
+      "versionDate": "2026-12-21T02:55:32Z"
     },
     {
       "name": "Account Atlas",
@@ -2092,6 +2108,14 @@
       "website": "https://github.com/81199000/DouDuo",
       "versions": [
         {
+          "version": "3.1.1",
+          "buildVersion": "160",
+          "minOSVersion": "26.0",
+          "date": "2026-12-21T13:07:22Z",
+          "size": 24542189,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa"
+        },
+        {
           "version": "3.1.0",
           "buildVersion": "159",
           "minOSVersion": "26.0",
@@ -2197,12 +2221,12 @@
           "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
         }
       },
-      "version": "3.1.0",
-      "buildVersion": "159",
-      "size": 24535315,
+      "version": "3.1.1",
+      "buildVersion": "160",
+      "size": 24542189,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
-      "versionDate": "2026-12-20T07:19:57Z"
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+      "versionDate": "2026-12-21T13:07:22Z"
     },
     {
       "name": "GuoDuo",
@@ -2214,6 +2238,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.hongguo.png",
       "website": "https://github.com/81199000/GuoDuo",
       "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "58",
+          "minOSVersion": "18.4",
+          "date": "2026-12-21T16:10:10Z",
+          "size": 15618057,
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa"
+        },
         {
           "version": "1.3.2",
           "buildVersion": "57",
@@ -2294,12 +2326,12 @@
           "NSLocalNetworkUsageDescription": "果多需要访问本地网络，才能找到你家里的电视、安装果多 TV 和用手机遥控。"
         }
       },
-      "version": "1.3.2",
-      "buildVersion": "57",
-      "size": 11228658,
+      "version": "2.0",
+      "buildVersion": "58",
+      "size": 15618057,
       "minOSVersion": "18.4",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.3.2/GuoDuo-1.3.2-unsigned.ipa",
-      "versionDate": "2026-12-18T06:19:07Z"
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
+      "versionDate": "2026-12-21T16:10:10Z"
     },
     {
       "name": "Husk",
@@ -2453,6 +2485,14 @@
       "website": "https://github.com/Predidit/Kazumi",
       "versions": [
         {
+          "version": "2.5.1",
+          "buildVersion": "20501",
+          "minOSVersion": "15.0",
+          "date": "2026-12-21T12:39:03Z",
+          "size": 31561544,
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa"
+        },
+        {
           "version": "2.5.0",
           "buildVersion": "20500",
           "minOSVersion": "15.0",
@@ -2491,12 +2531,12 @@
           "NSPhotoLibraryAddUsageDescription": ""
         }
       },
-      "version": "2.5.0",
-      "buildVersion": "20500",
-      "size": 30666036,
+      "version": "2.5.1",
+      "buildVersion": "20501",
+      "size": 31561544,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-      "versionDate": "2026-12-13T11:51:25Z"
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+      "versionDate": "2026-12-21T12:39:03Z"
     },
     {
       "name": "Kazumi-Swift",
@@ -2508,6 +2548,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.linkpass.kazumi.png",
       "website": "https://github.com/LinkPass888/Kazumi-Swift",
       "versions": [
+        {
+          "version": "3.2.1",
+          "buildVersion": "30201",
+          "minOSVersion": "26.0",
+          "date": "2026-12-21T16:04:47Z",
+          "size": 21056800,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa"
+        },
         {
           "version": "3.2.0",
           "buildVersion": "30200",
@@ -2588,12 +2636,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于把播放器截图保存到相册。"
         }
       },
-      "version": "3.2.0",
-      "buildVersion": "30200",
-      "size": 20629713,
+      "version": "3.2.1",
+      "buildVersion": "30201",
+      "size": 21056800,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
-      "versionDate": "2026-12-16T09:38:22Z"
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
+      "versionDate": "2026-12-21T16:04:47Z"
     },
     {
       "name": "Madeira",
