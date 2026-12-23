@@ -251,6 +251,14 @@
       "website": "https://github.com/hrydgard/ppsspp",
       "versions": [
         {
+          "version": "20000.2.0",
+          "buildVersion": "20000.2.0",
+          "minOSVersion": "15.0",
+          "date": "2026-12-22T18:07:30Z",
+          "size": 20556282,
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa"
+        },
+        {
           "version": "20000.1.0",
           "buildVersion": "20000.1.0",
           "minOSVersion": "15.0",
@@ -296,12 +304,12 @@
           "NSLocalNetworkUsageDescription": "Your local network needs to be accessed by PPSSPP for network multiplayer support."
         }
       },
-      "version": "20000.1.0",
-      "buildVersion": "20000.1.0",
-      "size": 20507061,
+      "version": "20000.2.0",
+      "buildVersion": "20000.2.0",
+      "size": 20556282,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
-      "versionDate": "2026-12-16T20:55:29Z"
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+      "versionDate": "2026-12-22T18:07:30Z"
     },
     {
       "name": "Delta",
@@ -738,6 +746,14 @@
       "website": "https://github.com/jxxghp/MoviePilot-App",
       "versions": [
         {
+          "version": "2.1.5",
+          "buildVersion": "51",
+          "minOSVersion": "17.4",
+          "date": "2026-12-22T02:16:07Z",
+          "size": 33687885,
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-unsigned.ipa"
+        },
+        {
           "version": "2.1.4",
           "buildVersion": "50",
           "minOSVersion": "17.4",
@@ -810,12 +826,12 @@
           "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
         }
       },
-      "version": "2.1.4",
-      "buildVersion": "50",
-      "size": 33166188,
+      "version": "2.1.5",
+      "buildVersion": "51",
+      "size": 33687885,
       "minOSVersion": "17.4",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.4/MoviePilot-2.1.4-ios-unsigned.ipa",
-      "versionDate": "2026-12-17T05:52:12Z"
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-unsigned.ipa",
+      "versionDate": "2026-12-22T02:16:07Z"
     },
     {
       "name": "Feather",
@@ -1442,6 +1458,14 @@
       "website": "https://github.com/CyrilPeng/Venera-Next",
       "versions": [
         {
+          "version": "1.21.0",
+          "buildVersion": "260",
+          "minOSVersion": "14.0",
+          "date": "2026-12-22T12:14:47Z",
+          "size": 22276471,
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa"
+        },
+        {
           "version": "1.20.2",
           "buildVersion": "259",
           "minOSVersion": "14.0",
@@ -1489,12 +1513,12 @@
           "NSPhotoLibraryUsageDescription": "Choose images"
         }
       },
-      "version": "1.20.2",
-      "buildVersion": "259",
-      "size": 22168163,
+      "version": "1.21.0",
+      "buildVersion": "260",
+      "size": 22276471,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2%2B259.ipa",
-      "versionDate": "2026-12-18T04:50:27Z"
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
+      "versionDate": "2026-12-22T12:14:47Z"
     },
     {
       "name": "Pixiv-SwiftUI",
@@ -1506,6 +1530,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/org.eu.eslzzyl.Pixiv-SwiftUI.png",
       "website": "https://github.com/Eslzzyl/Pixiv-SwiftUI",
       "versions": [
+        {
+          "version": "0.17.2",
+          "buildVersion": "1",
+          "minOSVersion": "17.0",
+          "date": "2026-12-22T03:33:47Z",
+          "size": 13402745,
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa"
+        },
         {
           "version": "0.17.1",
           "buildVersion": "1",
@@ -1537,12 +1569,12 @@
           "NSPhotoLibraryAddUsageDescription": "需要访问相册以保存插画图片"
         }
       },
-      "version": "0.17.1",
+      "version": "0.17.2",
       "buildVersion": "1",
-      "size": 13400842,
+      "size": 13402745,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
-      "versionDate": "2026-12-21T02:55:32Z"
+      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
+      "versionDate": "2026-12-22T03:33:47Z"
     },
     {
       "name": "Account Atlas",
@@ -2108,6 +2140,14 @@
       "website": "https://github.com/81199000/DouDuo",
       "versions": [
         {
+          "version": "3.1.2",
+          "buildVersion": "161",
+          "minOSVersion": "26.0",
+          "date": "2026-12-22T10:39:03Z",
+          "size": 24562638,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa"
+        },
+        {
           "version": "3.1.1",
           "buildVersion": "160",
           "minOSVersion": "26.0",
@@ -2221,12 +2261,12 @@
           "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
         }
       },
-      "version": "3.1.1",
-      "buildVersion": "160",
-      "size": 24542189,
+      "version": "3.1.2",
+      "buildVersion": "161",
+      "size": 24562638,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
-      "versionDate": "2026-12-21T13:07:22Z"
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
+      "versionDate": "2026-12-22T10:39:03Z"
     },
     {
       "name": "GuoDuo",
@@ -3044,6 +3084,14 @@
       "website": "https://github.com/TarbleFR/RewindBox",
       "versions": [
         {
+          "version": "0.0.12",
+          "buildVersion": "968",
+          "minOSVersion": "18.0",
+          "date": "2026-12-23T00:07:43Z",
+          "size": 373145082,
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa"
+        },
+        {
           "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
           "size": 267033667,
           "date": "2026-11-10T19:41:55Z",
@@ -3057,20 +3105,21 @@
           "com.apple.developer.kernel.extended-virtual-addressing",
           "com.apple.developer.kernel.increased-debugging-memory-limit",
           "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.sustained-execution",
           "get-task-allow"
         ],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "NeoStation connects to this iPhone's LocalDevVPN Remote Pairing endpoint to enable JIT.",
+          "NSLocalNetworkUsageDescription": "NeoStation uses your local network to find NeoPlay and Chromecast screens and send game video and audio to the screen you select.",
           "NSMotionUsageDescription": "RewindBox uses device motion to simulate Wii Remote shakes while you play.",
           "NSPhotoLibraryAddUsageDescription": "Save the game recordings you choose to your photo library."
         }
       },
-      "version": "0.0.8",
-      "buildVersion": "721",
-      "size": 267033667,
+      "version": "0.0.12",
+      "buildVersion": "968",
+      "size": 373145082,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
-      "versionDate": "2026-11-10T19:41:55Z"
+      "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
+      "versionDate": "2026-12-23T00:07:43Z"
     },
     {
       "name": "TiebaPure",
@@ -3115,6 +3164,14 @@
       "website": "https://github.com/vrcm-team/VRCM",
       "versions": [
         {
+          "version": "1.1.7",
+          "buildVersion": "12",
+          "minOSVersion": "15.3",
+          "date": "2026-12-22T22:26:39Z",
+          "size": 27135355,
+          "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.7/VRCM-v1.1.7.ipa"
+        },
+        {
           "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.6/VRCM-v1.1.6.ipa",
           "size": 23232985,
           "date": "2026-11-16T13:50:14Z",
@@ -3130,12 +3187,12 @@
           "NSPhotoLibraryAddUsageDescription": "VRCM adds the images you choose to save, such as VRChat Gallery photos, Prints and your Nameplate, to your photo library."
         }
       },
-      "version": "1.1.6",
-      "buildVersion": "11",
-      "size": 23232985,
+      "version": "1.1.7",
+      "buildVersion": "12",
+      "size": 27135355,
       "minOSVersion": "15.3",
-      "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.6/VRCM-v1.1.6.ipa",
-      "versionDate": "2026-11-16T13:50:14Z"
+      "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.7/VRCM-v1.1.7.ipa",
+      "versionDate": "2026-12-22T22:26:39Z"
     },
     {
       "name": "ZhihuMinusMinus",
@@ -3370,6 +3427,14 @@
       "website": "https://github.com/Rone89/cilicili",
       "versions": [
         {
+          "version": "2.2.4",
+          "buildVersion": "1127",
+          "minOSVersion": "26.1",
+          "date": "2026-12-22T12:01:28Z",
+          "size": 26321235,
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa"
+        },
+        {
           "version": "2.2.3",
           "buildVersion": "1040",
           "minOSVersion": "26.1",
@@ -3449,12 +3514,12 @@
           "NSLocalNetworkUsageDescription": "用于发现并连接同一局域网内的 DLNA 与隔空播放投屏设备。"
         }
       },
-      "version": "2.2.3",
-      "buildVersion": "1040",
-      "size": 25320689,
+      "version": "2.2.4",
+      "buildVersion": "1127",
+      "size": 26321235,
       "minOSVersion": "26.1",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
-      "versionDate": "2026-12-18T13:23:52Z"
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+      "versionDate": "2026-12-22T12:01:28Z"
     },
     {
       "name": "LiLite",
