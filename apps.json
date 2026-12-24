@@ -1038,6 +1038,14 @@
       "website": "https://github.com/InukaAsith/TwinDesk",
       "versions": [
         {
+          "version": "3.4.0",
+          "buildVersion": "154",
+          "minOSVersion": "16.0",
+          "date": "2026-12-23T14:10:53Z",
+          "size": 5707204,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa"
+        },
+        {
           "version": "3.3.5",
           "buildVersion": "132",
           "minOSVersion": "16.0",
@@ -1100,12 +1108,12 @@
           "NSPhotoLibraryAddUsageDescription": "To save screenshots of the computer's screen."
         }
       },
-      "version": "3.3.5",
-      "buildVersion": "132",
-      "size": 4517062,
+      "version": "3.4.0",
+      "buildVersion": "154",
+      "size": 5707204,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
-      "versionDate": "2026-12-15T04:14:39Z"
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa",
+      "versionDate": "2026-12-23T14:10:53Z"
     },
     {
       "name": "Mirarr",
@@ -1312,6 +1320,14 @@
       "website": "https://github.com/serrebidev/BlindRSS-iOS",
       "versions": [
         {
+          "version": "0.1.42",
+          "buildVersion": "42",
+          "minOSVersion": "17.0",
+          "date": "2026-12-23T05:43:47Z",
+          "size": 7167776,
+          "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.42/BlindRSS-0.1.42-iOS.ipa"
+        },
+        {
           "version": "0.1.41",
           "buildVersion": "41",
           "minOSVersion": "17.0",
@@ -1407,12 +1423,12 @@
           "NSSpeechRecognitionUsageDescription": "BlindRSS transcribes news videos on this device, so articles that are only a video can be read as text."
         }
       },
-      "version": "0.1.41",
-      "buildVersion": "41",
-      "size": 7144034,
+      "version": "0.1.42",
+      "buildVersion": "42",
+      "size": 7167776,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.41/BlindRSS-0.1.41-iOS.ipa",
-      "versionDate": "2026-12-21T05:32:06Z"
+      "downloadURL": "https://github.com/serrebidev/BlindRSS-iOS/releases/download/v0.1.42/BlindRSS-0.1.42-iOS.ipa",
+      "versionDate": "2026-12-23T05:43:47Z"
     },
     {
       "name": "Legado iOS",
@@ -3257,6 +3273,14 @@
       "website": "https://github.com/jevonlipsey/pico-ios",
       "versions": [
         {
+          "version": "2.0.0",
+          "buildVersion": "16",
+          "minOSVersion": "15.0",
+          "date": "2026-12-24T00:19:39Z",
+          "size": 4912862,
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa"
+        },
+        {
           "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
           "size": 19479747,
           "date": "2026-01-22T23:33:34Z",
@@ -3269,14 +3293,16 @@
         "entitlements": [
           "get-task-allow"
         ],
-        "privacy": {}
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "To play together with other devices nearby."
+        }
       },
-      "version": "1.6.2",
-      "buildVersion": "11",
-      "size": 19479747,
+      "version": "2.0.0",
+      "buildVersion": "16",
+      "size": 4912862,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
-      "versionDate": "2026-01-22T23:33:34Z"
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa",
+      "versionDate": "2026-12-24T00:19:39Z"
     },
     {
       "name": "LBox",
