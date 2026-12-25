@@ -882,6 +882,14 @@
       "website": "https://github.com/huacnlee/omasend",
       "versions": [
         {
+          "version": "0.6.2",
+          "buildVersion": "1",
+          "minOSVersion": "15.0",
+          "date": "2026-12-24T11:49:47Z",
+          "size": 15460513,
+          "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.6.2/omasend-0.6.2-aarch64-apple-ios-unsigned.ipa"
+        },
+        {
           "version": "0.6.1",
           "buildVersion": "1",
           "minOSVersion": "15.0",
@@ -904,12 +912,12 @@
           "NSLocalNetworkUsageDescription": "Omasend discovers nearby devices and transfers files over your local network."
         }
       },
-      "version": "0.6.1",
+      "version": "0.6.2",
       "buildVersion": "1",
-      "size": 16384395,
+      "size": 15460513,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.6.1/omasend-0.6.1-aarch64-apple-ios-unsigned.ipa",
-      "versionDate": "2026-12-16T17:08:36Z"
+      "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.6.2/omasend-0.6.2-aarch64-apple-ios-unsigned.ipa",
+      "versionDate": "2026-12-24T11:49:47Z"
     },
     {
       "name": "Tsumiru",
@@ -921,6 +929,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.suwayomi.tachideskSorayomi.png",
       "website": "https://github.com/Suwayomi/Suwayomi-Tsumiru",
       "versions": [
+        {
+          "version": "1.8.0",
+          "buildVersion": "5009",
+          "minOSVersion": "15.0",
+          "date": "2026-12-24T05:16:28Z",
+          "size": 17609340,
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.0/tsumiru-v1.8.0-ios.ipa"
+        },
         {
           "version": "1.7.0",
           "buildVersion": "5008",
@@ -954,12 +970,12 @@
           "NSPhotoLibraryUsageDescription": "Save manga pages to your photo library."
         }
       },
-      "version": "1.7.0",
-      "buildVersion": "5008",
-      "size": 17464944,
+      "version": "1.8.0",
+      "buildVersion": "5009",
+      "size": 17609340,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
-      "versionDate": "2026-12-09T05:08:14Z"
+      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.0/tsumiru-v1.8.0-ios.ipa",
+      "versionDate": "2026-12-24T05:16:28Z"
     },
     {
       "name": "LightNovelShelf",
@@ -1038,6 +1054,14 @@
       "website": "https://github.com/InukaAsith/TwinDesk",
       "versions": [
         {
+          "version": "3.4.1",
+          "buildVersion": "159",
+          "minOSVersion": "16.0",
+          "date": "2026-12-24T02:10:38Z",
+          "size": 5708407,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa"
+        },
+        {
           "version": "3.4.0",
           "buildVersion": "154",
           "minOSVersion": "16.0",
@@ -1108,12 +1132,12 @@
           "NSPhotoLibraryAddUsageDescription": "To save screenshots of the computer's screen."
         }
       },
-      "version": "3.4.0",
-      "buildVersion": "154",
-      "size": 5707204,
+      "version": "3.4.1",
+      "buildVersion": "159",
+      "size": 5708407,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.0/TwinDesk.ipa",
-      "versionDate": "2026-12-23T14:10:53Z"
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
+      "versionDate": "2026-12-24T02:10:38Z"
     },
     {
       "name": "Mirarr",
@@ -2090,6 +2114,14 @@
       "website": "https://github.com/coolapk-desktop/coolapk-desktop",
       "versions": [
         {
+          "version": "1.51.3",
+          "buildVersion": "151.39.99",
+          "minOSVersion": "14.0",
+          "date": "2026-12-24T06:16:57Z",
+          "size": 9390782,
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa"
+        },
+        {
           "version": "1.51.2",
           "buildVersion": "151.29.99",
           "minOSVersion": "14.0",
@@ -2138,12 +2170,12 @@
           "NSLocationWhenInUseUsageDescription": "发布二手商品时用于识别交易地区"
         }
       },
-      "version": "1.51.2",
-      "buildVersion": "151.29.99",
-      "size": 9382083,
+      "version": "1.51.3",
+      "buildVersion": "151.39.99",
+      "size": 9390782,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
-      "versionDate": "2026-12-12T03:08:55Z"
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa",
+      "versionDate": "2026-12-24T06:16:57Z"
     },
     {
       "name": "DouDuo",
@@ -2155,6 +2187,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.douduo.png",
       "website": "https://github.com/81199000/DouDuo",
       "versions": [
+        {
+          "version": "3.2.0",
+          "buildVersion": "162",
+          "minOSVersion": "26.0",
+          "date": "2026-12-24T15:18:04Z",
+          "size": 25280361,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa"
+        },
         {
           "version": "3.1.2",
           "buildVersion": "161",
@@ -2271,18 +2311,19 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "发布作品时拍摄视频或照片",
+          "NSCameraUsageDescription": "发布作品时拍摄视频或照片，扫电视上的二维码",
           "NSMicrophoneUsageDescription": "发布作品时录制视频的声音",
           "NSPhotoLibraryAddUsageDescription": "保存视频和图集到相册",
-          "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
+          "NSPhotoLibraryUsageDescription": "发布作品、传电视壁纸时从相册选择视频或图片",
+          "NSLocalNetworkUsageDescription": "抖多需要访问本地网络，才能找到家里的电视，看它正在播什么，给它装应用、传壁纸"
         }
       },
-      "version": "3.1.2",
-      "buildVersion": "161",
-      "size": 24562638,
+      "version": "3.2.0",
+      "buildVersion": "162",
+      "size": 25280361,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
-      "versionDate": "2026-12-22T10:39:03Z"
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
+      "versionDate": "2026-12-24T15:18:04Z"
     },
     {
       "name": "GuoDuo",
@@ -2294,6 +2335,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.hongguo.png",
       "website": "https://github.com/81199000/GuoDuo",
       "versions": [
+        {
+          "version": "2.1",
+          "buildVersion": "59",
+          "minOSVersion": "18.4",
+          "date": "2026-12-24T15:38:25Z",
+          "size": 16441690,
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa"
+        },
         {
           "version": "2.0",
           "buildVersion": "58",
@@ -2378,16 +2427,17 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "扫电视上的二维码，连接果多 TV 遥控。",
-          "NSLocalNetworkUsageDescription": "果多需要访问本地网络，才能找到你家里的电视、安装果多 TV 和用手机遥控。"
+          "NSCameraUsageDescription": "扫电视上的二维码，连接果多 TV 遥控或电视桌面。",
+          "NSLocalNetworkUsageDescription": "果多需要访问本地网络，才能找到你家里的电视、安装果多 TV 和电视桌面、传壁纸和用手机遥控。",
+          "NSPhotoLibraryAddUsageDescription": "把下载的壁纸和播放截图存到相册。"
         }
       },
-      "version": "2.0",
-      "buildVersion": "58",
-      "size": 15618057,
+      "version": "2.1",
+      "buildVersion": "59",
+      "size": 16441690,
       "minOSVersion": "18.4",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
-      "versionDate": "2026-12-21T16:10:10Z"
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
+      "versionDate": "2026-12-24T15:38:25Z"
     },
     {
       "name": "Husk",
@@ -2710,6 +2760,14 @@
       "website": "https://github.com/willfaust/Madeira",
       "versions": [
         {
+          "version": "0.3.6",
+          "buildVersion": "306",
+          "minOSVersion": "18.0",
+          "date": "2026-12-24T23:35:44Z",
+          "size": 426678915,
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa"
+        },
+        {
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
           "size": 186400561,
           "date": "2026-11-04T03:29:04Z",
@@ -2726,15 +2784,17 @@
           "get-task-allow"
         ],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer, and to download Steam games from a PC on this network."
+          "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer, and to download Steam games from a PC on this network.",
+          "NSBluetoothAlwaysUsageDescription": "Madeira uses Bluetooth to read the side buttons of a Logitech mouse, so games see them held down.",
+          "NSPhotoLibraryAddUsageDescription": "Madeira saves the screenshots you take in a game to your photo library. It never reads your photos."
         }
       },
-      "version": "0.2.0",
-      "buildVersion": "5",
-      "size": 186400561,
+      "version": "0.3.6",
+      "buildVersion": "306",
+      "size": 426678915,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
-      "versionDate": "2026-11-04T03:29:04Z"
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+      "versionDate": "2026-12-24T23:35:44Z"
     },
     {
       "name": "Mangayomi",
@@ -2911,6 +2971,14 @@
       "website": "https://github.com/coflyn/Mori",
       "versions": [
         {
+          "version": "4.10.0",
+          "buildVersion": "29",
+          "minOSVersion": "14.0",
+          "date": "2026-12-24T01:37:13Z",
+          "size": 2337623,
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa"
+        },
+        {
           "version": "4.9.0",
           "buildVersion": "28",
           "minOSVersion": "14.0",
@@ -2943,12 +3011,12 @@
           "NSPhotoLibraryUsageDescription": "Save downloaded videos and photos to your library"
         }
       },
-      "version": "4.9.0",
-      "buildVersion": "28",
-      "size": 2293453,
+      "version": "4.10.0",
+      "buildVersion": "29",
+      "size": 2337623,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
-      "versionDate": "2026-12-16T23:25:27Z"
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
+      "versionDate": "2026-12-24T01:37:13Z"
     },
     {
       "name": "Nuvio",
@@ -4661,6 +4729,14 @@
       "website": "https://github.com/vibe-technologies-llc/resonate",
       "versions": [
         {
+          "version": "0.25.0",
+          "buildVersion": "30",
+          "minOSVersion": "26.0",
+          "date": "2026-12-24T21:39:00Z",
+          "size": 24092167,
+          "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.25.0/resonate-0.25.0-ios.ipa"
+        },
+        {
           "version": "0.24.0",
           "buildVersion": "29",
           "minOSVersion": "26.0",
@@ -4729,12 +4805,12 @@
           "NSMicrophoneUsageDescription": "Resonate listens for a few seconds when you ask it to name the song playing around you."
         }
       },
-      "version": "0.24.0",
-      "buildVersion": "29",
-      "size": 24844851,
+      "version": "0.25.0",
+      "buildVersion": "30",
+      "size": 24092167,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.24.0/resonate-0.24.0-ios.ipa",
-      "versionDate": "2026-12-20T19:45:35Z"
+      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.25.0/resonate-0.25.0-ios.ipa",
+      "versionDate": "2026-12-24T21:39:00Z"
     },
     {
       "name": "LatentJam",
