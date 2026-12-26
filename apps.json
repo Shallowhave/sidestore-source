@@ -500,6 +500,14 @@
       "website": "https://github.com/bggRGjQaUbCoE/PiliPlus",
       "versions": [
         {
+          "version": "2.2.2",
+          "buildVersion": "5717",
+          "minOSVersion": "15.0",
+          "date": "2026-12-26T10:43:06Z",
+          "size": 25152372,
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa"
+        },
+        {
           "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
           "size": 25053075,
           "date": "2026-11-14T08:11:53Z",
@@ -517,12 +525,12 @@
           "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
         }
       },
-      "version": "2.2.1",
-      "buildVersion": "5655",
-      "size": 25053075,
+      "version": "2.2.2",
+      "buildVersion": "5717",
+      "size": 25152372,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
-      "versionDate": "2026-11-14T08:11:53Z"
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+      "versionDate": "2026-12-26T10:43:06Z"
     },
     {
       "name": "Yattee",
@@ -697,6 +705,14 @@
       "website": "https://github.com/nekohasekai/open-screen-sharing",
       "versions": [
         {
+          "version": "1.1.1",
+          "buildVersion": "109",
+          "minOSVersion": "15.0",
+          "date": "2026-12-26T03:46:00Z",
+          "size": 12191235,
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa"
+        },
+        {
           "version": "1.1.0",
           "buildVersion": "105",
           "minOSVersion": "15.0",
@@ -728,12 +744,12 @@
           "NSMicrophoneUsageDescription": "Screen Sharing sends your voice to the computer you’re connected to."
         }
       },
-      "version": "1.1.0",
-      "buildVersion": "105",
-      "size": 12223656,
+      "version": "1.1.1",
+      "buildVersion": "109",
+      "size": 12191235,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa",
-      "versionDate": "2026-12-13T16:22:29Z"
+      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
+      "versionDate": "2026-12-26T03:46:00Z"
     },
     {
       "name": "MoviePilot",
@@ -745,6 +761,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.moviepilot.app.png",
       "website": "https://github.com/jxxghp/MoviePilot-App",
       "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "53",
+          "minOSVersion": "17.4",
+          "date": "2026-12-26T08:22:48Z",
+          "size": 33865304,
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.0/MoviePilot-2.2.0-ios-unsigned.ipa"
+        },
         {
           "version": "2.1.6",
           "buildVersion": "52",
@@ -834,12 +858,12 @@
           "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
         }
       },
-      "version": "2.1.6",
-      "buildVersion": "52",
-      "size": 33805525,
+      "version": "2.2.0",
+      "buildVersion": "53",
+      "size": 33865304,
       "minOSVersion": "17.4",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-unsigned.ipa",
-      "versionDate": "2026-12-25T09:51:54Z"
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.0/MoviePilot-2.2.0-ios-unsigned.ipa",
+      "versionDate": "2026-12-26T08:22:48Z"
     },
     {
       "name": "Feather",
@@ -1062,6 +1086,14 @@
       "website": "https://github.com/InukaAsith/TwinDesk",
       "versions": [
         {
+          "version": "3.5.1",
+          "buildVersion": "177",
+          "minOSVersion": "16.0",
+          "date": "2026-12-26T00:15:36Z",
+          "size": 6294852,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa"
+        },
+        {
           "version": "3.4.2",
           "buildVersion": "163",
           "minOSVersion": "16.0",
@@ -1148,12 +1180,12 @@
           "NSPhotoLibraryAddUsageDescription": "To save screenshots of the computer's screen."
         }
       },
-      "version": "3.4.2",
-      "buildVersion": "163",
-      "size": 5762227,
+      "version": "3.5.1",
+      "buildVersion": "177",
+      "size": 6294852,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa",
-      "versionDate": "2026-12-25T08:27:32Z"
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa",
+      "versionDate": "2026-12-26T00:15:36Z"
     },
     {
       "name": "Mirarr",
@@ -1716,6 +1748,14 @@
       "website": "https://github.com/AniBakaBaka/AniBaka",
       "versions": [
         {
+          "version": "5.3.1",
+          "buildVersion": "261226",
+          "minOSVersion": "13.0",
+          "date": "2026-12-26T12:26:21Z",
+          "size": 22595812,
+          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa"
+        },
+        {
           "version": "5.3.0",
           "buildVersion": "261211",
           "minOSVersion": "13.0",
@@ -1738,15 +1778,16 @@
           "NSCameraUsageDescription": "用于扫描 AniBaka 一起看和 TV 登录二维码。",
           "NSMicrophoneUsageDescription": "...",
           "NSPhotoLibraryAddUsageDescription": "We need access to your photo library to save images.",
-          "NSPhotoLibraryUsageDescription": "We need access to your photo library to save images."
+          "NSPhotoLibraryUsageDescription": "We need access to your photo library to save images.",
+          "NSLocalNetworkUsageDescription": "用于连接局域网内的 TV 端扫码登录以及发现并投屏到附近的 DLNA 设备。"
         }
       },
-      "version": "5.3.0",
-      "buildVersion": "261211",
-      "size": 23663604,
+      "version": "5.3.1",
+      "buildVersion": "261226",
+      "size": 22595812,
       "minOSVersion": "13.0",
-      "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0%2B261211-ios-unsigned.ipa",
-      "versionDate": "2026-12-12T12:32:00Z"
+      "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa",
+      "versionDate": "2026-12-26T12:26:21Z"
     },
     {
       "name": "AnimeFlow",
@@ -2695,6 +2736,14 @@
       "website": "https://github.com/LinkPass888/Kazumi-Swift",
       "versions": [
         {
+          "version": "3.2.2",
+          "buildVersion": "30202",
+          "minOSVersion": "26.0",
+          "date": "2026-12-26T10:47:22Z",
+          "size": 21073700,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa"
+        },
+        {
           "version": "3.2.1",
           "buildVersion": "30201",
           "minOSVersion": "26.0",
@@ -2782,12 +2831,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于把播放器截图保存到相册。"
         }
       },
-      "version": "3.2.1",
-      "buildVersion": "30201",
-      "size": 21056800,
+      "version": "3.2.2",
+      "buildVersion": "30202",
+      "size": 21073700,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
-      "versionDate": "2026-12-21T16:04:47Z"
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
+      "versionDate": "2026-12-26T10:47:22Z"
     },
     {
       "name": "Madeira",
@@ -2799,6 +2848,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.willfaust.madeora.png",
       "website": "https://github.com/willfaust/Madeira",
       "versions": [
+        {
+          "version": "0.3.19",
+          "buildVersion": "319",
+          "minOSVersion": "18.0",
+          "date": "2026-12-26T22:30:52Z",
+          "size": 437829083,
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa"
+        },
         {
           "version": "0.3.6",
           "buildVersion": "306",
@@ -2820,6 +2877,7 @@
         "entitlements": [
           "com.apple.developer.kernel.extended-virtual-addressing",
           "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.networking.networkextension",
           "com.apple.security.cs.allow-jit",
           "get-task-allow"
         ],
@@ -2829,12 +2887,12 @@
           "NSPhotoLibraryAddUsageDescription": "Madeira saves the screenshots you take in a game to your photo library. It never reads your photos."
         }
       },
-      "version": "0.3.6",
-      "buildVersion": "306",
-      "size": 426678915,
+      "version": "0.3.19",
+      "buildVersion": "319",
+      "size": 437829083,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
-      "versionDate": "2026-12-24T23:35:44Z"
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
+      "versionDate": "2026-12-26T22:30:52Z"
     },
     {
       "name": "Mangayomi",
@@ -3159,6 +3217,14 @@
       "website": "https://github.com/NearFrame/OpenParsec",
       "versions": [
         {
+          "version": "2.1.0",
+          "buildVersion": "347",
+          "minOSVersion": "15.0",
+          "date": "2026-12-26T23:17:12Z",
+          "size": 2015703,
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa"
+        },
+        {
           "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
           "size": 4445097,
           "date": "2026-11-13T07:02:53Z",
@@ -3169,14 +3235,16 @@
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "OpenParsec connects directly to your computers on Wi-Fi to stream their desktop, audio, and controls."
+        }
       },
-      "version": "2.0.0",
-      "buildVersion": "262",
-      "size": 4445097,
-      "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
-      "versionDate": "2026-11-13T07:02:53Z"
+      "version": "2.1.0",
+      "buildVersion": "347",
+      "size": 2015703,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
+      "versionDate": "2026-12-26T23:17:12Z"
     },
     {
       "name": "Playport",
@@ -3397,6 +3465,14 @@
       "website": "https://github.com/jevonlipsey/pico-ios",
       "versions": [
         {
+          "version": "2.1.0",
+          "buildVersion": "18",
+          "minOSVersion": "15.0",
+          "date": "2026-12-26T21:03:00Z",
+          "size": 5043400,
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.1.0/pocket8.ipa"
+        },
+        {
           "version": "2.0.0",
           "buildVersion": "16",
           "minOSVersion": "15.0",
@@ -3421,12 +3497,12 @@
           "NSLocalNetworkUsageDescription": "To play together with other devices nearby."
         }
       },
-      "version": "2.0.0",
-      "buildVersion": "16",
-      "size": 4912862,
+      "version": "2.1.0",
+      "buildVersion": "18",
+      "size": 5043400,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.0.0/pocket8.ipa",
-      "versionDate": "2026-12-24T00:19:39Z"
+      "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.1.0/pocket8.ipa",
+      "versionDate": "2026-12-26T21:03:00Z"
     },
     {
       "name": "LBox",
@@ -4785,6 +4861,14 @@
       "website": "https://github.com/vibe-technologies-llc/resonate",
       "versions": [
         {
+          "version": "0.26.1",
+          "buildVersion": "32",
+          "minOSVersion": "26.0",
+          "date": "2026-12-26T20:52:42Z",
+          "size": 23468516,
+          "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.26.1/resonate-0.26.1-ios.ipa"
+        },
+        {
           "version": "0.25.0",
           "buildVersion": "30",
           "minOSVersion": "26.0",
@@ -4861,12 +4945,12 @@
           "NSMicrophoneUsageDescription": "Resonate listens for a few seconds when you ask it to name the song playing around you."
         }
       },
-      "version": "0.25.0",
-      "buildVersion": "30",
-      "size": 24092167,
+      "version": "0.26.1",
+      "buildVersion": "32",
+      "size": 23468516,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.25.0/resonate-0.25.0-ios.ipa",
-      "versionDate": "2026-12-24T21:39:00Z"
+      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.26.1/resonate-0.26.1-ios.ipa",
+      "versionDate": "2026-12-26T20:52:42Z"
     },
     {
       "name": "LatentJam",
@@ -5421,6 +5505,14 @@
       "website": "https://github.com/silentprovider423/HomeRoll",
       "versions": [
         {
+          "version": "1.0.38",
+          "buildVersion": "39",
+          "minOSVersion": "26.0",
+          "date": "2026-12-26T22:13:04Z",
+          "size": 3246958,
+          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.38/HomeRoll.ipa"
+        },
+        {
           "version": "1.0.36",
           "buildVersion": "37",
           "minOSVersion": "26.0",
@@ -5448,12 +5540,12 @@
           "NSPhotoLibraryUsageDescription": "Damit deine Fotos auf deinem eigenen Server gesichert werden."
         }
       },
-      "version": "1.0.36",
-      "buildVersion": "37",
-      "size": 3193670,
+      "version": "1.0.38",
+      "buildVersion": "39",
+      "size": 3246958,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.36/HomeRoll.ipa",
-      "versionDate": "2026-12-16T10:05:11Z"
+      "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.38/HomeRoll.ipa",
+      "versionDate": "2026-12-26T22:13:04Z"
     },
     {
       "name": "Background Sync for Immich",
@@ -5500,6 +5592,14 @@
       "website": "https://github.com/sartoopjj/thefeed",
       "versions": [
         {
+          "version": "0.46.1",
+          "buildVersion": "446",
+          "minOSVersion": "15.0",
+          "date": "2026-12-26T15:34:52Z",
+          "size": 9738876,
+          "downloadURL": "https://github.com/sartoopjj/thefeed/releases/download/v0.46.1/thefeed-ios-v0.46.1-unsigned.ipa"
+        },
+        {
           "downloadURL": "https://github.com/sartoopjj/thefeed/releases/download/v0.45.0/thefeed-ios-v0.45.0-unsigned.ipa",
           "size": 9305052,
           "date": "2026-11-15T13:53:39Z",
@@ -5514,12 +5614,12 @@
           "NSPhotoLibraryAddUsageDescription": "thefeed needs to save downloaded images and videos to your Photos library."
         }
       },
-      "version": "0.45.0",
-      "buildVersion": "1",
-      "size": 9305052,
+      "version": "0.46.1",
+      "buildVersion": "446",
+      "size": 9738876,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/sartoopjj/thefeed/releases/download/v0.45.0/thefeed-ios-v0.45.0-unsigned.ipa",
-      "versionDate": "2026-11-15T13:53:39Z"
+      "downloadURL": "https://github.com/sartoopjj/thefeed/releases/download/v0.46.1/thefeed-ios-v0.46.1-unsigned.ipa",
+      "versionDate": "2026-12-26T15:34:52Z"
     },
     {
       "name": "TalkToHermes",
