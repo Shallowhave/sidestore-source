@@ -746,6 +746,14 @@
       "website": "https://github.com/jxxghp/MoviePilot-App",
       "versions": [
         {
+          "version": "2.1.6",
+          "buildVersion": "52",
+          "minOSVersion": "17.4",
+          "date": "2026-12-25T09:51:54Z",
+          "size": 33805525,
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-unsigned.ipa"
+        },
+        {
           "version": "2.1.5",
           "buildVersion": "51",
           "minOSVersion": "17.4",
@@ -826,12 +834,12 @@
           "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
         }
       },
-      "version": "2.1.5",
-      "buildVersion": "51",
-      "size": 33687885,
+      "version": "2.1.6",
+      "buildVersion": "52",
+      "size": 33805525,
       "minOSVersion": "17.4",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-unsigned.ipa",
-      "versionDate": "2026-12-22T02:16:07Z"
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-unsigned.ipa",
+      "versionDate": "2026-12-25T09:51:54Z"
     },
     {
       "name": "Feather",
@@ -1054,6 +1062,14 @@
       "website": "https://github.com/InukaAsith/TwinDesk",
       "versions": [
         {
+          "version": "3.4.2",
+          "buildVersion": "163",
+          "minOSVersion": "16.0",
+          "date": "2026-12-25T08:27:32Z",
+          "size": 5762227,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa"
+        },
+        {
           "version": "3.4.1",
           "buildVersion": "159",
           "minOSVersion": "16.0",
@@ -1132,12 +1148,12 @@
           "NSPhotoLibraryAddUsageDescription": "To save screenshots of the computer's screen."
         }
       },
-      "version": "3.4.1",
-      "buildVersion": "159",
-      "size": 5708407,
+      "version": "3.4.2",
+      "buildVersion": "163",
+      "size": 5762227,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-      "versionDate": "2026-12-24T02:10:38Z"
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk.ipa",
+      "versionDate": "2026-12-25T08:27:32Z"
     },
     {
       "name": "Mirarr",
@@ -1149,6 +1165,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.example.Mirarr.png",
       "website": "https://github.com/mirarr-app/mirarr",
       "versions": [
+        {
+          "version": "3.3.7",
+          "buildVersion": "3.3.7",
+          "minOSVersion": "13.0",
+          "date": "2026-12-25T17:43:11Z",
+          "size": 11873498,
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.7/mirarr.ipa"
+        },
         {
           "version": "3.3.6",
           "buildVersion": "3.3.6",
@@ -1178,12 +1202,12 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "3.3.6",
-      "buildVersion": "3.3.6",
-      "size": 11801168,
+      "version": "3.3.7",
+      "buildVersion": "3.3.7",
+      "size": 11873498,
       "minOSVersion": "13.0",
-      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa",
-      "versionDate": "2026-12-09T11:35:47Z"
+      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.7/mirarr.ipa",
+      "versionDate": "2026-12-25T17:43:11Z"
     },
     {
       "name": "Maid",
@@ -2188,6 +2212,14 @@
       "website": "https://github.com/81199000/DouDuo",
       "versions": [
         {
+          "version": "3.3.0",
+          "buildVersion": "163",
+          "minOSVersion": "26.0",
+          "date": "2026-12-25T12:07:02Z",
+          "size": 25364557,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa"
+        },
+        {
           "version": "3.2.0",
           "buildVersion": "162",
           "minOSVersion": "26.0",
@@ -2318,12 +2350,12 @@
           "NSLocalNetworkUsageDescription": "抖多需要访问本地网络，才能找到家里的电视，看它正在播什么，给它装应用、传壁纸"
         }
       },
-      "version": "3.2.0",
-      "buildVersion": "162",
-      "size": 25280361,
+      "version": "3.3.0",
+      "buildVersion": "163",
+      "size": 25364557,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
-      "versionDate": "2026-12-24T15:18:04Z"
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+      "versionDate": "2026-12-25T12:07:02Z"
     },
     {
       "name": "GuoDuo",
@@ -2335,6 +2367,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.hongguo.png",
       "website": "https://github.com/81199000/GuoDuo",
       "versions": [
+        {
+          "version": "2.2",
+          "buildVersion": "60",
+          "minOSVersion": "18.4",
+          "date": "2026-12-25T12:05:24Z",
+          "size": 16519079,
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa"
+        },
         {
           "version": "2.1",
           "buildVersion": "59",
@@ -2432,12 +2472,12 @@
           "NSPhotoLibraryAddUsageDescription": "把下载的壁纸和播放截图存到相册。"
         }
       },
-      "version": "2.1",
-      "buildVersion": "59",
-      "size": 16441690,
+      "version": "2.2",
+      "buildVersion": "60",
+      "size": 16519079,
       "minOSVersion": "18.4",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
-      "versionDate": "2026-12-24T15:38:25Z"
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
+      "versionDate": "2026-12-25T12:05:24Z"
     },
     {
       "name": "Husk",
@@ -2849,6 +2889,14 @@
       "website": "https://github.com/EPXiaohua/MD3Music-iOS",
       "versions": [
         {
+          "version": "6.4.1",
+          "buildVersion": "56",
+          "minOSVersion": "15.0",
+          "date": "2026-12-25T08:27:27Z",
+          "size": 59313371,
+          "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.4.1%2B56/MD3Music-3D-unsigned.ipa"
+        },
+        {
           "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0%2B53/MD3Music-3D-unsigned.ipa",
           "size": 59561466,
           "date": "2026-11-09T08:34:00Z",
@@ -2867,12 +2915,12 @@
           "NSPhotoLibraryUsageDescription": "需要访问相册以导入歌单截图"
         }
       },
-      "version": "6.2.0",
-      "buildVersion": "53",
-      "size": 59561466,
+      "version": "6.4.1",
+      "buildVersion": "56",
+      "size": 59313371,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0%2B53/MD3Music-3D-unsigned.ipa",
-      "versionDate": "2026-11-09T08:34:00Z"
+      "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.4.1%2B56/MD3Music-3D-unsigned.ipa",
+      "versionDate": "2026-12-25T08:27:27Z"
     },
     {
       "name": "MeloX",
@@ -2933,6 +2981,14 @@
       "website": "https://github.com/ResistanceTo/MiniWatts",
       "versions": [
         {
+          "version": "1.8.0",
+          "buildVersion": "30",
+          "minOSVersion": "17.0",
+          "date": "2026-12-25T03:29:55Z",
+          "size": 3533319,
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa"
+        },
+        {
           "version": "1.7.1",
           "buildVersion": "23",
           "minOSVersion": "17.0",
@@ -2953,12 +3009,12 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.7.1",
-      "buildVersion": "23",
-      "size": 3381818,
+      "version": "1.8.0",
+      "buildVersion": "30",
+      "size": 3533319,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-      "versionDate": "2026-12-06T05:02:49Z"
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+      "versionDate": "2026-12-25T03:29:55Z"
     },
     {
       "name": "Mori",
