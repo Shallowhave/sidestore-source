@@ -770,6 +770,14 @@
       "website": "https://github.com/jxxghp/MoviePilot-App",
       "versions": [
         {
+          "version": "2.2.2",
+          "buildVersion": "61",
+          "minOSVersion": "17.4",
+          "date": "2026-12-28T23:56:38Z",
+          "size": 34812597,
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-unsigned.ipa"
+        },
+        {
           "version": "2.2.1",
           "buildVersion": "54",
           "minOSVersion": "17.4",
@@ -874,12 +882,12 @@
           "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
         }
       },
-      "version": "2.2.1",
-      "buildVersion": "54",
-      "size": 34718594,
+      "version": "2.2.2",
+      "buildVersion": "61",
+      "size": 34812597,
       "minOSVersion": "17.4",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.1/MoviePilot-2.2.1-ios-unsigned.ipa",
-      "versionDate": "2026-12-27T11:46:45Z"
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-unsigned.ipa",
+      "versionDate": "2026-12-28T23:56:38Z"
     },
     {
       "name": "Feather",
@@ -1102,6 +1110,14 @@
       "website": "https://github.com/InukaAsith/TwinDesk",
       "versions": [
         {
+          "version": "3.6.3",
+          "buildVersion": "226",
+          "minOSVersion": "16.0",
+          "date": "2026-12-28T08:34:19Z",
+          "size": 7245358,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.3/TwinDesk.ipa"
+        },
+        {
           "version": "3.5.1",
           "buildVersion": "177",
           "minOSVersion": "16.0",
@@ -1193,15 +1209,15 @@
           "NSMicrophoneUsageDescription": "Send this microphone’s sound to your computer, while you let it.",
           "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on).",
           "NSFaceIDUsageDescription": "Confirm it’s you before restarting, shutting down or unlocking a computer of your mesh, or answering a pairing.",
-          "NSPhotoLibraryAddUsageDescription": "To save screenshots of the computer's screen."
+          "NSPhotoLibraryAddUsageDescription": "To save pictures and videos you receive, and screenshots of the computer's screen."
         }
       },
-      "version": "3.5.1",
-      "buildVersion": "177",
-      "size": 6294852,
+      "version": "3.6.3",
+      "buildVersion": "226",
+      "size": 7245358,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa",
-      "versionDate": "2026-12-26T00:15:36Z"
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.3/TwinDesk.ipa",
+      "versionDate": "2026-12-28T08:34:19Z"
     },
     {
       "name": "Mirarr",
@@ -2211,6 +2227,14 @@
       "website": "https://github.com/coolapk-desktop/coolapk-desktop",
       "versions": [
         {
+          "version": "1.52.0",
+          "buildVersion": "152.9.99",
+          "minOSVersion": "14.0",
+          "date": "2026-12-29T01:39:34Z",
+          "size": 9403058,
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0/coolapk-v1.52.0-ios-arm64-unsigned.ipa"
+        },
+        {
           "version": "1.51.3",
           "buildVersion": "151.39.99",
           "minOSVersion": "14.0",
@@ -2267,12 +2291,12 @@
           "NSLocationWhenInUseUsageDescription": "发布二手商品时用于识别交易地区"
         }
       },
-      "version": "1.51.3",
-      "buildVersion": "151.39.99",
-      "size": 9390782,
+      "version": "1.52.0",
+      "buildVersion": "152.9.99",
+      "size": 9403058,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa",
-      "versionDate": "2026-12-24T06:16:57Z"
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0/coolapk-v1.52.0-ios-arm64-unsigned.ipa",
+      "versionDate": "2026-12-29T01:39:34Z"
     },
     {
       "name": "DouDuo",
@@ -2721,6 +2745,14 @@
       "website": "https://github.com/Predidit/Kazumi",
       "versions": [
         {
+          "version": "2.5.2",
+          "buildVersion": "20502",
+          "minOSVersion": "15.0",
+          "date": "2026-12-28T12:51:57Z",
+          "size": 31508308,
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa"
+        },
+        {
           "version": "2.5.1",
           "buildVersion": "20501",
           "minOSVersion": "15.0",
@@ -2767,12 +2799,12 @@
           "NSPhotoLibraryAddUsageDescription": ""
         }
       },
-      "version": "2.5.1",
-      "buildVersion": "20501",
-      "size": 31561544,
+      "version": "2.5.2",
+      "buildVersion": "20502",
+      "size": 31508308,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
-      "versionDate": "2026-12-21T12:39:03Z"
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+      "versionDate": "2026-12-28T12:51:57Z"
     },
     {
       "name": "Kazumi-Swift",
@@ -2898,6 +2930,14 @@
       "website": "https://github.com/willfaust/Madeira",
       "versions": [
         {
+          "version": "0.3.30",
+          "buildVersion": "330",
+          "minOSVersion": "18.0",
+          "date": "2026-12-28T04:27:03Z",
+          "size": 447767867,
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa"
+        },
+        {
           "version": "0.3.23",
           "buildVersion": "323",
           "minOSVersion": "18.0",
@@ -2944,12 +2984,12 @@
           "NSPhotoLibraryAddUsageDescription": "Madeira saves the screenshots you take in a game to your photo library. It never reads your photos."
         }
       },
-      "version": "0.3.23",
-      "buildVersion": "323",
-      "size": 446446934,
+      "version": "0.3.30",
+      "buildVersion": "330",
+      "size": 447767867,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
-      "versionDate": "2026-12-27T03:29:03Z"
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
+      "versionDate": "2026-12-28T04:27:03Z"
     },
     {
       "name": "Mangayomi",
@@ -3397,6 +3437,14 @@
       "website": "https://github.com/infinityf4p/TiebaPure-iOS",
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "60",
+          "minOSVersion": "16.4",
+          "date": "2026-12-28T22:01:14Z",
+          "size": 9640960,
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa"
+        },
+        {
           "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
           "size": 9347637,
           "date": "2026-10-10T06:07:37Z",
@@ -3411,12 +3459,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于将您选择的贴吧原图保存到系统照片。"
         }
       },
-      "version": "1.4.15",
-      "buildVersion": "59",
-      "size": 9347637,
+      "version": "1.5.0",
+      "buildVersion": "60",
+      "size": 9640960,
       "minOSVersion": "16.4",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
-      "versionDate": "2026-10-10T06:07:37Z"
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
+      "versionDate": "2026-12-28T22:01:14Z"
     },
     {
       "name": "VRCM",
@@ -5085,6 +5133,14 @@
       "versions": [
         {
           "version": "2.0.0",
+          "buildVersion": "676",
+          "minOSVersion": "18.0",
+          "date": "2026-12-28T03:40:23Z",
+          "size": 67311576,
+          "downloadURL": "https://github.com/adrbn/aura/releases/download/v2.0.0-build.676/Aura-v2.0.0-build.676.ipa"
+        },
+        {
+          "version": "2.0.0",
           "buildVersion": "675",
           "minOSVersion": "18.0",
           "date": "2026-12-27T21:42:54Z",
@@ -5126,11 +5182,11 @@
         }
       },
       "version": "2.0.0",
-      "buildVersion": "675",
-      "size": 67130560,
+      "buildVersion": "676",
+      "size": 67311576,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/adrbn/aura/releases/download/v2.0.0-build.675/Aura-v2.0.0-build.675.ipa",
-      "versionDate": "2026-12-27T21:42:54Z"
+      "downloadURL": "https://github.com/adrbn/aura/releases/download/v2.0.0-build.676/Aura-v2.0.0-build.676.ipa",
+      "versionDate": "2026-12-28T03:40:23Z"
     },
     {
       "name": "AltStore Classic",
