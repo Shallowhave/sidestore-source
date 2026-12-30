@@ -468,6 +468,14 @@
       "website": "https://github.com/open-ani/animeko",
       "versions": [
         {
+          "version": "6.5.1",
+          "buildVersion": "6.5.199",
+          "minOSVersion": "16.0",
+          "date": "2026-12-30T00:22:07Z",
+          "size": 49913460,
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa"
+        },
+        {
           "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
           "size": 48615556,
           "date": "2026-11-18T14:44:06Z",
@@ -479,15 +487,16 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "Animeko uses the camera to scan the sign-in QR code shown on your TV."
+          "NSCameraUsageDescription": "Animeko uses the camera to scan the sign-in QR code shown on your TV.",
+          "NSLocalNetworkUsageDescription": "Animeko uses the local network to find TVs and cast videos to them."
         }
       },
-      "version": "6.4.1",
-      "buildVersion": "6.4.199",
-      "size": 48615556,
+      "version": "6.5.1",
+      "buildVersion": "6.5.199",
+      "size": 49913460,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
-      "versionDate": "2026-11-18T14:44:06Z"
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+      "versionDate": "2026-12-30T00:22:07Z"
     },
     {
       "name": "PiliPlus",
@@ -986,6 +995,14 @@
       "website": "https://github.com/Suwayomi/Suwayomi-Tsumiru",
       "versions": [
         {
+          "version": "1.8.1",
+          "buildVersion": "5010",
+          "minOSVersion": "15.0",
+          "date": "2026-12-29T10:57:11Z",
+          "size": 17655346,
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.1/tsumiru-v1.8.1-ios.ipa"
+        },
+        {
           "version": "1.8.0",
           "buildVersion": "5009",
           "minOSVersion": "15.0",
@@ -1026,12 +1043,12 @@
           "NSPhotoLibraryUsageDescription": "Save manga pages to your photo library."
         }
       },
-      "version": "1.8.0",
-      "buildVersion": "5009",
-      "size": 17609340,
+      "version": "1.8.1",
+      "buildVersion": "5010",
+      "size": 17655346,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.0/tsumiru-v1.8.0-ios.ipa",
-      "versionDate": "2026-12-24T05:16:28Z"
+      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.1/tsumiru-v1.8.1-ios.ipa",
+      "versionDate": "2026-12-29T10:57:11Z"
     },
     {
       "name": "LightNovelShelf",
@@ -1109,6 +1126,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.twindesk.ios.png",
       "website": "https://github.com/InukaAsith/TwinDesk",
       "versions": [
+        {
+          "version": "3.6.5",
+          "buildVersion": "237",
+          "minOSVersion": "16.0",
+          "date": "2026-12-29T13:27:21Z",
+          "size": 7656922,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk.ipa"
+        },
         {
           "version": "3.6.3",
           "buildVersion": "226",
@@ -1212,12 +1237,12 @@
           "NSPhotoLibraryAddUsageDescription": "To save pictures and videos you receive, and screenshots of the computer's screen."
         }
       },
-      "version": "3.6.3",
-      "buildVersion": "226",
-      "size": 7245358,
+      "version": "3.6.5",
+      "buildVersion": "237",
+      "size": 7656922,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.3/TwinDesk.ipa",
-      "versionDate": "2026-12-28T08:34:19Z"
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk.ipa",
+      "versionDate": "2026-12-29T13:27:21Z"
     },
     {
       "name": "Mirarr",
@@ -2054,6 +2079,14 @@
       "website": "https://github.com/maanya145/BitChord-iOS",
       "versions": [
         {
+          "version": "1.3.1",
+          "buildVersion": "11",
+          "minOSVersion": "17.0",
+          "date": "2026-12-29T08:38:25Z",
+          "size": 58272974,
+          "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3.1/BitChord-1.3.1-11.ipa"
+        },
+        {
           "version": "1.3",
           "buildVersion": "10",
           "minOSVersion": "17.0",
@@ -2080,12 +2113,12 @@
           "NSPhotoLibraryAddUsageDescription": "BitChord saves your Replay poster to Photos."
         }
       },
-      "version": "1.3",
-      "buildVersion": "10",
-      "size": 58283576,
+      "version": "1.3.1",
+      "buildVersion": "11",
+      "size": 58272974,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3/BitChord-1.3-10.ipa",
-      "versionDate": "2026-12-18T00:13:37Z"
+      "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3.1/BitChord-1.3.1-11.ipa",
+      "versionDate": "2026-12-29T08:38:25Z"
     },
     {
       "name": "Chance",
@@ -2817,6 +2850,14 @@
       "website": "https://github.com/LinkPass888/Kazumi-Swift",
       "versions": [
         {
+          "version": "3.2.3",
+          "buildVersion": "30203",
+          "minOSVersion": "26.0",
+          "date": "2026-12-29T05:49:02Z",
+          "size": 21143556,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa"
+        },
+        {
           "version": "3.2.2",
           "buildVersion": "30202",
           "minOSVersion": "26.0",
@@ -2912,12 +2953,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于把播放器截图保存到相册。"
         }
       },
-      "version": "3.2.2",
-      "buildVersion": "30202",
-      "size": 21073700,
+      "version": "3.2.3",
+      "buildVersion": "30203",
+      "size": 21143556,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
-      "versionDate": "2026-12-26T10:47:22Z"
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
+      "versionDate": "2026-12-29T05:49:02Z"
     },
     {
       "name": "Madeira",
@@ -2929,6 +2970,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/com.willfaust.madeora.png",
       "website": "https://github.com/willfaust/Madeira",
       "versions": [
+        {
+          "version": "0.3.31",
+          "buildVersion": "331",
+          "minOSVersion": "18.0",
+          "date": "2026-12-29T06:30:48Z",
+          "size": 447796869,
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa"
+        },
         {
           "version": "0.3.30",
           "buildVersion": "330",
@@ -2984,12 +3033,12 @@
           "NSPhotoLibraryAddUsageDescription": "Madeira saves the screenshots you take in a game to your photo library. It never reads your photos."
         }
       },
-      "version": "0.3.30",
-      "buildVersion": "330",
-      "size": 447767867,
+      "version": "0.3.31",
+      "buildVersion": "331",
+      "size": 447796869,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
-      "versionDate": "2026-12-28T04:27:03Z"
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+      "versionDate": "2026-12-29T06:30:48Z"
     },
     {
       "name": "Mangayomi",
@@ -5133,6 +5182,14 @@
       "versions": [
         {
           "version": "2.0.0",
+          "buildVersion": "679",
+          "minOSVersion": "18.0",
+          "date": "2026-12-29T10:32:07Z",
+          "size": 67535658,
+          "downloadURL": "https://github.com/adrbn/aura/releases/download/v2.0.0-build.679/Aura-v2.0.0-build.679.ipa"
+        },
+        {
+          "version": "2.0.0",
           "buildVersion": "676",
           "minOSVersion": "18.0",
           "date": "2026-12-28T03:40:23Z",
@@ -5182,11 +5239,11 @@
         }
       },
       "version": "2.0.0",
-      "buildVersion": "676",
-      "size": 67311576,
+      "buildVersion": "679",
+      "size": 67535658,
       "minOSVersion": "18.0",
-      "downloadURL": "https://github.com/adrbn/aura/releases/download/v2.0.0-build.676/Aura-v2.0.0-build.676.ipa",
-      "versionDate": "2026-12-28T03:40:23Z"
+      "downloadURL": "https://github.com/adrbn/aura/releases/download/v2.0.0-build.679/Aura-v2.0.0-build.679.ipa",
+      "versionDate": "2026-12-29T10:32:07Z"
     },
     {
       "name": "AltStore Classic",
@@ -5940,6 +5997,14 @@
       "website": "https://github.com/Sami-Wali/ryP0",
       "versions": [
         {
+          "version": "2.4",
+          "buildVersion": "1",
+          "minOSVersion": "17.0",
+          "date": "2026-12-29T21:49:53Z",
+          "size": 16648722,
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.4/ryP0-2.4.ipa"
+        },
+        {
           "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
           "size": 16554800,
           "date": "2026-11-12T18:39:43Z",
@@ -5954,12 +6019,12 @@
           "NSPhotoLibraryAddUsageDescription": "Save selected repository icons to Photos."
         }
       },
-      "version": "2.3.2",
+      "version": "2.4",
       "buildVersion": "1",
-      "size": 16554800,
+      "size": 16648722,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
-      "versionDate": "2026-11-12T18:39:43Z"
+      "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.4/ryP0-2.4.ipa",
+      "versionDate": "2026-12-29T21:49:53Z"
     },
     {
       "name": "映匣 Yingxia",
