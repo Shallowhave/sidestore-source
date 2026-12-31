@@ -510,6 +510,14 @@
       "versions": [
         {
           "version": "2.2.2",
+          "buildVersion": "5765",
+          "minOSVersion": "15.0",
+          "date": "2026-12-30T06:08:53Z",
+          "size": 25433314,
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa"
+        },
+        {
+          "version": "2.2.2",
           "buildVersion": "5726",
           "minOSVersion": "15.0",
           "date": "2026-12-27T13:25:45Z",
@@ -543,11 +551,11 @@
         }
       },
       "version": "2.2.2",
-      "buildVersion": "5726",
-      "size": 25155285,
+      "buildVersion": "5765",
+      "size": 25433314,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
-      "versionDate": "2026-12-27T13:25:45Z"
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+      "versionDate": "2026-12-30T06:08:53Z"
     },
     {
       "name": "Yattee",
@@ -3185,6 +3193,14 @@
       "website": "https://github.com/ResistanceTo/MiniWatts",
       "versions": [
         {
+          "version": "1.9.0",
+          "buildVersion": "32",
+          "minOSVersion": "17.0",
+          "date": "2026-12-30T02:11:25Z",
+          "size": 5053770,
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa"
+        },
+        {
           "version": "1.8.0",
           "buildVersion": "30",
           "minOSVersion": "17.0",
@@ -3211,14 +3227,16 @@
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "When you enable precise battery readings, MiniWatts uses the local network to connect to this device’s battery diagnostics service."
+        }
       },
-      "version": "1.8.0",
-      "buildVersion": "30",
-      "size": 3533319,
+      "version": "1.9.0",
+      "buildVersion": "32",
+      "size": 5053770,
       "minOSVersion": "17.0",
-      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
-      "versionDate": "2026-12-25T03:29:55Z"
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+      "versionDate": "2026-12-30T02:11:25Z"
     },
     {
       "name": "Mori",
@@ -3486,6 +3504,14 @@
       "website": "https://github.com/infinityf4p/TiebaPure-iOS",
       "versions": [
         {
+          "version": "1.5.1",
+          "buildVersion": "65",
+          "minOSVersion": "16.4",
+          "date": "2026-12-30T22:47:47Z",
+          "size": 9595357,
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa"
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "60",
           "minOSVersion": "16.4",
@@ -3508,12 +3534,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于将您选择的贴吧原图保存到系统照片。"
         }
       },
-      "version": "1.5.0",
-      "buildVersion": "60",
-      "size": 9640960,
+      "version": "1.5.1",
+      "buildVersion": "65",
+      "size": 9595357,
       "minOSVersion": "16.4",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
-      "versionDate": "2026-12-28T22:01:14Z"
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+      "versionDate": "2026-12-30T22:47:47Z"
     },
     {
       "name": "VRCM",
@@ -3807,6 +3833,14 @@
       "website": "https://github.com/Rone89/cilicili",
       "versions": [
         {
+          "version": "2.3.2",
+          "buildVersion": "1358",
+          "minOSVersion": "26.1",
+          "date": "2026-12-30T11:53:42Z",
+          "size": 27950890,
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.2/bili-release-unsigned.ipa"
+        },
+        {
           "version": "2.3.1",
           "buildVersion": "1324",
           "minOSVersion": "26.1",
@@ -3902,12 +3936,12 @@
           "NSLocalNetworkUsageDescription": "用于发现并连接同一局域网内的 DLNA 与隔空播放投屏设备。"
         }
       },
-      "version": "2.3.1",
-      "buildVersion": "1324",
-      "size": 27333358,
+      "version": "2.3.2",
+      "buildVersion": "1358",
+      "size": 27950890,
       "minOSVersion": "26.1",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
-      "versionDate": "2026-12-27T19:19:03Z"
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.2/bili-release-unsigned.ipa",
+      "versionDate": "2026-12-30T11:53:42Z"
     },
     {
       "name": "LiLite",
@@ -5023,6 +5057,14 @@
       "website": "https://github.com/vibe-technologies-llc/resonate",
       "versions": [
         {
+          "version": "0.27.0",
+          "buildVersion": "33",
+          "minOSVersion": "26.0",
+          "date": "2026-12-30T23:57:12Z",
+          "size": 23332888,
+          "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.27.0/resonate-0.27.0-ios.ipa"
+        },
+        {
           "version": "0.26.1",
           "buildVersion": "32",
           "minOSVersion": "26.0",
@@ -5107,12 +5149,12 @@
           "NSMicrophoneUsageDescription": "Resonate listens for a few seconds when you ask it to name the song playing around you."
         }
       },
-      "version": "0.26.1",
-      "buildVersion": "32",
-      "size": 23468516,
+      "version": "0.27.0",
+      "buildVersion": "33",
+      "size": 23332888,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.26.1/resonate-0.26.1-ios.ipa",
-      "versionDate": "2026-12-26T20:52:42Z"
+      "downloadURL": "https://github.com/vibe-technologies-llc/resonate/releases/download/v0.27.0/resonate-0.27.0-ios.ipa",
+      "versionDate": "2026-12-30T23:57:12Z"
     },
     {
       "name": "LatentJam",
@@ -5786,6 +5828,14 @@
       "website": "https://github.com/sartoopjj/thefeed",
       "versions": [
         {
+          "version": "0.46.2",
+          "buildVersion": "449",
+          "minOSVersion": "15.0",
+          "date": "2026-12-30T22:34:49Z",
+          "size": 9737989,
+          "downloadURL": "https://github.com/sartoopjj/thefeed/releases/download/v0.46.2/thefeed-ios-v0.46.2-unsigned.ipa"
+        },
+        {
           "version": "0.46.1",
           "buildVersion": "446",
           "minOSVersion": "15.0",
@@ -5808,12 +5858,12 @@
           "NSPhotoLibraryAddUsageDescription": "thefeed needs to save downloaded images and videos to your Photos library."
         }
       },
-      "version": "0.46.1",
-      "buildVersion": "446",
-      "size": 9738876,
+      "version": "0.46.2",
+      "buildVersion": "449",
+      "size": 9737989,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/sartoopjj/thefeed/releases/download/v0.46.1/thefeed-ios-v0.46.1-unsigned.ipa",
-      "versionDate": "2026-12-26T15:34:52Z"
+      "downloadURL": "https://github.com/sartoopjj/thefeed/releases/download/v0.46.2/thefeed-ios-v0.46.2-unsigned.ipa",
+      "versionDate": "2026-12-30T22:34:49Z"
     },
     {
       "name": "TalkToHermes",
