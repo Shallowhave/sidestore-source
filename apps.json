@@ -1627,6 +1627,14 @@
       "website": "https://github.com/CyrilPeng/Venera-Next",
       "versions": [
         {
+          "version": "1.22.0",
+          "buildVersion": "261",
+          "minOSVersion": "14.0",
+          "date": "2026-12-31T16:01:29Z",
+          "size": 22421966,
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa"
+        },
+        {
           "version": "1.21.0",
           "buildVersion": "260",
           "minOSVersion": "14.0",
@@ -1682,12 +1690,12 @@
           "NSPhotoLibraryUsageDescription": "Choose images"
         }
       },
-      "version": "1.21.0",
-      "buildVersion": "260",
-      "size": 22276471,
+      "version": "1.22.0",
+      "buildVersion": "261",
+      "size": 22421966,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
-      "versionDate": "2026-12-22T12:14:47Z"
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa",
+      "versionDate": "2026-12-31T16:01:29Z"
     },
     {
       "name": "Pixiv-SwiftUI",
@@ -2350,6 +2358,14 @@
       "website": "https://github.com/81199000/DouDuo",
       "versions": [
         {
+          "version": "3.4.0",
+          "buildVersion": "164",
+          "minOSVersion": "26.0",
+          "date": "2026-12-31T16:13:28Z",
+          "size": 25406829,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa"
+        },
+        {
           "version": "3.3.0",
           "buildVersion": "163",
           "minOSVersion": "26.0",
@@ -2488,12 +2504,12 @@
           "NSLocalNetworkUsageDescription": "抖多需要访问本地网络，才能找到家里的电视，看它正在播什么，给它装应用、传壁纸"
         }
       },
-      "version": "3.3.0",
-      "buildVersion": "163",
-      "size": 25364557,
+      "version": "3.4.0",
+      "buildVersion": "164",
+      "size": 25406829,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
-      "versionDate": "2026-12-25T12:07:02Z"
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+      "versionDate": "2026-12-31T16:13:28Z"
     },
     {
       "name": "GuoDuo",
@@ -2505,6 +2521,14 @@
       "iconURL": "https://shallowhave.github.io/sidestore-source/icons/me.rrmm.hongguo.png",
       "website": "https://github.com/81199000/GuoDuo",
       "versions": [
+        {
+          "version": "2.4",
+          "buildVersion": "62",
+          "minOSVersion": "18.4",
+          "date": "2026-12-31T11:20:09Z",
+          "size": 17924762,
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.4/GuoDuo-2.4-unsigned.ipa"
+        },
         {
           "version": "2.3",
           "buildVersion": "61",
@@ -2614,16 +2638,16 @@
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "扫电视上的二维码，连接果多 TV 遥控或电视桌面。",
-          "NSLocalNetworkUsageDescription": "果多需要访问本地网络，才能找到你家里的电视、安装果多 TV 和电视桌面、传壁纸和用手机遥控。",
+          "NSLocalNetworkUsageDescription": "果多需要访问本地网络，才能找到你家里的电视、安装果多 TV 和电视桌面、传壁纸、用手机遥控，以及播放家里 NAS 上的影片。",
           "NSPhotoLibraryAddUsageDescription": "把下载的壁纸和播放截图存到相册。"
         }
       },
-      "version": "2.3",
-      "buildVersion": "61",
-      "size": 16661124,
+      "version": "2.4",
+      "buildVersion": "62",
+      "size": 17924762,
       "minOSVersion": "18.4",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
-      "versionDate": "2026-12-27T08:36:23Z"
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.4/GuoDuo-2.4-unsigned.ipa",
+      "versionDate": "2026-12-31T11:20:09Z"
     },
     {
       "name": "Husk",
@@ -3758,6 +3782,14 @@
       "website": "https://github.com/KaiC5504/BiliFast",
       "versions": [
         {
+          "version": "1.7.0",
+          "buildVersion": "1",
+          "minOSVersion": "26.0",
+          "date": "2026-12-31T04:44:46Z",
+          "size": 19801356,
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.7.0-1/BiliFast-1.7.0.ipa"
+        },
+        {
           "version": "1.6.2",
           "buildVersion": "1",
           "minOSVersion": "26.0",
@@ -3815,12 +3847,12 @@
           "NSPhotoLibraryUsageDescription": "用于在评论里添加图片。"
         }
       },
-      "version": "1.6.2",
+      "version": "1.7.0",
       "buildVersion": "1",
-      "size": 19785700,
+      "size": 19801356,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa",
-      "versionDate": "2026-12-20T10:01:04Z"
+      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.7.0-1/BiliFast-1.7.0.ipa",
+      "versionDate": "2026-12-31T04:44:46Z"
     },
     {
       "name": "cilicili",
