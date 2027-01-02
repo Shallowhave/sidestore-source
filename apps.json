@@ -787,6 +787,14 @@
       "website": "https://github.com/jxxghp/MoviePilot-App",
       "versions": [
         {
+          "version": "2.2.3",
+          "buildVersion": "62",
+          "minOSVersion": "17.4",
+          "date": "2027-01-01T02:25:01Z",
+          "size": 35072484,
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.3/MoviePilot-2.2.3-ios-unsigned.ipa"
+        },
+        {
           "version": "2.2.2",
           "buildVersion": "61",
           "minOSVersion": "17.4",
@@ -899,12 +907,12 @@
           "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
         }
       },
-      "version": "2.2.2",
-      "buildVersion": "61",
-      "size": 34812597,
+      "version": "2.2.3",
+      "buildVersion": "62",
+      "size": 35072484,
       "minOSVersion": "17.4",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-unsigned.ipa",
-      "versionDate": "2026-12-28T23:56:38Z"
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.3/MoviePilot-2.2.3-ios-unsigned.ipa",
+      "versionDate": "2027-01-01T02:25:01Z"
     },
     {
       "name": "Feather",
@@ -1939,6 +1947,14 @@
       "website": "https://github.com/ARMSX2/ARMSX2",
       "versions": [
         {
+          "version": "2.7.0",
+          "buildVersion": "270",
+          "minOSVersion": "17.4",
+          "date": "2027-01-01T08:50:08Z",
+          "size": 57033854,
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.7.0/ARMSX2-iOS-2.7.0.ipa"
+        },
+        {
           "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
           "size": 41420239,
           "date": "2026-11-25T19:03:43Z",
@@ -1951,15 +1967,16 @@
         "entitlements": [],
         "privacy": {
           "NSLocalNetworkUsageDescription": "ARMSX2 uses local network access for PS2 online play through DEV9 sockets.",
-          "NSMotionUsageDescription": "ARMSX2 uses device motion to control the emulated right analog stick when Gyroscope Camera is enabled."
+          "NSMotionUsageDescription": "ARMSX2 uses device motion to control the emulated right analog stick when Gyroscope Camera is enabled.",
+          "NSPhotoLibraryAddUsageDescription": "ARMSX2 saves screenshots of your games to Photos."
         }
       },
-      "version": "2.6.1",
-      "buildVersion": "261",
-      "size": 41420239,
+      "version": "2.7.0",
+      "buildVersion": "270",
+      "size": 57033854,
       "minOSVersion": "17.4",
-      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
-      "versionDate": "2026-11-25T19:03:43Z"
+      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.7.0/ARMSX2-iOS-2.7.0.ipa",
+      "versionDate": "2027-01-01T08:50:08Z"
     },
     {
       "name": "BCD",
@@ -2882,6 +2899,14 @@
       "website": "https://github.com/LinkPass888/Kazumi-Swift",
       "versions": [
         {
+          "version": "3.2.4",
+          "buildVersion": "30204",
+          "minOSVersion": "26.0",
+          "date": "2027-01-01T12:35:37Z",
+          "size": 21189714,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa"
+        },
+        {
           "version": "3.2.3",
           "buildVersion": "30203",
           "minOSVersion": "26.0",
@@ -2985,12 +3010,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于把播放器截图保存到相册。"
         }
       },
-      "version": "3.2.3",
-      "buildVersion": "30203",
-      "size": 21143556,
+      "version": "3.2.4",
+      "buildVersion": "30204",
+      "size": 21189714,
       "minOSVersion": "26.0",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
-      "versionDate": "2026-12-29T05:49:02Z"
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+      "versionDate": "2027-01-01T12:35:37Z"
     },
     {
       "name": "Madeira",
@@ -3273,6 +3298,14 @@
       "website": "https://github.com/coflyn/Mori",
       "versions": [
         {
+          "version": "4.10.1",
+          "buildVersion": "30",
+          "minOSVersion": "14.0",
+          "date": "2027-01-01T02:22:00Z",
+          "size": 2342454,
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa"
+        },
+        {
           "version": "4.10.0",
           "buildVersion": "29",
           "minOSVersion": "14.0",
@@ -3313,12 +3346,12 @@
           "NSPhotoLibraryUsageDescription": "Save downloaded videos and photos to your library"
         }
       },
-      "version": "4.10.0",
-      "buildVersion": "29",
-      "size": 2337623,
+      "version": "4.10.1",
+      "buildVersion": "30",
+      "size": 2342454,
       "minOSVersion": "14.0",
-      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
-      "versionDate": "2026-12-24T01:37:13Z"
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+      "versionDate": "2027-01-01T02:22:00Z"
     },
     {
       "name": "Nuvio",
@@ -3528,6 +3561,14 @@
       "website": "https://github.com/infinityf4p/TiebaPure-iOS",
       "versions": [
         {
+          "version": "1.5.2",
+          "buildVersion": "66",
+          "minOSVersion": "16.4",
+          "date": "2027-01-01T15:01:21Z",
+          "size": 9727719,
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa"
+        },
+        {
           "version": "1.5.1",
           "buildVersion": "65",
           "minOSVersion": "16.4",
@@ -3558,12 +3599,12 @@
           "NSPhotoLibraryAddUsageDescription": "用于将您选择的贴吧原图保存到系统照片。"
         }
       },
-      "version": "1.5.1",
-      "buildVersion": "65",
-      "size": 9595357,
+      "version": "1.5.2",
+      "buildVersion": "66",
+      "size": 9727719,
       "minOSVersion": "16.4",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
-      "versionDate": "2026-12-30T22:47:47Z"
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+      "versionDate": "2027-01-01T15:01:21Z"
     },
     {
       "name": "VRCM",
@@ -4586,6 +4627,14 @@
       "website": "https://github.com/Manic-EMU/ManicEMU",
       "versions": [
         {
+          "version": "2.1.1",
+          "buildVersion": "5",
+          "minOSVersion": "15.0",
+          "date": "2027-01-01T04:44:58Z",
+          "size": 354438899,
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa"
+        },
+        {
           "version": "2.1.0",
           "buildVersion": "9",
           "minOSVersion": "15.0",
@@ -4623,15 +4672,16 @@
           "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
           "NSLocalNetworkUsageDescription": "Manic EMU uses your local network to connect your iPhone, iPad and Apple TV, reach network shares, and find other players for online games.",
           "NSMicrophoneUsageDescription": "Microphone access required for full Nintendo DS game functionality in Manic EMU",
-          "NSPhotoLibraryUsageDescription": "Manic EMU requires photo library access to save screenshots and select images for game covers"
+          "NSPhotoLibraryUsageDescription": "Manic EMU requires photo library access to save screenshots and select images for game covers",
+          "NSMotionUsageDescription": "Manic EMU uses your steps to earn Pokéwalker Watts and 3DS Play Coins."
         }
       },
-      "version": "2.1.0",
-      "buildVersion": "9",
-      "size": 326348407,
+      "version": "2.1.1",
+      "buildVersion": "5",
+      "size": 354438899,
       "minOSVersion": "15.0",
-      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
-      "versionDate": "2026-12-16T01:25:41Z"
+      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+      "versionDate": "2027-01-01T04:44:58Z"
     },
     {
       "name": "Flycast",
@@ -5028,6 +5078,14 @@
       "website": "https://github.com/impin2rex/Laya",
       "versions": [
         {
+          "version": "1.10.2",
+          "buildVersion": "42",
+          "minOSVersion": "16.0",
+          "date": "2027-01-01T09:36:46Z",
+          "size": 58505987,
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.2/Laya-1.10.2-ios.ipa"
+        },
+        {
           "version": "1.10.1",
           "buildVersion": "41",
           "minOSVersion": "16.0",
@@ -5065,18 +5123,18 @@
           "com.apple.security.application-groups"
         ],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "Laya finds Chromecasts and Google Cast speakers on your Wi-Fi so you can play music on them.",
+          "NSLocalNetworkUsageDescription": "Laya finds Chromecasts, Google Cast speakers and your other Laya devices on your Wi-Fi so you can play music on them.",
           "NSMicrophoneUsageDescription": "Laya listens through the microphone when you search by voice or recognize a song playing nearby.",
           "NSPhotoLibraryAddUsageDescription": "Laya saves your Replay and lyrics cards to your photo library when you tap Save.",
           "NSSpeechRecognitionUsageDescription": "Laya turns what you say into a search for songs, artists, albums and playlists."
         }
       },
-      "version": "1.10.1",
-      "buildVersion": "41",
-      "size": 58150512,
+      "version": "1.10.2",
+      "buildVersion": "42",
+      "size": 58505987,
       "minOSVersion": "16.0",
-      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.1/Laya-1.10.1-ios.ipa",
-      "versionDate": "2026-12-19T09:49:34Z"
+      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.2/Laya-1.10.2-ios.ipa",
+      "versionDate": "2027-01-01T09:36:46Z"
     },
     {
       "name": "Resonate",
